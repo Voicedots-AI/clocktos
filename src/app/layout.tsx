@@ -5,6 +5,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: { default: "Clocktos | Education ERP", template: "%s | Clocktos" },
   description: "Connected education ERP for academic, administrative and campus operations.",
+  icons: { icon: "/brand/clocktos-logo.png" },
   // Keep unfinished pages out of search until the website is ready to launch.
   robots: { index: false, follow: false },
 };
