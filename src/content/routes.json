@@ -1,0 +1,157 @@
+[
+  {
+    "group": "Platform",
+    "path": "/platform",
+    "title": "Platform Overview"
+  },
+  {
+    "group": "Platform",
+    "path": "/platform/self-driven-erp",
+    "title": "Self-Driven ERP & Black Box Controllers"
+  },
+  {
+    "group": "Platform",
+    "path": "/platform/ai-intelligence",
+    "title": "AI & Institutional Intelligence"
+  },
+  {
+    "group": "Platform",
+    "path": "/platform/mobile-experience",
+    "title": "Mobile Experience"
+  },
+  {
+    "group": "Platform",
+    "path": "/platform/integrations-deployment",
+    "title": "Integrations & Deployment"
+  },
+  {
+    "group": "Solutions",
+    "path": "/solutions",
+    "title": "Solutions Overview"
+  },
+  {
+    "group": "Solutions",
+    "path": "/solutions/admissions-student-lifecycle",
+    "title": "Admissions & Student Lifecycle"
+  },
+  {
+    "group": "Solutions",
+    "path": "/solutions/academic-nep-credit-management",
+    "title": "Academic & Credit Management"
+  },
+  {
+    "group": "Solutions",
+    "path": "/solutions/examinations-outcome-intelligence",
+    "title": "Examinations & Outcome Intelligence"
+  },
+  {
+    "group": "Solutions",
+    "path": "/solutions/accreditation-reporting",
+    "title": "Accreditation & Institutional Reporting"
+  },
+  {
+    "group": "Solutions",
+    "path": "/solutions/finance-hr-governance",
+    "title": "Finance, HR & Governance"
+  },
+  {
+    "group": "Solutions",
+    "path": "/solutions/campus-operations",
+    "title": "Campus Operations & Services"
+  },
+  {
+    "group": "Solutions",
+    "path": "/solutions/student-success-employability",
+    "title": "Student Success & Employability"
+  },
+  {
+    "group": "Solutions",
+    "path": "/solutions/higher-education-policy-readiness",
+    "title": "Policy & Quality Readiness"
+  },
+  {
+    "group": "Institutions",
+    "path": "/institutions",
+    "title": "Institutions Overview"
+  },
+  {
+    "group": "Institutions",
+    "path": "/institutions/universities",
+    "title": "Universities & Multi-Campus Groups"
+  },
+  {
+    "group": "Institutions",
+    "path": "/institutions/colleges",
+    "title": "Autonomous & Affiliated Colleges"
+  },
+  {
+    "group": "Institutions",
+    "path": "/institutions/professional-colleges",
+    "title": "Professional Colleges"
+  },
+  {
+    "group": "Institutions",
+    "path": "/institutions/schools",
+    "title": "Schools & Education Groups"
+  },
+  {
+    "group": "Trust & Services",
+    "path": "/trust/security-governance",
+    "title": "Security, Privacy & Governance"
+  },
+  {
+    "group": "Trust & Services",
+    "path": "/trust/implementation-support",
+    "title": "Implementation & Support"
+  },
+  {
+    "group": "Trust & Services",
+    "path": "/trust/customer-stories",
+    "title": "Customer Stories"
+  },
+  {
+    "group": "Trust & Services",
+    "path": "/trust/faqs",
+    "title": "Frequently Asked Questions"
+  },
+  {
+    "group": "Insights",
+    "path": "/insights",
+    "title": "Insights"
+  },
+  {
+    "group": "Insights",
+    "path": "/insights/policy",
+    "title": "Higher-Education Policy Hub"
+  },
+  {
+    "group": "Insights",
+    "path": "/insights/thought-leadership",
+    "title": "Thought Leadership"
+  },
+  {
+    "group": "Insights",
+    "path": "/insights/product-updates",
+    "title": "Product Updates"
+  },
+  {
+    "group": "Company",
+    "path": "/company/about",
+    "title": "About Clocktos"
+  },
+  {
+    "group": "Company",
+    "path": "/company/our-journey",
+    "title": "Our Journey"
+  },
+  {
+    "group": "Company",
+    "path": "/contact",
+    "title": "Contact"
+  },
+  {
+    "group": "Company",
+    "path": "/request-demo",
+    "title": "Request a Demo"
+  }
+]
