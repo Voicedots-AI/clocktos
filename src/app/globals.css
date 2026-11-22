@@ -28,6 +28,14 @@ a { color: var(--brand-blue); text-underline-offset: .2em; }
 a:hover { text-decoration: underline; }
 :focus-visible { outline: 3px solid var(--brand-blue); outline-offset: 4px; }
 .container { width: min(100% - 2rem, 72rem); margin-inline: auto; }
+.announcement { background: var(--brand-blue); color: white; }
+.announcement-inner { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: .5rem 1rem; padding-block: .75rem; }
+.announcement p { display: flex; align-items: center; gap: .75rem; margin: 0; color: inherit; font-size: .9375rem; line-height: 1.5; }
+.announcement-dot { flex: 0 0 .5rem; width: .5rem; height: .5rem; border-radius: 50%; background: var(--brand-cyan); box-shadow: 0 0 0 3px rgb(34 188 212 / 25%); }
+.announcement-link { display: inline-flex; align-items: center; gap: .75rem; min-height: 2.5rem; padding: .375rem 1rem; border: 1px solid currentColor; border-radius: 2rem; color: inherit; font-size: .875rem; font-weight: 600; text-decoration: none; white-space: nowrap; }
+.announcement-link:hover { background: white; color: var(--brand-blue); text-decoration: none; }
+.announcement-link:focus-visible { outline-color: white; }
+@media (max-width: 40rem) { .announcement-inner { flex-direction: column; padding-block: 1rem; } .announcement p { font-size: .875rem; text-align: center; } }
 .site-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.5rem; border-bottom: 1px solid var(--border); }
 .brand-logo { width: 135px; height: auto; }
 .site-header nav { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; }
@@ -40,7 +48,8 @@ p { color: var(--muted); }
 .route-directory { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 2rem; padding-block: 2rem 4rem; border-top: 3px solid var(--brand-cyan); }
 .route-directory ul { padding-left: 1.25rem; }
 .route-directory li { margin-block: .5rem; }
-.site-footer { padding-block: 1.5rem; border-top: 1px solid var(--border); font-size: .875rem; color: var(--muted); }
 .skip-link { position: absolute; top: -6rem; left: 1rem; padding: .75rem; background: var(--background); z-index: 10; }
 .skip-link:focus { top: 1rem; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; } }
+
+.home-content { padding-top: 4rem; }

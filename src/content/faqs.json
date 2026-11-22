@@ -1,0 +1,58 @@
+[
+  {
+    "question": "What is Clocktos ERP?",
+    "answer": "Clocktos is an education-focused ERP platform that connects academic, student, administrative, financial and campus-service workflows. It includes reporting, dashboard, mobile and configurable process capabilities designed for different institutional structures."
+  },
+  {
+    "question": "Is Clocktos suitable for universities and multi-campus institutions?",
+    "answer": "Yes. Clocktos materials describe multi-campus support and institution-specific configuration. The exact architecture, user permissions, dashboards and data isolation should be validated for your organisation during discovery."
+  },
+  {
+    "question": "Does Clocktos support NEP 2020 and the UGC 2025 academic framework?",
+    "answer": "Clocktos provides configurable academic-management and student-record capabilities relevant to flexible curricula, credits and outcomes. Requirements should be mapped to current UGC provisions and each institution's regulations before deployment. The ERP is a support system, not a statutory certification."
+  },
+  {
+    "question": "Can Clocktos help with NAAC, NBA, NIRF and AISHE?",
+    "answer": "Clocktos materials describe accreditation-related and institutional reports. It can help teams organise underlying data and evidence for relevant frameworks, subject to current template coverage, institutional validation and the latest authority requirements."
+  },
+  {
+    "question": "How do Black Box Controllers work?",
+    "answer": "Black Box Controllers monitor approved, configured process conditions, surface exceptions and notify designated teams. They are intended to help institutions respond earlier and record accountability rather than relying only on periodic manual reports."
+  },
+  {
+    "question": "Does Clocktos include AI?",
+    "answer": "Clocktos product materials describe AI-assisted dashboards, question suggestions, analytical capabilities and operational monitoring. Feature availability, model governance and implementation scope should be demonstrated against the current software release."
+  },
+  {
+    "question": "Can the ERP integrate with our present software and devices?",
+    "answer": "Clocktos offers integration pathways for selected APIs, data imports, payment providers, communication systems and campus devices. Compatibility is assessed individually, including security and licensing requirements."
+  },
+  {
+    "question": "Are cloud and on-premises options available?",
+    "answer": "Clocktos materials describe cloud, on-premises and hybrid options. Data location, security controls, maintenance responsibilities and technical prerequisites are agreed for the chosen deployment."
+  },
+  {
+    "question": "Can faculty, students and parents use Clocktos on mobile?",
+    "answer": "Mobile and role-based workflows are part of Clocktos's product offering. Available screens and permissions depend on enabled modules and institutional configuration."
+  },
+  {
+    "question": "How long does implementation take?",
+    "answer": "Timeline depends on modules, institution size, data quality, integrations and scope. Clocktos's collateral describes a 45-day implementation approach; the definitive plan is agreed after requirements discovery and validation."
+  },
+  {
+    "question": "Can our institution request custom workflows?",
+    "answer": "Clocktos has historically supported institution-specific configuration and process customisation. Each request is assessed for functionality, implementation effort, testing, security and long-term maintenance."
+  },
+  {
+    "question": "Who owns our institutional data?",
+    "answer": "Ownership, access, processing, portability, retention, support and deletion obligations must be specified in the institution's agreement and data-processing documentation. Request the applicable terms and security details from the Clocktos team."
+  },
+  {
+    "question": "Does AI automatically approve or reject students or employees?",
+    "answer": "Academic, admission, personnel and disciplinary decisions remain with authorised institutional personnel. Automated suggestions and alerts support review, rather than replacing accountability."
+  },
+  {
+    "question": "Can we see Clocktos using a real campus workflow?",
+    "answer": "Yes. Request a live interactive demonstration and share the processes most important to your institution so the discussion can focus on relevant modules, dashboards, exceptions and reports."
+  }
+]

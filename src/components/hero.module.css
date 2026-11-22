@@ -1,0 +1,38 @@
+.hero { position: relative; isolation: isolate; overflow: hidden; background: #101c59 url('/media/campus-life-poster.webp') center / cover; color: white; }
+.hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, #080f35f5 0%, #10206ad9 35%, #182e8459 72%, #080f352b 100%), linear-gradient(0deg, #080f35c9, transparent 45%); }
+.video { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.inner { position: relative; min-height: 46rem; display: flex; flex-direction: column; justify-content: center; padding-top: 4.5rem; }
+.copy { max-width: 43rem; padding-bottom: 3.5rem; }
+.eyebrow { display: flex; align-items: center; gap: .75rem; margin: 0 0 1.5rem; color: #e0edff; font-size: .75rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
+.eyebrow span { width: 1.5rem; height: 2px; background: var(--brand-cyan); }
+.copy h1 { margin: 0; color: white; font-size: clamp(3rem, 5.6vw, 5.25rem); line-height: 1.03; letter-spacing: -.045em; font-weight: 600; }
+.copy h1 span { color: #58d7e8; }
+.tagline { margin-block: 1.75rem 1rem; color: white; font-size: 1.25rem; line-height: 1.5; }
+.description { max-width: 32rem; margin: 0; color: #e0e6f4; font-size: .9375rem; line-height: 1.75; }
+.actions { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem; margin-top: 2rem; }
+.primary, .secondary { display: inline-flex; align-items: center; justify-content: center; gap: 1.25rem; min-height: 3.25rem; padding: .875rem 1.25rem; font-size: .8125rem; font-weight: 700; text-decoration: none; border: 1px solid transparent; border-radius: .25rem; }
+.primary { color: #080f35; background: #58d7e8; }
+.primary:hover { background: white; text-decoration: none; }
+.secondary { border-color: #ffffff70; color: white; background: #080f3526; }
+.secondary:hover { background: #ffffff1a; text-decoration: none; }
+.hero :focus-visible { outline-color: white; }
+.bottom { display: flex; align-items: center; justify-content: space-between; gap: 2rem; padding-block: 1.5rem; padding-right: 9rem; border-top: 1px solid #ffffff30; }
+.bottom p { margin: 0; color: #cad5ed; font-size: .6875rem; line-height: 1.7; }
+.bottom strong { color: white; font-weight: 500; }
+.audiences { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; color: #e0e6f4; font-size: .6875rem; }
+.audiences span { display: inline-flex; align-items: center; gap: .5rem; }
+.audiences span::before { content: ""; width: .25rem; height: .25rem; border-radius: 50%; background: var(--brand-cyan); }
+.videoControl { position: absolute; z-index: 1; right: max(1rem, calc((100% - 72rem) / 2)); bottom: 1.75rem; display: flex; align-items: center; gap: .5rem; min-height: 2.75rem; padding: .5rem .875rem; color: white; background: #080f3570; border: 1px solid #ffffff70; border-radius: 2rem; font: inherit; font-size: .6875rem; cursor: pointer; }
+.videoControl span { font-size: 1rem; }
+.videoControl:hover { background: #080f35cc; }
+@media (max-width: 48rem) {
+  .inner { min-height: 44rem; padding-top: 3rem; }
+  .copy { padding-bottom: 2.5rem; }
+  .copy h1 { font-size: clamp(2.75rem, 8.8vw, 4rem); }
+  .tagline { font-size: 1.125rem; }
+  .hero::after { background: linear-gradient(90deg, #080f35e6, #10206ab3), linear-gradient(0deg, #080f35e6, transparent); }
+  .description { font-size: .875rem; }
+  .bottom { align-items: flex-start; flex-direction: column; gap: 1rem; padding-right: 0; padding-bottom: 5.5rem; }
+  .videoControl { bottom: 1.5rem; left: 1rem; right: auto; }
+}
+@media (max-width: 25rem) { .actions { align-items: stretch; flex-direction: column; } }
