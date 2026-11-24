@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
-import { PagePlaceholder } from "@/components/page-placeholder";
-export const metadata: Metadata = { title: "Campus Operations & Services" };
-export default function Page() { return <PagePlaceholder title={"Campus Operations & Services"} />; }
+import { SolutionPage } from "@/components/solution-page";
+import content from "@/content/solutions.json";
+const page = content.pages[5];
+export const metadata: Metadata = { title: { absolute: page.seo }, description: page.intro };
+export default function Page() { return <SolutionPage index={5} />; }

@@ -1,4 +1,4 @@
 import type { Metadata } from "next";
-import { PagePlaceholder } from "@/components/page-placeholder";
-export const metadata: Metadata = { title: "Platform Overview" };
-export default function Page() { return <PagePlaceholder title={"Platform Overview"} />; }
+import { PlatformPage } from "@/components/platform-page";
+export const metadata: Metadata = { title: { absolute: "Clocktos Education ERP Platform | Complete Campus Intelligence" }, description: "Clocktos connects the institutional journey from admission to alumni through coordinated academic, financial, administrative and student-facing operations. Instead of asking every department to maintain isolated processes, Clocktos provides a shared operational foundation with configurable rules, role-based access and management insight." };
+export default function Page() { return <PlatformPage index={0} />; }

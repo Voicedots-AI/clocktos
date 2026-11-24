@@ -6,9 +6,11 @@ import { FaqSection } from "@/components/faq-section";
 import { BlackBoxDemo } from "@/components/black-box-demo";
 import { CampusConnections } from "@/components/campus-connections";
 import { ComplianceExplorer } from "@/components/compliance-explorer";
+import { ProofRibbon } from "@/components/proof-ribbon";
 export default function Home() {
   return <>
     <Hero />
+    <ProofRibbon />
     <div className="container home-content"><CustomerShowcase /><CampusConnections /><BlackBoxDemo /></div>
     <ComplianceExplorer />
     <div className="container"><FaqSection />

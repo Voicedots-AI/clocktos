@@ -1,4 +1,4 @@
 import type { Metadata } from "next";
-import { PagePlaceholder } from "@/components/page-placeholder";
-export const metadata: Metadata = { title: "AI & Institutional Intelligence" };
-export default function Page() { return <PagePlaceholder title={"AI & Institutional Intelligence"} />; }
+import { PlatformPage } from "@/components/platform-page";
+export const metadata: Metadata = { title: { absolute: "AI-Powered Campus Intelligence & Dashboards | Clocktos" }, description: "Information becomes valuable when the right person can recognise a trend, understand a risk and make a timely decision. Clocktos brings together operational dashboards, analysis, configured alerts and supported AI-assisted capabilities to strengthen institutional planning and accountability." };
+export default function Page() { return <PlatformPage index={2} />; }

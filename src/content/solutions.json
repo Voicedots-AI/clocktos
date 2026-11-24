@@ -1,0 +1,299 @@
+{
+  "source": "Clocktos_Corporate_Website_Content_and_Developer_Blueprint_2026.pdf",
+  "sha256": "43cc21c0058fe228187209f3602b172ecd20b9652ccc6cd7ebd1ba9215a5e873",
+  "pages": [
+    {
+      "number": "5.1",
+      "title": "Admissions & the Connected Student Lifecycle",
+      "path": "/solutions/admissions-student-lifecycle",
+      "seo": "Education Admissions & Student Lifecycle ERP | Clocktos",
+      "hero": "From First Enquiry to Lifelong Institutional Connection.",
+      "intro": "Every student journey begins before admission and continues long after graduation. Clocktos helps institutions connect enquiry management, admissions, student information, academic participation, support, records, certification and alumni engagement — reducing handoffs and making authorised information easier to act upon.",
+      "blocks": [
+        {
+          "kind": "section",
+          "title": "Start with a better admission experience.",
+          "text": "Capture enquiries, manage applications, request and verify documents, schedule interviews where relevant, communicate applicant status and move successful candidates through admission and enrolment workflows."
+        },
+        {
+          "kind": "section",
+          "title": "Build a reliable student record.",
+          "text": "Consolidate institution-approved academic, personal, attendance, disciplinary, fee and co-curricular information. Keep access role-appropriate, retain change history where configured and limit the need for duplicate data entry."
+        },
+        {
+          "kind": "section",
+          "title": "Support every stage of progress.",
+          "text": "Combine class attendance, assessments, performance reports, mentoring, counselling, grievances and communications into a more complete student-service picture. Faculty and authorised teams can use this context for timely interventions and student support."
+        },
+        {
+          "kind": "section",
+          "title": "Continue the relationship beyond graduation.",
+          "text": "Manage alumni profiles, activities, networking, mentorship and institutional advancement so the campus relationship becomes a long-term community asset."
+        },
+        {
+          "kind": "list",
+          "label": "Key capabilities",
+          "items": [
+            "Applicant processing",
+            "Document workflows",
+            "Student master and ID mapping",
+            "Timetables and attendance",
+            "Parent portal",
+            "Mentoring and counselling",
+            "Service requests",
+            "Certificates",
+            "Alumni."
+          ]
+        },
+        {
+          "kind": "note",
+          "label": "Callout",
+          "text": "Designed for complex student pathways and institution-approved academic changes, including programme, cohort and semester progression."
+        }
+      ],
+      "cta": "Reimagine the Student Lifecycle with Clocktos."
+    },
+    {
+      "number": "5.2",
+      "title": "Academic, NEP & Credit Management",
+      "path": "/solutions/academic-nep-credit-management",
+      "seo": "NEP-Aligned Academic & Credit Management ERP | Clocktos",
+      "hero": "Academic Flexibility Needs Institutional Precision.",
+      "intro": "Modern higher education is increasingly multidisciplinary, credit-aware, outcome-oriented and flexible. Clocktos provides connected academic records, programme structures, curriculum rules, course choices, teaching schedules and assessment workflows that institutions can configure for their applicable policies.",
+      "blocks": [
+        {
+          "kind": "section",
+          "title": "Curriculum that reflects institutional decisions.",
+          "text": "Define regulations, programmes, departments, batches, semesters, course categories, electives, credits, prerequisites and approved course offerings. Plan timetable and faculty assignment around real teaching constraints."
+        },
+        {
+          "kind": "section",
+          "title": "Credit-aware student progression.",
+          "text": "Support an accurate academic history with institution-approved credit structures, course completion, eligible pathways and progression checks. Map relevant records for Academic Bank of Credits / APAAR-related processes, where policy, data quality and authorised integrations permit."
+        },
+        {
+          "kind": "section",
+          "title": "Multidisciplinary and experiential learning.",
+          "text": "Configurable credit definitions can help institutions manage major/minor choices, skill courses, internships, apprenticeships, projects and approved recognition of prior learning. Specific functionality requires scoping against the institution's regulations."
+        },
+        {
+          "kind": "section",
+          "title": "Outcome-Based Education in practice.",
+          "text": "Map course outcomes (COs) to programme outcomes (POs), connect assessments and question banks to learning objectives, measure attainment and identify improvement actions with faculty oversight."
+        },
+        {
+          "kind": "section",
+          "title": "Academic governance, not policy-by-software.",
+          "text": "Academic councils and designated authorities define the rules. Clocktos records, applies and reports on configured decisions; it does not interpret regulations on an institution's behalf without review."
+        },
+        {
+          "kind": "note",
+          "label": "Featured policy context",
+          "text": "NEP 2020; UGC Curriculum and Credit Framework for Undergraduate Programmes; National Credit Framework; UGC UG/PG Regulations 2025; UGC guidelines on Recognition of Prior Learning and Apprenticeship Embedded Degree Programmes, 2025."
+        }
+      ],
+      "cta": "See Academic & Credit Workflows in Action."
+    },
+    {
+      "number": "5.3",
+      "title": "Examinations & Outcome Intelligence",
+      "path": "/solutions/examinations-outcome-intelligence",
+      "seo": "Examination ERP, Digital Evaluation & OBE Analytics | Clocktos",
+      "hero": "From Examination Planning to Evidence-Based Academic Improvement.",
+      "intro": "Examination operations demand confidentiality, precision, scale and clear accountability. Clocktos brings scheduling, question bank processes, paper generation, digital evaluation, results, moderation and learning-outcome reporting into a structured academic workflow.",
+      "blocks": [
+        {
+          "kind": "section",
+          "title": "Confident examination operations.",
+          "text": "Prepare examination schedules, manage student eligibility, facilitate hall arrangements and organise the processes of internal and end-semester assessment. Configurable access separates responsibilities for staff, exam teams and controllers."
+        },
+        {
+          "kind": "section",
+          "title": "Better-governed question banks.",
+          "text": "Maintain organised question repositories with subject, topic, unit, assessment type, difficulty, marks and learning-outcome tags where available. Company materials also describe AI-assisted question suggestions; those suggestions should be validated by authorised academic reviewers."
+        },
+        {
+          "kind": "section",
+          "title": "Digital evaluation and results.",
+          "text": "Track answer-sheet evaluation status, marks, moderation, approval and publication through approved institutional workflows. Provide analysis at course, programme and cohort levels."
+        },
+        {
+          "kind": "section",
+          "title": "Link assessment to outcomes.",
+          "text": "Trace relevant questions and student performance back to CO/PO mappings. Create a clearer evidence chain for faculty review, OBE quality processes and NBA preparation."
+        },
+        {
+          "kind": "section",
+          "title": "The Controller of Examinations' view.",
+          "text": "Prioritise completion status, examination exceptions, pending evaluation, result publication readiness and role-based task tracking — in dashboards configured for the institution."
+        },
+        {
+          "kind": "note",
+          "label": "Demo storyboard",
+          "text": "The Controller views exam readiness → identifies pending faculty assessment → reviews evaluation progress → confirms result checks → publishes approved outcomes → views CO/PO attainment patterns."
+        },
+        {
+          "kind": "note",
+          "label": "Governance statement",
+          "text": "Academic integrity, question approval, moderation and result publication remain with the institution's authorised personnel."
+        }
+      ],
+      "cta": "Book an Examination & Evaluation Demo."
+    },
+    {
+      "number": "5.4",
+      "title": "Accreditation, IQAC & Institutional Reporting",
+      "path": "/solutions/accreditation-reporting",
+      "seo": "NAAC NBA NIRF AISHE & IQAC Reporting Support | Clocktos",
+      "hero": "Make Quality Evidence a Continuous Institutional Practice.",
+      "intro": "Strong institutions do not begin collecting evidence when an external review is announced. Clocktos helps organise academic, financial, research, student and administrative records so authorised teams can prepare, validate and retrieve relevant information more efficiently.",
+      "blocks": [
+        {
+          "kind": "section",
+          "title": "Quality lives in daily operations.",
+          "text": "Student results, feedback, faculty workload, research activities, placement outcomes, facilities, financial utilisation and governance actions are created across the campus. Connected workflows reduce dependence on last-minute manual consolidation."
+        },
+        {
+          "kind": "section",
+          "title": "Prepare with traceable records.",
+          "text": "Organise evidence ownership, document references, time periods, approval history, report extracts and internal quality actions. Map data to each institution's applicable framework and latest reporting templates."
+        },
+        {
+          "kind": "cards",
+          "label": "Cards",
+          "items": [
+            "NAAC / IQAC readiness: Institutional quality indicators, feedback loops, supporting documents, action-taken reports and periodic self-review.",
+            "NBA / OBE evidence: CO/PO mapping, assessment attainment, corrective actions and programme-level records, aligned to the relevant current NBA manual.",
+            "NIRF data support: Validated data views across teaching resources, research, outcomes and inclusivity, respecting category-specific parameters.",
+            "AISHE data preparation: Enrolment, programme, faculty, infrastructure and institutional statistics with survey-year reference dates and responsible data owners.",
+            "UGC / AICTE / university reporting: Academic, staffing, approvals and administration records to assist with applicable statutory submissions."
+          ]
+        },
+        {
+          "kind": "section",
+          "title": "From report preparation to governance intelligence.",
+          "text": "A useful evidence system also supports continuous improvement: identify missing data, assign responsibility, record corrective actions and monitor completion rather than treating every requirement as an annual spreadsheet exercise."
+        },
+        {
+          "kind": "note",
+          "label": "Important disclosure",
+          "text": "Clocktos helps institutions prepare and manage data and records. Accreditation, ranking, statutory acceptance and legal compliance are assessed by the responsible authorities and depend on institutional facts, current rules and submission review. Do not display NAAC, NBA, UGC or AICTE logos in a way that suggests official product endorsement."
+        }
+      ],
+      "cta": "Explore the Accreditation & Reporting Dashboard."
+    },
+    {
+      "number": "5.5",
+      "title": "Finance, Fees, HR & Institutional Governance",
+      "path": "/solutions/finance-hr-governance",
+      "seo": "Education Finance HR Payroll & Governance ERP | Clocktos",
+      "hero": "Better Stewardship of Every Institutional Resource.",
+      "intro": "Institutional sustainability depends on dependable financial processes, efficient staffing and accountable administration. Clocktos connects fee management, budgeting, payroll, approvals, employee records, procurement and performance reporting so leadership has clearer oversight and teams have simpler day-to-day workflows.",
+      "blocks": [
+        {
+          "kind": "section",
+          "title": "Finance built for educational complexity.",
+          "text": "Support fee structures, payment collection, receipts, outstanding balances, scholarship-related records, budget reviews, expense registers and agreed financial reporting. Payment gateway and third-party accounting integrations are dependent on configured providers and scope."
+        },
+        {
+          "kind": "section",
+          "title": "A connected workforce.",
+          "text": "Manage staff records, leave, attendance, timetables, shifts, workload and payroll-related processes. Faculty allocation and substitution workflows can be aligned to teaching schedules and availability."
+        },
+        {
+          "kind": "section",
+          "title": "Procurement with accountability.",
+          "text": "Handle indent requests, approvals, purchasing, inventory and asset tracking. Maintain records supporting budget control and maintenance activities."
+        },
+        {
+          "kind": "section",
+          "title": "Management governance.",
+          "text": "Create approval chains, responsibility assignments and exception reports so decisions are documented and outstanding action is visible."
+        },
+        {
+          "kind": "list",
+          "label": "Benefits",
+          "items": [
+            "Fewer disconnected registers",
+            "Clearer budget oversight",
+            "Reduced routine follow-up",
+            "Better visibility into staffing and requests",
+            "More organised audit evidence."
+          ]
+        }
+      ],
+      "cta": "See Campus Finance & HR in One Workflow."
+    },
+    {
+      "number": "5.6",
+      "title": "Campus Operations & Student Services",
+      "path": "/solutions/campus-operations",
+      "seo": "Campus Operations, Hostel, Transport & Library ERP | Clocktos",
+      "hero": "A Safer, Better-Coordinated Campus Experience.",
+      "intro": "Education delivery relies on more than classrooms. Libraries, transport, hostels, facilities, events, service desks and visitor processes must work reliably so students and faculty can focus on learning and teaching. Clocktos brings these daily functions into a coordinated operational environment.",
+      "blocks": [
+        {
+          "kind": "cards",
+          "label": "Solution blocks",
+          "items": [
+            "Timetable, staff and class operations: Teaching plans, schedules, substitutions, room requirements and alerts.",
+            "Library: Catalogue and circulation, inventory, RFID-supported workflows and learner access.",
+            "Hostel: Occupancy, allotment, mess records, attendance and fee/maintenance coordination.",
+            "Transport: Route and vehicle records, allocation, attendance, GPS-supported tracking where integrated and maintenance.",
+            "Visitors and access: Visitor registration, gate-pass records, security workflows and related notifications.",
+            "Infrastructure and assets: Inventory, venue booking, maintenance, approvals and asset information.",
+            "Events and clubs: Scheduling, resource allocation, registrations and engagement analysis.",
+            "Office and service management: Certificates, requests, follow-ups, help desk and task status."
+          ]
+        },
+        {
+          "kind": "section",
+          "title": "Mobile + campus device ecosystem.",
+          "text": "Biometric readers, smart cards, QR/barcode, location-based attendance and mobile applications can extend workflows where deployed and authorised. Use explicit privacy notices and avoid collecting excessive location or biometric data."
+        }
+      ],
+      "cta": "Explore Connected Campus Operations."
+    },
+    {
+      "number": "5.7",
+      "title": "Student Success, Mentoring, Research & Employability",
+      "path": "/solutions/student-success-employability",
+      "seo": "Student Mentoring, Placement, Alumni & Research ERP | Clocktos",
+      "hero": "Institutional Success Is Measured by Student Progress.",
+      "intro": "The value of an education ERP extends beyond the efficiency of administration. Clocktos connects student support, mentoring, counselling, feedback, research exposure, internships, placements and alumni relationships to create a more supportive and informed campus ecosystem.",
+      "blocks": [
+        {
+          "kind": "section",
+          "title": "Proactive student support.",
+          "text": "Academic progress, attendance and assessed needs can inform mentor discussions and approved intervention workflows. Record meeting notes, follow-up actions and status using access appropriate to the sensitivity of each record."
+        },
+        {
+          "kind": "section",
+          "title": "Career and placement operations.",
+          "text": "Organise employer engagement, job opportunities, placement drives, eligible student profiles, internship coordination, application workflows and placement status."
+        },
+        {
+          "kind": "section",
+          "title": "Research and development.",
+          "text": "Maintain project information, grants, milestones, documentation, publication records and approved collaborations. Connect research administration with reporting needs."
+        },
+        {
+          "kind": "section",
+          "title": "Alumni and advancement.",
+          "text": "Continue relationships through communication, mentorship, networking, volunteering and alumni engagement activities."
+        },
+        {
+          "kind": "section",
+          "title": "Feedback that leads to improvement.",
+          "text": "Collect relevant feedback from learners, staff and stakeholders; organise it for review and record actions taken."
+        },
+        {
+          "kind": "note",
+          "label": "Ethics note",
+          "text": "Student counselling and grievance records require fine-grained access controls and confidentiality. AI-derived predictions should support trained professionals, not label or exclude students."
+        }
+      ],
+      "cta": "See the Student Success Journey."
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import { ArrowUpRightIcon } from "@heroicons/react/24/outline";
 import Image from "next/image";
 import Link from "next/link";
 import customers from "@/content/customers.json";
@@ -14,7 +15,7 @@ export function CustomerShowcase() {
           <p><strong>Colleges &amp; universities</strong><span>Connected academics and administration</span></p>
           <p><strong>Schools &amp; education groups</strong><span>A shared foundation for every campus</span></p>
         </div>
-        <Link href="/trust/customer-stories" className={styles.link}>Discover our customer community <span aria-hidden="true">↗</span></Link>
+        <Link href="/trust/customer-stories" className={styles.link}>Discover our customer community <span aria-hidden="true"><ArrowUpRightIcon className="ui-icon" aria-hidden="true" /></span></Link>
         <label className={styles.pause}>
           <input type="checkbox" aria-controls="customer-logo-wall" />
           <span>Pause logo animation</span>

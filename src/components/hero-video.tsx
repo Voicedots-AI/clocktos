@@ -1,12 +1,9 @@
 "use client";
-
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef } from "react";
 import styles from "./hero.module.css";
 
 export function HeroVideo() {
   const videoRef = useRef<HTMLVideoElement>(null);
-  const [playing, setPlaying] = useState(false);
-  const [failed, setFailed] = useState(false);
 
   useEffect(() => {
     const video = videoRef.current;
@@ -15,22 +12,14 @@ export function HeroVideo() {
     const syncPlayback = () => {
       if (!video) return;
       if (motion.matches || connection?.saveData) video.pause();
-      else void video.play().catch(() => setPlaying(false));
+      else void video.play().catch(() => undefined);
     };
     syncPlayback();
     motion.addEventListener("change", syncPlayback);
     return () => motion.removeEventListener("change", syncPlayback);
   }, []);
 
-  function togglePlayback() {
-    const video = videoRef.current;
-    if (!video) return;
-    if (video.paused) void video.play().catch(() => setPlaying(false));
-    else video.pause();
-  }
-
-  return <>
-    <video
+  return <video
       ref={videoRef}
       className={styles.video}
       src="/media/campus-life.mp4"
@@ -40,13 +29,5 @@ export function HeroVideo() {
       loop
       playsInline
       aria-hidden="true"
-      onPlaying={() => setPlaying(true)}
-      onPause={() => setPlaying(false)}
-      onError={() => { setFailed(true); setPlaying(false); }}
     />
-    {!failed && <button type="button" className={styles.videoControl} onClick={togglePlayback} aria-label={playing ? "Pause background video" : "Play background video"}>
-      <span aria-hidden="true">{playing ? "Ⅱ" : "▷"}</span>
-      {playing ? "Pause video" : "Play video"}
-    </button>}
-  </>;
 }

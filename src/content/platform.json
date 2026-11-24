@@ -1,0 +1,168 @@
+{
+  "source": "Clocktos_Corporate_Website_Content_and_Developer_Blueprint_2026.pdf",
+  "sha256": "43cc21c0058fe228187209f3602b172ecd20b9652ccc6cd7ebd1ba9215a5e873",
+  "pages": [
+    {
+      "number": "4.1",
+      "title": "Platform Overview",
+      "path": "/platform",
+      "seo": "Clocktos Education ERP Platform | Complete Campus Intelligence",
+      "hero": "One Platform for Every Critical Institutional Operation.",
+      "intro": "Clocktos connects the institutional journey from admission to alumni through coordinated academic, financial, administrative and student-facing operations. Instead of asking every department to maintain isolated processes, Clocktos provides a shared operational foundation with configurable rules, role-based access and management insight.",
+      "blocks": [
+        {
+          "kind": "section",
+          "heading": "Designed around the education lifecycle.",
+          "text": "A student's journey crosses admissions, academic programme changes, attendance, assessments, fee records, mentorship, placement and graduation. Every transfer between systems can create delay or duplication. Clocktos is designed to keep relevant records connected so authorised teams can act with context."
+        },
+        {
+          "kind": "section",
+          "heading": "Configurable without losing control.",
+          "text": "Campus governance differs among universities, autonomous colleges, affiliated institutions and schools. Clocktos supports institution-specific academic settings, role permissions, alerts, workflows and reporting. Standardisation becomes possible where it matters; local adaptation remains possible where policy allows."
+        },
+        {
+          "kind": "section",
+          "heading": "Data becomes actionable.",
+          "text": "Leadership views combine records from authorised operational areas, while Black Box Controllers help identify exceptions. Reporting supports planned reviews, daily management and evidence gathering."
+        },
+        {
+          "kind": "section",
+          "heading": "Technology choices that respect institutional needs.",
+          "text": "Clocktos materials describe cloud, on-premises and hybrid deployment, with mobile access and supported external integrations. The implementation team should determine security, data location, capacity, backup and support arrangements for each deployment."
+        }
+      ],
+      "cta": "Build Your Institution's ERP Roadmap → Book a Demo."
+    },
+    {
+      "number": "4.2",
+      "title": "Self-Driven ERP & Black Box Controllers",
+      "path": "/platform/self-driven-erp",
+      "seo": "Clocktos Black Box Controllers | Self-Driven Education ERP",
+      "hero": "From Passive Records to Proactive Institutional Action.",
+      "intro": "What if your ERP could do more than store completed forms? Clocktos Black Box Controllers are designed to observe configured activities, identify operational deviations, generate alerts and support accountable follow-through. It is a practical step toward a more self-driven campus — without removing the academic or administrative authority of your institution.",
+      "blocks": [
+        {
+          "kind": "section",
+          "heading": "The intelligence behind everyday control.",
+          "text": "Configure permitted thresholds, monitoring periods and escalation owners around attendance, fee outstanding, staff availability, budgets, resource use and other supported campus processes. The system surfaces conditions that warrant review, rather than expecting leaders to examine every transaction manually."
+        },
+        {
+          "kind": "steps",
+          "heading": "The five-step action cycle.",
+          "items": [
+            "Set the rule: Define a threshold, schedule, condition or exception based on institutional policy.",
+            "Monitor the record: Evaluate relevant ERP information through the configured workflow.",
+            "Trigger the signal: Notify authorised recipients through enabled channels.",
+            "Route for resolution: Assign action and capture updates within relevant modules.",
+            "Maintain visibility: Review exception status, accountability and patterns over time."
+          ]
+        },
+        {
+          "kind": "cards",
+          "heading": "Example scenario cards",
+          "items": [
+            "Student attendance: Repeated unexplained absence prompts review by the relevant mentor or administrator.",
+            "Faculty schedule: Absence creates a staff substitution or timetable revision workflow.",
+            "Finance: Unusual spending or overdue fees appear for authorised action.",
+            "Campus assets: A maintenance threshold initiates inspection and approval.",
+            "Governance: An overdue request is escalated to the designated owner."
+          ]
+        },
+        {
+          "kind": "note",
+          "heading": "Trust microcopy",
+          "text": "This is institution-configured decision support and workflow automation. Alerts and AI-generated suggestions should be reviewable, explainable where applicable and subject to appropriate human approval."
+        }
+      ],
+      "cta": "See Black Box Controllers in a Live Demonstration."
+    },
+    {
+      "number": "4.3",
+      "title": "AI & Institutional Intelligence",
+      "path": "/platform/ai-intelligence",
+      "seo": "AI-Powered Campus Intelligence & Dashboards | Clocktos",
+      "hero": "Turn Campus Information into Institutional Foresight.",
+      "intro": "Information becomes valuable when the right person can recognise a trend, understand a risk and make a timely decision. Clocktos brings together operational dashboards, analysis, configured alerts and supported AI-assisted capabilities to strengthen institutional planning and accountability.",
+      "blocks": [
+        {
+          "kind": "section",
+          "heading": "Executive intelligence.",
+          "text": "Compare intake trends, programme performance, financial patterns, attendance, assessment outcomes and service delivery through authorised institution-level views."
+        },
+        {
+          "kind": "section",
+          "heading": "Academic intelligence.",
+          "text": "Review subject performance, assessment results, course outcome attainment and learning interventions. Support decision-making by faculty and academic leaders rather than replacing their judgement."
+        },
+        {
+          "kind": "section",
+          "heading": "Operational intelligence.",
+          "text": "Identify exceptions across staffing, transport, facility use, procurement, collections and workflow backlog where configured."
+        },
+        {
+          "kind": "section",
+          "heading": "AI-assisted functionality.",
+          "text": "Existing company materials refer to AI-assisted question suggestions, predictive analysis, anomaly detection and personalised advising. Present each use case as generally available only after a feature-by-feature product demonstration confirms availability, safeguards and licensing."
+        },
+        {
+          "kind": "note",
+          "heading": "Ethical AI position",
+          "text": "Academic decisions, consequential student interventions, financial approvals and personnel decisions remain under accountable human governance. AI recommendations should never be marketed as independently determining student eligibility, academic performance or disciplinary decisions."
+        }
+      ],
+      "cta": "Explore Clocktos Intelligence."
+    },
+    {
+      "number": "4.4",
+      "title": "Mobile Experience & Institutional Engagement",
+      "path": "/platform/mobile-experience",
+      "seo": "Mobile Education ERP for Faculty Students & Parents | Clocktos",
+      "hero": "The Institution Is Always in Motion. Your ERP Should Be Too.",
+      "intro": "Clocktos extends campus operations beyond the desktop with role-appropriate mobile experiences for staff, students, parents and authorised administrators. Attendance, academic updates, alerts, communication and everyday workflows can move with the people who need them.",
+      "blocks": [
+        {
+          "kind": "cards",
+          "heading": "Copy blocks",
+          "items": [
+            "Faculty on the move: View schedules, mark supported attendance, share assignments and manage changes.",
+            "Students in control: Review timetables, attendance, assessments, fees, events and academic notifications.",
+            "Parents informed: Access authorised student information and important campus updates.",
+            "Campus teams coordinated: Handle approved mobile check-ins, geofencing and service notifications according to policy."
+          ]
+        }
+      ],
+      "cta": "See Clocktos Mobile Workflows."
+    },
+    {
+      "number": "4.5",
+      "title": "Integrations & Deployment",
+      "path": "/platform/integrations-deployment",
+      "seo": "Cloud On-Premise Hybrid Education ERP | Clocktos",
+      "hero": "Built to Fit Your Campus Infrastructure — Not the Other Way Around.",
+      "intro": "Every institution carries its own technology decisions, infrastructure investments and governance responsibilities. Clocktos offers deployment choices and integration pathways designed to make transition practical while retaining visibility over institutional data and access.",
+      "blocks": [
+        {
+          "kind": "cards",
+          "heading": "Deployment cards",
+          "items": [
+            "Cloud: Centrally managed infrastructure and accessible authorised services, subject to agreed security and residency terms.",
+            "On-Premises: Deployment on institution-controlled infrastructure where selected and technically supported.",
+            "Hybrid: Integration patterns combining agreed campus and hosted components.",
+            "White-Label Options: Institution-branded experiences where included in a commercial agreement."
+          ]
+        },
+        {
+          "kind": "note",
+          "heading": "Integration groupings",
+          "text": "Academic data import; payment gateways and accounting; identity and access; biometric/RFID/QR and attendance devices; GPS/transport systems; SMS/email/WhatsApp/push; conferencing and learning systems; APIs and report exchanges."
+        },
+        {
+          "kind": "note",
+          "heading": "Data migration paragraph",
+          "text": "Clocktos's existing material references i-Run for migration/integration and i-Patch for process customisation. These should be explained through a verified technical diagram and a defined scope — not a blanket claim that every legacy integration is automatic or free."
+        }
+      ],
+      "cta": "Discuss Hosting and Integration Requirements."
+    }
+  ]
+}

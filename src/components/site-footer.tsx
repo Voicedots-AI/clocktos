@@ -1,3 +1,4 @@
+import { ArrowRightIcon, ArrowUpIcon, ArrowUpRightIcon } from "@heroicons/react/24/outline";
 import Image from "next/image";
 import Link from "next/link";
 import styles from "./site-footer.module.css";
@@ -36,7 +37,7 @@ export function SiteFooter() {
           <p className={styles.intro}>Your institution. Your priorities. Let’s connect them.</p>
         </div>
         <div className={styles.actions}>
-          <Link href="/request-demo" className={styles.demo}>Book a live demo <span aria-hidden="true">↗</span></Link>
+          <Link href="/request-demo" className={styles.demo}>Book a live demo <span aria-hidden="true"><ArrowUpRightIcon className="ui-icon" aria-hidden="true" /></span></Link>
           <span>A focused, 45-minute walkthrough.</span>
         </div>
       </div>
@@ -49,7 +50,7 @@ export function SiteFooter() {
           </Link>
           <p className={styles.promise}>One Institution.<br /><strong>One Intelligent Ecosystem.</strong></p>
           <p className={styles.description}>Connected education ERP for the people, processes, and possibilities of your institution.</p>
-          <Link href="/contact" className={styles.contact}>Let’s talk about your campus <span aria-hidden="true">→</span></Link>
+          <Link href="/contact" className={styles.contact}>Let’s talk about your campus <span aria-hidden="true"><ArrowRightIcon className="ui-icon" aria-hidden="true" /></span></Link>
         </div>
         <nav aria-label="Footer navigation" className={styles.navigation}>
           {navigation.map(group => <div key={group.title}>
@@ -60,7 +61,7 @@ export function SiteFooter() {
       </div>
       <div className={styles.bottom}>
         <p>© 2026 Clocktos Infotech. All rights reserved.</p>
-        <div><Link href="/trust/security-governance">Security &amp; governance</Link><Link href="/contact">Contact</Link><a href="#" className={styles.top}>Back to top <span aria-hidden="true">↑</span></a></div>
+        <div><Link href="/trust/security-governance">Security &amp; governance</Link><Link href="/contact">Contact</Link><a href="#" className={styles.top}>Back to top <span aria-hidden="true"><ArrowUpIcon className="ui-icon" aria-hidden="true" /></span></a></div>
       </div>
     </div>
   </footer>;

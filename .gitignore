@@ -8,3 +8,6 @@ next-env.d.ts
 
 # Private WordPress backup inspection
 .local-assets/
+
+# Local previews, rendered checks and scratch files
+tmp/

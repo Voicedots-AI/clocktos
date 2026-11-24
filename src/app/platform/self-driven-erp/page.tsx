@@ -1,4 +1,4 @@
 import type { Metadata } from "next";
-import { PagePlaceholder } from "@/components/page-placeholder";
-export const metadata: Metadata = { title: "Self-Driven ERP & Black Box Controllers" };
-export default function Page() { return <PagePlaceholder title={"Self-Driven ERP & Black Box Controllers"} />; }
+import { PlatformPage } from "@/components/platform-page";
+export const metadata: Metadata = { title: { absolute: "Clocktos Black Box Controllers | Self-Driven Education ERP" }, description: "What if your ERP could do more than store completed forms? Clocktos Black Box Controllers are designed to observe configured activities, identify operational deviations, generate alerts and support accountable follow-through. It is a practical step toward a more self-driven campus \u2014 without removing the academic or administrative authority of your institution." };
+export default function Page() { return <PlatformPage index={1} />; }
