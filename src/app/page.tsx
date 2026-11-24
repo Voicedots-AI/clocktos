@@ -9,7 +9,9 @@ import { ComplianceExplorer } from "@/components/compliance-explorer";
 export default function Home() {
   return <>
     <Hero />
-    <div className="container home-content"><CustomerShowcase /><CampusConnections /><BlackBoxDemo /><ComplianceExplorer /><FaqSection />
+    <div className="container home-content"><CustomerShowcase /><CampusConnections /><BlackBoxDemo /></div>
+    <ComplianceExplorer />
+    <div className="container"><FaqSection />
     <section className="route-directory" aria-label="Website routes">{Array.from(new Set(routes.map(route => route.group))).map(group => <div key={group}><h2>{group}</h2><ul>{routes.filter(route => route.group === group).map(route => <li key={route.path}><Link href={route.path}>{route.title}</Link></li>)}</ul></div>)}</section>
     </div>
   </>;

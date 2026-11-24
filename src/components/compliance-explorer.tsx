@@ -26,7 +26,7 @@ export function ComplianceExplorer() {
           </g>)}
         </svg>
         <div className={styles.options} role="group" aria-label="Regulatory compliance areas">
-          {areas.map((area, index) => <button key={area.title} type="button" aria-pressed={selected === index} onClick={() => setSelected(selected === index ? null : index)} className={`${styles.option} ${selected === index ? styles.selected : ""}`} style={{ "--accent": area.color, "--indent": `${area.x}px`, "--row": index } as CSSProperties}>
+          {areas.map((area, index) => <button key={area.title} type="button" aria-pressed={selected === index} onClick={() => setSelected(selected === index ? null : index)} className={`${styles.option} ${selected === index ? styles.selected : ""}`} style={{ "--accent": area.color, "--indent": `${area.x}px`, "--position": area.x / 260, "--row": index } as CSSProperties}>
             <span className={styles.number}>0{index + 1}</span><span className={styles.copy}><strong>{area.title}</strong><span>{area.description}</span></span>
           </button>)}
         </div>
