@@ -3,10 +3,13 @@ import routes from "@/content/routes.json";
 import { CustomerShowcase } from "@/components/customer-showcase";
 import { Hero } from "@/components/hero";
 import { FaqSection } from "@/components/faq-section";
+import { BlackBoxDemo } from "@/components/black-box-demo";
+import { CampusConnections } from "@/components/campus-connections";
+import { ComplianceExplorer } from "@/components/compliance-explorer";
 export default function Home() {
   return <>
     <Hero />
-    <div className="container home-content"><CustomerShowcase /><FaqSection />
+    <div className="container home-content"><CustomerShowcase /><CampusConnections /><BlackBoxDemo /><ComplianceExplorer /><FaqSection />
     <section className="route-directory" aria-label="Website routes">{Array.from(new Set(routes.map(route => route.group))).map(group => <div key={group}><h2>{group}</h2><ul>{routes.filter(route => route.group === group).map(route => <li key={route.path}><Link href={route.path}>{route.title}</Link></li>)}</ul></div>)}</section>
     </div>
   </>;

@@ -1,0 +1,33 @@
+.section { max-width: 850px; margin: 3rem auto; background: #e7f7f9; overflow: hidden; }
+.content { max-width: 850px; margin-inline: auto; padding-block: 32px 24px; }
+.heading { padding-inline: 60px 24px; margin-bottom: 24px; }
+.heading p { font-size: 30px; line-height: 1.3; color: #111; margin: 0 0 6px; }
+.heading h2 { font-size: 30px; line-height: 1.25; color: var(--brand-blue); letter-spacing: -.025em; margin: 0; }
+.diagram { position: relative; height: 330px; }
+.lines { position: absolute; top: 0; left: 0; width: 260px; height: 330px; overflow: visible; }
+.branch { stroke: currentColor; stroke-width: 2; fill: none; }
+.arc { stroke: currentColor; stroke-width: 13; fill: none; }
+.activeLine .branch { stroke-width: 3; }
+.activeLine .arc { stroke-width: 17; }
+.option { position: absolute; left: var(--indent); top: calc(var(--row) * 66px + 12px); display: flex; align-items: center; gap: 18px; max-width: calc(100% - var(--indent) - 18px); min-height: 44px; padding: 0; border: 0; background: transparent; font: inherit; text-align: left; cursor: pointer; color: #111; }
+.number { flex: 0 0 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; background: var(--accent); color: white; font-size: 14px; transition: box-shadow .2s; }
+.copy { display: block; padding-block: 2px; }
+.copy strong { display: block; font-size: 15px; line-height: 1.35; font-weight: 700; }
+.copy > span { display: block; font-size: 14px; line-height: 1.4; color: #37424b; }
+.option:hover .number, .selected .number { box-shadow: 0 0 0 5px white; }
+.option:hover .copy strong, .selected .copy strong { color: var(--brand-blue); }
+@media (max-width: 48rem) { .heading { padding-left: 32px; } .heading p, .heading h2 { font-size: 26px; } .copy strong { font-size: 14px; } .copy > span { font-size: 13px; } .option { gap: 12px; } }
+@media (max-width: 36rem) {
+  .section { margin-block: 2rem; }
+  .content { padding-block: 24px 16px; }
+  .heading { padding-inline: 24px; margin-bottom: 16px; }
+  .heading p { font-size: 22px; }
+  .heading h2 { font-size: 24px; }
+  .diagram { height: 380px; }
+  .lines { width: 104px; height: 380px; }
+  .option { left: calc(var(--indent) * .4); top: calc(var(--row) * 76px + 6px); max-width: calc(100% - var(--indent) * .4 - 12px); gap: 10px; min-height: 64px; }
+  .number { flex-basis: 32px; height: 32px; font-size: 12px; }
+  .copy strong { font-size: 12px; }
+  .copy > span { font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) { .number { transition: none; } }
