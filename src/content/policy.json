@@ -1,0 +1,200 @@
+{
+  "source": "Clocktos_Corporate_Website_Content_and_Developer_Blueprint_2026.pdf",
+  "sha256": "43cc21c0058fe228187209f3602b172ecd20b9652ccc6cd7ebd1ba9215a5e873",
+  "sourcePages": [
+    16,
+    17,
+    18,
+    19
+  ],
+  "title": "Academic Policy & Regulatory Readiness",
+  "hero": "From Regulatory Change to Operational Readiness.",
+  "intro": [
+    "India's higher-education framework continues to evolve. Institutions need to manage flexible degrees, academic credits, student mobility, outcome-based learning, quality assurance and trustworthy data reporting — all while protecting sensitive information and keeping faculty and administrators focused on education.",
+    "Clocktos supports an institution-controlled approach: configure approved rules, maintain authoritative records, organise evidence, identify information gaps and prepare relevant exports. Our role is to support quality management and data readiness; interpretation and statutory accountability remain with the institution and competent authorities."
+  ],
+  "cta": "See How Clocktos Supports Policy-Aligned Campus Workflows.",
+  "topics": [
+    {
+      "number": "7.1.1",
+      "title": "NEP 2020 and the UGC 2025 UG/PG Regulations",
+      "slug": "nep-ugc-academic-pathways",
+      "path": "/solutions/higher-education-policy-readiness/nep-ugc-academic-pathways",
+      "paragraphs": [
+        "Flexible academic pathways require more than a new programme title. Academic systems must correctly manage entry conditions, curriculum structures, credits, course choices, student progression, possible re-entry and completion awards. The UGC (Minimum Standards of Instruction for the Grant of Undergraduate Degree and Postgraduate Degree) Regulations, 2025 provide an important current reference for degree durations, multiple entry/exit and relevant academic provisions.",
+        "Clocktos workflow relevance: Regulation master and effective dates; academic programme and batch mapping; major/minor/elective patterns where supported; credit-aware student history; exception handling; enrolment and progression reporting; academic approvals.",
+        "Publish-safe language: “Supports configurable academic records and workflows for NEP-aligned programme structures and applicable UGC requirements.”"
+      ]
+    },
+    {
+      "number": "7.1.2",
+      "title": "NCrF, ABC and APAAR",
+      "slug": "ncrf-abc-apaar",
+      "path": "/solutions/higher-education-policy-readiness/ncrf-abc-apaar",
+      "paragraphs": [
+        "The National Credit Framework and Academic Bank of Credits ecosystem aim to facilitate credit accumulation, transfer and flexible learning pathways. APAAR provides a national learner identity approach. Education ERPs require reliable student identifiers, accurate course and credit metadata, and institution-approved processes for record exchange.",
+        "Clocktos workflow relevance: Verified identity fields, credit ledger/academic history, regulation and course mapping, export validation, consent and access control, exception/error reconciliation, authorised connector design.",
+        "Important: Do not claim live ABC/APAAR transfer, automatic APAAR issuance or government integration unless Clocktos can demonstrate credentials, access authorisation and live workflows."
+      ]
+    },
+    {
+      "number": "7.1.3",
+      "title": "Outcome-Based Education and NBA's May 2026 Manuals",
+      "slug": "obe-nba",
+      "path": "/solutions/higher-education-policy-readiness/obe-nba",
+      "paragraphs": [
+        "NBA's published accreditation criteria are outcome-oriented and its website identifies revised accreditation manuals applicable to visits from May 2026. Programme Outcome and Course Outcome mapping, direct and indirect assessment evidence, attainment review and improvement records are important capabilities for applicable programmes.",
+        "Clocktos workflow relevance: CO/PO definitions; question/assessment mappings; direct assessment data; attainment calculations set by the institution; indirect survey inputs; improvement actions; programme-level documentation and audit trail.",
+        "Publish-safe language: “Bring course and programme outcome evidence together for faculty review and NBA accreditation preparation.”"
+      ]
+    },
+    {
+      "number": "7.1.4",
+      "title": "NAAC, IQAC and continuous quality assurance",
+      "slug": "naac-iqac",
+      "path": "/solutions/higher-education-policy-readiness/naac-iqac",
+      "paragraphs": [
+        "The strongest accreditation evidence comes from daily practices that are consistently documented. Feedback, teaching-learning activity, student achievement, governance actions, research and institutional facilities should be kept in organised, reviewable records.",
+        "Clocktos workflow relevance: Evidence registers, document ownership, feedback cycles, action-taken tracking, institutional metrics, reporting periods and role-based review. Ensure the website content is framework-neutral where NAAC processes are changing; verify current official manuals before implementing any fixed template.",
+        "Publish-safe language: “Support IQAC workflows and NAAC evidence readiness with connected institutional records.”"
+      ]
+    },
+    {
+      "number": "7.1.5",
+      "title": "NIRF and AISHE reporting intelligence",
+      "slug": "nirf-aishe",
+      "path": "/solutions/higher-education-policy-readiness/nirf-aishe",
+      "paragraphs": [
+        "NIRF considers dimensions such as teaching and learning resources, research, graduation outcomes, outreach and perception; the precise data requirements can differ across disciplines. AISHE reporting also depends on reliable, date-specific institutional and faculty/student statistics. The AISHE website published 2025–26 survey reference dates on 10 November 2026.",
+        "Clocktos workflow relevance: Authoritative source mapping; reference-date snapshots; faculty/student/programme datasets; research and placement records; consistency checks; assignment of data owners; report export and sign-off history.",
+        "Publish-safe language: “Make institutional data easier to validate and prepare for AISHE and NIRF reporting.”"
+      ]
+    },
+    {
+      "number": "7.1.6",
+      "title": "AICTE Approval Process Handbook 2024–2027",
+      "slug": "aicte-approvals",
+      "path": "/solutions/higher-education-policy-readiness/aicte-approvals",
+      "paragraphs": [
+        "Institutions within AICTE's scope need structured information relating to programmes, approvals, faculty, infrastructure and other applicable norms. An ERP can help maintain organised evidence and reporting records; eligibility, approvals and legal interpretations remain institutional responsibilities.",
+        "Clocktos workflow relevance: Programme and approval history; faculty master; student strength; laboratories; infrastructure; prescribed documents; validation and authorised submission preparation."
+      ]
+    },
+    {
+      "number": "7.1.7",
+      "title": "Apprenticeship Embedded Degree and Recognition of Prior Learning",
+      "slug": "apprenticeship-prior-learning",
+      "path": "/solutions/higher-education-policy-readiness/apprenticeship-prior-learning",
+      "paragraphs": [
+        "UGC's 2025 guidelines on apprenticeship-embedded degree programmes and recognition of prior learning underscore the need to describe learning achievements beyond conventional classroom formats.",
+        "Clocktos workflow relevance: Configurable credit/course types, skill and workplace learning records, employer/partner data, review approvals and evidence-backed recognition processes. Treat capability beyond core academic records as configuration work unless demonstrated."
+      ]
+    },
+    {
+      "number": "7.1.8",
+      "title": "Student grievance and data protection governance",
+      "slug": "grievance-data-protection",
+      "path": "/solutions/higher-education-policy-readiness/grievance-data-protection",
+      "paragraphs": [
+        "UGC student grievance regulations require institutions to maintain suitable redressal mechanisms. India's Digital Personal Data Protection (DPDP) Act 2023 and Rules 2025 create a changing implementation timetable for relevant privacy obligations. The Rules were notified on 13 November 2025 with phased commencement; some provisions were immediately in force, Rule 4 one year later, and further provisions eighteen months later.",
+        "Clocktos workflow relevance: Student grievance intake/status; restricted case access; role-based records; transparent privacy notices; request handling; retention and deletion policies; logging, backups and incident management where applicable and contractually implemented.",
+        "Publish-safe language: “Protect institutional information through configurable security controls and privacy-conscious implementation; meet applicable obligations through documented institutional processes.”"
+      ]
+    },
+    {
+      "number": "7.1.9",
+      "title": "Guidance for the developer",
+      "slug": "implementation-guidance",
+      "path": "/solutions/higher-education-policy-readiness/implementation-guidance",
+      "paragraphs": [
+        "Create an evergreen, editable policy knowledge hub with Policy / Last reviewed / Official source / Operational implication / Clocktos feature group / Last product verification fields. Do not bake academic rules into marketing copy or product demonstrations as universal values. Avoid presenting Clocktos as a law firm, regulator or accrediting body."
+      ]
+    }
+  ],
+  "mapping": {
+    "title": "Policy-to-product mapping for the developer",
+    "headers": [
+      "Verified policy or framework",
+      "Campus data / process requirement",
+      "Clocktos area to demonstrate",
+      "Mandatory caveat"
+    ],
+    "rows": [
+      [
+        "NEP 2020 + UGC 2025 UG/PG Regulations",
+        "Configurable programme structures, degrees, credit progression and entry/exit",
+        "Academic Master, Curriculum, Student Lifecycle, Examinations",
+        "Rules vary by institution and applicable programme"
+      ],
+      [
+        "UGC CCFUP + NCrF",
+        "Course choice, credit definitions, academic ledger, experiential learning",
+        "Academic & Credit Management",
+        "Configure to official and institution-approved rules"
+      ],
+      [
+        "ABC / APAAR",
+        "Student identity, accurate credit and qualification records",
+        "Student Master, Academic Records, Data Exchange",
+        "Live integration is not presumed"
+      ],
+      [
+        "NBA manuals May 2026",
+        "CO/PO attainment, assessment evidence, improvement",
+        "OBE, Question Bank, Evaluation, Reports",
+        "Programme-specific current manuals apply"
+      ],
+      [
+        "NAAC / IQAC",
+        "Quality records, surveys, action tracking, evidence",
+        "Feedback, IQAC Reporting, Research, Institutional Dashboards",
+        "No assurance of accreditation results"
+      ],
+      [
+        "NIRF parameters",
+        "Teaching, research, outcomes, outreach data",
+        "Institutional Analytics, HR, Academic, Placement",
+        "Discipline-specific and latest templates matter"
+      ],
+      [
+        "AISHE 2025–26",
+        "Dated snapshots and validated institutional statistics",
+        "Student, Faculty, Programme and Infrastructure Masters",
+        "Reference dates and survey fields change"
+      ],
+      [
+        "AICTE APH 2024–2027",
+        "Approvals, faculty, programme and infrastructure records",
+        "Admin, HR, Academic & Infrastructure",
+        "Applicability and renewal depend on institution"
+      ],
+      [
+        "UGC RPL and AEDP 2025",
+        "Learning recognition and apprenticeship records",
+        "Academic, Internship & Assessment",
+        "Configure and validate feature maturity"
+      ],
+      [
+        "UGC Student Grievance Regulations 2023",
+        "Complaint intake, status, access and escalation",
+        "Grievances & Workflow",
+        "Institution retains responsibility for process"
+      ],
+      [
+        "DPDP Act 2023 / Rules 2025",
+        "Notices, lawful processing, safeguards, rights and retention",
+        "Security, Access, Data Governance",
+        "Legal review and phased commencement apply"
+      ]
+    ]
+  },
+  "updates": {
+    "title": "High-priority policy content for a rotating website feature",
+    "items": [
+      "Featured update 1 — UGC 2025: “Is your campus system prepared for flexible UG and PG pathways?”",
+      "Featured update 2 — NBA May 2026: “Move from fragmented OBE spreadsheets to connected evidence.”",
+      "Featured update 3 — AISHE 2025–26: “Create date-aware institutional reporting from trusted source records.”",
+      "Featured update 4 — DPDP privacy: “Data-governance questions every campus ERP implementation should address.”"
+    ]
+  }
+}
