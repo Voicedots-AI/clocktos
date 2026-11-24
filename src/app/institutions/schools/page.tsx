@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
-import { PagePlaceholder } from "@/components/page-placeholder";
-export const metadata: Metadata = { title: "Schools & Education Groups" };
-export default function Page() { return <PagePlaceholder title={"Schools & Education Groups"} />; }
+import { InstitutionPage } from "@/components/institution-page";
+import content from "@/content/institutions.json";
+export const metadata: Metadata = { title: content.pages[3].title, description: content.pages[3].intro };
+export default function Page() { return <InstitutionPage index={3} />; }

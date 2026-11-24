@@ -1,0 +1,71 @@
+{
+  "source": "Clocktos_Corporate_Website_Content_and_Developer_Blueprint_2026.pdf",
+  "sha256": "43cc21c0058fe228187209f3602b172ecd20b9652ccc6cd7ebd1ba9215a5e873",
+  "pages": [
+    {
+      "number": "6.1",
+      "title": "Universities and Multi-Campus Groups",
+      "path": "/institutions/universities",
+      "hero": "One University Network. Connected Operations Across Every Campus.",
+      "intro": "A multi-campus university must balance institutional standards with the independence of individual faculties, colleges and locations. Clocktos can be configured around central oversight and delegated responsibilities, connecting admissions, curricula, academic calendars, examinations, finance, people and quality reporting through appropriate role and campus boundaries.",
+      "items": [
+        "Campus-wise and consolidated dashboards",
+        "faculty/school hierarchies",
+        "academic regulations",
+        "interdepartmental coordination",
+        "multicampus finance visibility",
+        "authorised reporting",
+        "governance controls"
+      ],
+      "cta": "Discuss Multi-Campus ERP Architecture.",
+      "editorialGuidance": ""
+    },
+    {
+      "number": "6.2",
+      "title": "Autonomous and Affiliated Colleges",
+      "path": "/institutions/colleges",
+      "hero": "Academic Independence, Backed by Operational Intelligence.",
+      "intro": "Autonomous colleges and affiliated institutions share a need for accurate records, but not always the same academic authority. Clocktos is designed to accommodate institution-approved curricula, examination processes, teaching structures, university mapping, IQAC activity and student lifecycle workflows.",
+      "items": [
+        "Regulation and syllabus management",
+        "choice-based structures",
+        "exam governance",
+        "CO/PO attainment",
+        "institutional reporting",
+        "fees and staff operations",
+        "parent/student access",
+        "certificates and university-related exports"
+      ],
+      "cta": "Explore ERP for Your College.",
+      "editorialGuidance": ""
+    },
+    {
+      "number": "6.3",
+      "title": "Professional and Specialised Institutions",
+      "path": "/institutions/professional-colleges",
+      "hero": "Designed for Complex Academic and Professional Programmes.",
+      "intro": "Engineering, management, health sciences, arts and science and other specialised institutions require distinct programme rules, reporting responsibilities, laboratories, clinical or internship records and professional outcomes. Clocktos provides a configurable institutional foundation, with programme-specific requirements addressed through scoped configuration and integration.",
+      "items": [
+        "NBA OBE reporting where applicable",
+        "programme and regulatory mappings",
+        "staff workload",
+        "laboratories and assets",
+        "internships and placements",
+        "attendance",
+        "professional examination workflows"
+      ],
+      "cta": "Discuss a Programme-Specific Implementation.",
+      "editorialGuidance": ""
+    },
+    {
+      "number": "6.4",
+      "title": "Schools and Education Groups",
+      "path": "/institutions/schools",
+      "hero": "A Connected School Community, from Classrooms to Families.",
+      "intro": "Clocktos also serves school and education-group needs through student admissions, schedules, attendance, marks, fee management, transport, parents' alerts, school events, staffing and mobile communication.",
+      "items": [],
+      "cta": "Explore Clocktos for Schools.",
+      "editorialGuidance": "The website should keep this as a distinct secondary pathway while preserving higher education as the lead corporate narrative."
+    }
+  ]
+}
