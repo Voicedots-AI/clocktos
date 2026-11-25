@@ -1,0 +1,203 @@
+{
+  "source": "Clocktos_Corporate_Website_Content_and_Developer_Blueprint_2026.pdf",
+  "sha256": "43cc21c0058fe228187209f3602b172ecd20b9652ccc6cd7ebd1ba9215a5e873",
+  "sourcePages": [
+    20,
+    21,
+    22
+  ],
+  "demoInbox": "erp@clocktos.com",
+  "pages": [
+    {
+      "number": "8.1",
+      "title": "About Clocktos",
+      "path": "/company/about",
+      "seo": "About Clocktos Infotech | Education ERP Since 1997",
+      "hero": "Nearly Three Decades of Thinking Beyond Conventional Campus Software.",
+      "intro": "Clocktos Infotech's technology journey began in Chennai in 1997, with early international collaboration and a development presence in Tokyo from 2001. Across the decades, its focus has grown from software development and education administration to connected, mobile-enabled and increasingly intelligent institutional ERP.",
+      "blocks": [
+        {
+          "label": "Section:",
+          "text": "We believe technology should release institutional capability — not create another layer of complexity. The right ERP makes important information available to authorised people, simplifies coordination, strengthens accountability and helps education teams direct more of their energy toward student development.",
+          "title": "Our purpose."
+        },
+        {
+          "label": "Section:",
+          "text": "Universities, colleges and schools operate through interdependent academic and administrative processes. Our approach combines domain-specific modules, institution-focused configuration and long-term operational support to address that reality.",
+          "title": "Built with an understanding of institutions."
+        },
+        {
+          "label": "Section:",
+          "text": "Clocktos product materials document the progression of ERP solutions, mobile applications, academic reporting, geo-enabled attendance, AI-assisted analytics and Black Box Controller capabilities. These are intended to connect everyday campus work with more timely decisions.",
+          "title": "Innovation in service of education."
+        },
+        {
+          "label": "Section:",
+          "text": "To help educational institutions operate with greater clarity, efficiency and confidence through configurable, connected and responsible technology.",
+          "title": "Mission."
+        },
+        {
+          "label": "Section:",
+          "text": "To be a trusted technology partner for educational excellence — making institutional management simpler, more accountable and ready for change.",
+          "title": "Vision."
+        },
+        {
+          "label": "Values:",
+          "text": "Education-domain respect | Dependable service | Responsible innovation | Transparent collaboration | Data stewardship | Continuous improvement."
+        },
+        {
+          "label": "Suggested story timeline:",
+          "text": "1997 — Company established in Chennai; 2001 — Tokyo development activity; 2005 — Clocktos ERP launched; 2010 — AI-based Black Box milestone in profile; 2015 — OBE/NBA partnership milestone; 2021 — NAAC and geofencing references; 2023 — NEP/statutory-report and ABC-data milestone; 2024 — Self-Driven ERP milestone. Confirm dates and wording before animation or publication."
+        },
+        {
+          "label": "CTA:",
+          "text": "Learn How Clocktos Can Partner with Your Institution."
+        }
+      ],
+      "sourceText": "Clocktos Infotech's technology journey began in Chennai in 1997, with early international collaboration and a development presence in Tokyo from 2001. Across the decades, its focus has grown from software development and education administration to connected, mobile-enabled and increasingly intelligent institutional ERP. Section: Our purpose. We believe technology should release institutional capability — not create another layer of complexity. The right ERP makes important information available to authorised people, simplifies coordination, strengthens accountability and helps education teams direct more of their energy toward student development. Section: Built with an understanding of institutions. Universities, colleges and schools operate through interdependent academic and administrative processes. Our approach combines domain-specific modules, institution-focused configuration and long-term operational support to address that reality. Section: Innovation in service of education. Clocktos product materials document the progression of ERP solutions, mobile applications, academic reporting, geo-enabled attendance, AI-assisted analytics and Black Box Controller capabilities. These are intended to connect everyday campus work with more timely decisions. Section: Mission. To help educational institutions operate with greater clarity, efficiency and confidence through configurable, connected and responsible technology. Section: Vision. To be a trusted technology partner for educational excellence — making institutional management simpler, more accountable and ready for change. Values: Education-domain respect | Dependable service | Responsible innovation | Transparent collaboration | Data stewardship | Continuous improvement. Suggested story timeline: 1997 — Company established in Chennai; 2001 — Tokyo development activity; 2005 — Clocktos ERP launched; 2010 — AI-based Black Box milestone in profile; 2015 — OBE/NBA partnership milestone; 2021 — NAAC and geofencing references; 2023 — NEP/statutory-report and ABC-data milestone; 2024 — Self-Driven ERP milestone. Confirm dates and wording before animation or publication. CTA: Learn How Clocktos Can Partner with Your Institution."
+    },
+    {
+      "number": "8.2",
+      "title": "Security, Privacy & Governance",
+      "path": "/trust/security-governance",
+      "seo": "Education ERP Data Security, Privacy & Governance | Clocktos",
+      "hero": "Institutional Trust Begins with Responsible Data Governance.",
+      "intro": "Educational institutions hold sensitive information about students, families, faculty and operations. Clocktos's approach should make secure, authorised access and accountable data management fundamental design considerations across its product and implementation services.",
+      "blocks": [
+        {
+          "label": "Section:",
+          "text": "Configure access according to institution-approved responsibilities and the principle of least privilege. Administrative, academic, financial and student-facing workflows should avoid exposing unrelated sensitive information.",
+          "title": "Controls built around roles."
+        },
+        {
+          "label": "Section:",
+          "text": "Clocktos materials describe encryption, authentication, audit logs, storage controls, backup and recovery. The final website must specify only the controls currently implemented and covered by service agreements, technical architecture and an up-to-date security assessment.",
+          "title": "Protect data through its lifecycle."
+        },
+        {
+          "label": "Section:",
+          "text": "Review collection purposes, notices, permissions, retention, deletion, sharing, grievance handling and processor responsibilities under the laws that apply to the specific deployment. For India, track the phased DPDP legal framework and obtain professional advice for implementation obligations.",
+          "title": "Privacy-aware deployment."
+        },
+        {
+          "label": "Section:",
+          "text": "Sensitive results, disciplinary action, student welfare information and financial decisions should remain subject to trained, authorised review. AI is a support mechanism, not a substitute for responsible institutional decision-making.",
+          "title": "Keep accountability with people."
+        },
+        {
+          "label": "Security proof blocks [publish only if documented]:",
+          "text": "Encryption protocols and key management; MFA/SSO; periodic vulnerability assessment; data centre certifications; backup and recovery objectives; uptime SLAs; breach notification timelines; data location; subprocessors and audit rights."
+        },
+        {
+          "label": "CTA:",
+          "text": "Request a Technical and Security Discussion."
+        }
+      ],
+      "sourceText": "Educational institutions hold sensitive information about students, families, faculty and operations. Clocktos's approach should make secure, authorised access and accountable data management fundamental design considerations across its product and implementation services. Section: Controls built around roles. Configure access according to institution-approved responsibilities and the principle of least privilege. Administrative, academic, financial and student-facing workflows should avoid exposing unrelated sensitive information. Section: Protect data through its lifecycle. Clocktos materials describe encryption, authentication, audit logs, storage controls, backup and recovery. The final website must specify only the controls currently implemented and covered by service agreements, technical architecture and an up-to-date security assessment. Section: Privacy-aware deployment. Review collection purposes, notices, permissions, retention, deletion, sharing, grievance handling and processor responsibilities under the laws that apply to the specific deployment. For India, track the phased DPDP legal framework and obtain professional advice for implementation obligations. Section: Keep accountability with people. Sensitive results, disciplinary action, student welfare information and financial decisions should remain subject to trained, authorised review. AI is a support mechanism, not a substitute for responsible institutional decision-making. Security proof blocks [publish only if documented]: Encryption protocols and key management; MFA/SSO; periodic vulnerability assessment; data centre certifications; backup and recovery objectives; uptime SLAs; breach notification timelines; data location; subprocessors and audit rights. CTA: Request a Technical and Security Discussion."
+    },
+    {
+      "number": "8.3",
+      "title": "Implementation, Onboarding & Support",
+      "path": "/trust/implementation-support",
+      "seo": "Clocktos ERP Implementation, Migration & Support",
+      "hero": "Successful ERP Adoption Is a Process — Not a Software Installation.",
+      "intro": "A campus platform creates value only when academic, administrative and technical teams can use it confidently. Clocktos implementation should combine a clear scope, dependable data migration, process validation, guided training and a practical plan for post-launch support.",
+      "blocks": [
+        {
+          "label": "Implementation stages:",
+          "text": "1. Institution discovery: Review campus structures, academic regulations, operational priorities, process gaps and existing systems. 2. Solution blueprint: Agree modules, permissions, workflow owners, reports, integration requirements and acceptance criteria. 3. Configuration and migration: Configure approved rules, import and reconcile institution-owned data using supported tools and controls. 4. Validation and user testing: Test real institutional scenarios, permission boundaries, report accuracy and data reconciliation with stakeholders. 5. Training and change management: Train leadership, administrators, faculty, students and other role groups based on the chosen modules. 6. Go-live and continuous improvement: Launch in agreed stages, monitor incidents, review adoption and support subsequent changes.",
+          "items": [
+            "Institution discovery: Review campus structures, academic regulations, operational priorities, process gaps and existing systems.",
+            "Solution blueprint: Agree modules, permissions, workflow owners, reports, integration requirements and acceptance criteria.",
+            "Configuration and migration: Configure approved rules, import and reconcile institution-owned data using supported tools and controls.",
+            "Validation and user testing: Test real institutional scenarios, permission boundaries, report accuracy and data reconciliation with stakeholders.",
+            "Training and change management: Train leadership, administrators, faculty, students and other role groups based on the chosen modules.",
+            "Go-live and continuous improvement: Launch in agreed stages, monitor incidents, review adoption and support subsequent changes."
+          ]
+        },
+        {
+          "label": "Section:",
+          "text": "Clocktos's i-Patch approach is described in legacy materials for institution-specific process changes. Every modification should be tested, versioned, signed off and planned for future support.",
+          "title": "Customisation with a governance process."
+        },
+        {
+          "label": "Section:",
+          "text": "Define support hours, escalation levels, severity categories, response targets, service windows and continuity commitments in the signed proposal. Company materials make strong support and fast implementation claims; contractual availability and measured outcomes should be confirmed before those figures become prominent website promises.",
+          "title": "Clear support expectations."
+        },
+        {
+          "label": "Recommended conversion offer:",
+          "text": "“Book a scoped implementation workshop” for groups, universities or projects involving several integrations."
+        },
+        {
+          "label": "CTA:",
+          "text": "Plan Your Clocktos Rollout."
+        }
+      ],
+      "sourceText": "A campus platform creates value only when academic, administrative and technical teams can use it confidently. Clocktos implementation should combine a clear scope, dependable data migration, process validation, guided training and a practical plan for post-launch support. Implementation stages: 1. Institution discovery: Review campus structures, academic regulations, operational priorities, process gaps and existing systems. 2. Solution blueprint: Agree modules, permissions, workflow owners, reports, integration requirements and acceptance criteria. 3. Configuration and migration: Configure approved rules, import and reconcile institution-owned data using supported tools and controls. 4. Validation and user testing: Test real institutional scenarios, permission boundaries, report accuracy and data reconciliation with stakeholders. 5. Training and change management: Train leadership, administrators, faculty, students and other role groups based on the chosen modules. 6. Go-live and continuous improvement: Launch in agreed stages, monitor incidents, review adoption and support subsequent changes. Section: Customisation with a governance process. Clocktos's i-Patch approach is described in legacy materials for institution-specific process changes. Every modification should be tested, versioned, signed off and planned for future support. Section: Clear support expectations. Define support hours, escalation levels, severity categories, response targets, service windows and continuity commitments in the signed proposal. Company materials make strong support and fast implementation claims; contractual availability and measured outcomes should be confirmed before those figures become prominent website promises. Recommended conversion offer: “Book a scoped implementation workshop” for groups, universities or projects involving several integrations. CTA: Plan Your Clocktos Rollout."
+    },
+    {
+      "number": "8.4",
+      "title": "Customer Stories & Trust",
+      "path": "/trust/customer-stories",
+      "seo": "Customer Stories & Trust",
+      "hero": "Institutional Transformation, Told by the Institutions Themselves.",
+      "intro": "Publish a selective set of approved stories — preferably one university, one autonomous college and one professional institution — supported by a real contact-approved testimonial and anonymised product screenshots.",
+      "blocks": [
+        {
+          "label": "Case study structure (template; do not populate with invented results):",
+          "text": "• Institution profile and campus complexity. • Operational problem before Clocktos. • Modules and integrations implemented. • Change-management and rollout approach. • Quantified results verified by the institution (date range and measurement method). • Leadership or user quotation with written consent. • What the institution plans to improve next.",
+          "items": [
+            "Institution profile and campus complexity.",
+            "Operational problem before Clocktos.",
+            "Modules and integrations implemented.",
+            "Change-management and rollout approach.",
+            "Quantified results verified by the institution (date range and measurement method).",
+            "Leadership or user quotation with written consent.",
+            "What the institution plans to improve next."
+          ]
+        },
+        {
+          "label": "Proof data to request:",
+          "text": "Average attendance collection time, exam processing time, ageing of pending approvals, manual reporting hours, timeliness of fee reconciliation, support response performance, adoption by role and legacy systems retired. Publish percentages only after defining a comparable baseline."
+        },
+        {
+          "label": "CTA:",
+          "text": "Speak to Our Team About Relevant References."
+        }
+      ],
+      "sourceText": "Publish a selective set of approved stories — preferably one university, one autonomous college and one professional institution — supported by a real contact-approved testimonial and anonymised product screenshots. Case study structure (template; do not populate with invented results): • Institution profile and campus complexity. • Operational problem before Clocktos. • Modules and integrations implemented. • Change-management and rollout approach. • Quantified results verified by the institution (date range and measurement method). • Leadership or user quotation with written consent. • What the institution plans to improve next. Proof data to request: Average attendance collection time, exam processing time, ageing of pending approvals, manual reporting hours, timeliness of fee reconciliation, support response performance, adoption by role and legacy systems retired. Publish percentages only after defining a comparable baseline. CTA: Speak to Our Team About Relevant References."
+    },
+    {
+      "number": "8.5",
+      "title": "Contact & Book a Demo",
+      "path": "/contact",
+      "seo": "Contact & Book a Demo",
+      "hero": "Tell Us Your Institutional Priorities. We'll Show You a Connected Way Forward.",
+      "intro": "Whether you are reviewing your first institutional ERP or replacing several disconnected systems, begin with a focused conversation about your academic structure, operations, reporting obligations and technology environment.",
+      "blocks": [
+        {
+          "label": "Demo invitation:",
+          "text": "In a 45-minute interactive discussion, explore the areas most relevant to your institution — such as autonomous examination workflows, faculty schedules, credit-aware academics, finance, accreditation data or multi-campus oversight."
+        },
+        {
+          "label": "Suggested form fields:",
+          "text": "Institution name (required); website URL; institution type; country/state/city; number of campuses; approximate student strength range; contact name and designation; business email; telephone; priority interest (multi-select); preferred meeting window; optional message; data-use acknowledgement checkbox."
+        },
+        {
+          "label": "Thank-you copy:",
+          "text": "“Thank you for contacting Clocktos. Your demo request has been received. Our team will review your institutional priorities and respond using your provided contact details.” Only show this after successful form submission."
+        },
+        {
+          "label": "Existing publicly listed India contact, verify before go-live:",
+          "text": "3/17, GST Road, St. Thomas Mount, Chennai, Tamil Nadu 600016, India; +91 99625 90209; md@clocktos.com. The profile also lists erp@clocktos.com, and the existing website lists a New Jersey office. Confirm the definitive sales email and full office information with Clocktos before publication."
+        },
+        {
+          "label": "CTA:",
+          "text": "Request My Institutional Demo."
+        }
+      ],
+      "sourceText": "Whether you are reviewing your first institutional ERP or replacing several disconnected systems, begin with a focused conversation about your academic structure, operations, reporting obligations and technology environment. Demo invitation: In a 45-minute interactive discussion, explore the areas most relevant to your institution — such as autonomous examination workflows, faculty schedules, credit-aware academics, finance, accreditation data or multi-campus oversight. Suggested form fields: Institution name (required); website URL; institution type; country/state/city; number of campuses; approximate student strength range; contact name and designation; business email; telephone; priority interest (multi-select); preferred meeting window; optional message; data-use acknowledgement checkbox. Thank-you copy: “Thank you for contacting Clocktos. Your demo request has been received. Our team will review your institutional priorities and respond using your provided contact details.” Only show this after successful form submission. Existing publicly listed India contact, verify before go-live: 3/17, GST Road, St. Thomas Mount, Chennai, Tamil Nadu 600016, India; +91 99625 90209; md@clocktos.com. The profile also lists erp@clocktos.com, and the existing website lists a New Jersey office. Confirm the definitive sales email and full office information with Clocktos before publication. CTA: Request My Institutional Demo."
+    }
+  ]
+}

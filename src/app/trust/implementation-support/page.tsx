@@ -1,4 +1,4 @@
 import type { Metadata } from "next";
-import { PagePlaceholder } from "@/components/page-placeholder";
-export const metadata: Metadata = { title: "Implementation & Support" };
-export default function Page() { return <PagePlaceholder title={"Implementation & Support"} />; }
+import { CompanyTrustPage } from "@/components/company-trust-pages";
+export const metadata: Metadata = { title: "Clocktos ERP Implementation, Migration & Support" };
+export default function Page() { return <CompanyTrustPage index={2} />; }

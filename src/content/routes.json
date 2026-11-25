@@ -6,6 +6,11 @@
   },
   {
     "group": "Platform",
+    "path": "/platform/capabilities",
+    "title": "Product Capability Directory"
+  },
+  {
+    "group": "Platform",
     "path": "/platform/self-driven-erp",
     "title": "Self-Driven ERP & Black Box Controllers"
   },

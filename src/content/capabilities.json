@@ -1,0 +1,223 @@
+{
+  "source": "Clocktos_Corporate_Website_Content_and_Developer_Blueprint_2026.pdf",
+  "sha256": "43cc21c0058fe228187209f3602b172ecd20b9652ccc6cd7ebd1ba9215a5e873",
+  "title": "Complete Product Capability Directory — 38 Areas",
+  "note": "Clocktos materials identify 21 core integrated modules / 900+ reports in one context, while the later brochure enumerates 38 named functional feature areas. Market these as “capabilities across the connected Clocktos platform” until product management verifies the licensed module taxonomy. Do not show “38 modules” as an unqualified fact or imply every feature is bundled into every package.",
+  "developerNote": "Six filtering categories (Admissions & Students; Academics & Exams; Quality & Reporting; Finance & People; Campus Services; Intelligence & Integration). Each capability opens an SEO-friendly detail view or sectional anchor, with three evidence points: What it solves; What users can do; Why it matters.",
+  "groups": [
+    {
+      "id": "9.1",
+      "title": "Student and academic lifecycle",
+      "items": [
+        {
+          "id": 1,
+          "title": "Student Enrolment & Retention",
+          "description": "Connect enquiries, admissions, registration, student history and progression through organised enrolment workflows."
+        },
+        {
+          "id": 2,
+          "title": "Curriculum Management & Regulations",
+          "description": "Configure programme structures, courses, academic batches and applicable institution-approved regulations."
+        },
+        {
+          "id": 3,
+          "title": "NEP-Aligned Academic Management",
+          "description": "Support flexible academic patterns, credit-aware records and policy-adaptable processes where configured."
+        },
+        {
+          "id": 4,
+          "title": "Staff Schedules & Workload",
+          "description": "Plan faculty assignments, class hours, workload distribution, substitutions and schedule changes."
+        },
+        {
+          "id": 5,
+          "title": "Student Attendance & Marks",
+          "description": "Maintain class attendance and ongoing assessment information with relevant alerts and student views."
+        },
+        {
+          "id": 6,
+          "title": "Semester Marks & Results Analysis",
+          "description": "Consolidate approved examination results and use cohort, course and programme-level analysis."
+        },
+        {
+          "id": 7,
+          "title": "Question Bank Management",
+          "description": "Organise questions with metadata, controlled access and assessment design support."
+        },
+        {
+          "id": 8,
+          "title": "Online Examinations",
+          "description": "Coordinate eligible online examination processes according to institution requirements and enabled integrations."
+        },
+        {
+          "id": 9,
+          "title": "Digital Evaluation",
+          "description": "Manage supported digital marking, evaluation tracking, approvals and results processing."
+        },
+        {
+          "id": 10,
+          "title": "Controller of Examinations",
+          "description": "Bring examination schedules, progress, responsibilities and reporting under COE-led governance."
+        }
+      ]
+    },
+    {
+      "id": "9.2",
+      "title": "Communication, learning support and institutional services",
+      "items": [
+        {
+          "id": 11,
+          "title": "Communication & Collaboration",
+          "description": "Connect institutional messages and agreed collaboration processes across appropriate stakeholder groups."
+        },
+        {
+          "id": 12,
+          "title": "Feedback Management",
+          "description": "Collect, organise and review student, faculty and stakeholder feedback with action follow-up."
+        },
+        {
+          "id": 13,
+          "title": "Library Management",
+          "description": "Support catalogue, circulation, resource availability and supported RFID-enabled library workflows."
+        },
+        {
+          "id": 14,
+          "title": "Finance & Accounting",
+          "description": "Coordinate fee, budget, expense, accounting-related and financial reporting processes."
+        },
+        {
+          "id": 15,
+          "title": "Human Resource Management",
+          "description": "Maintain workforce records, attendance, payroll-related processes, leave and appraisals."
+        },
+        {
+          "id": 16,
+          "title": "Event & Club Management",
+          "description": "Manage events, registrations, logistics, venue use and institutional activities."
+        },
+        {
+          "id": 17,
+          "title": "Purchase & Asset Management",
+          "description": "Handle indents, procurement, inventory, approvals, asset records and maintenance."
+        },
+        {
+          "id": 18,
+          "title": "Transport Management",
+          "description": "Support routes, vehicle information, allocation, maintenance and supported GPS visibility."
+        },
+        {
+          "id": 19,
+          "title": "Hostel & Gate Pass Management",
+          "description": "Coordinate hostel allotment, occupancy, attendance, access and residence workflows."
+        },
+        {
+          "id": 20,
+          "title": "Parent Alerts & Multichannel Messaging",
+          "description": "Provide configured notifications by SMS, WhatsApp, voice, push or email through enabled services."
+        },
+        {
+          "id": 21,
+          "title": "Visitor Management",
+          "description": "Register authorised visitors, manage campus entry records and support security processes."
+        },
+        {
+          "id": 22,
+          "title": "Inward Letters, Follow-up & Reminders",
+          "description": "Track institutional correspondence, ownership, due dates and reminders."
+        },
+        {
+          "id": 23,
+          "title": "Ticketing & Service Requests",
+          "description": "Record and route service needs with status, accountability and resolution history."
+        },
+        {
+          "id": 24,
+          "title": "Office Management & Certificates",
+          "description": "Streamline approved certificates, documentation, meeting workflows and administrative services."
+        }
+      ]
+    },
+    {
+      "id": "9.3",
+      "title": "Student outcomes, community and welfare",
+      "items": [
+        {
+          "id": 25,
+          "title": "Placement & Internship",
+          "description": "Coordinate employers, opportunities, student applications, internships and placement drives."
+        },
+        {
+          "id": 26,
+          "title": "Alumni & Advancement",
+          "description": "Maintain alumni engagement, networking, mentorship, events and advancement activities."
+        },
+        {
+          "id": 27,
+          "title": "Extra-Curricular Management",
+          "description": "Record student participation, activities, achievements and related events."
+        },
+        {
+          "id": 28,
+          "title": "Student Counselling",
+          "description": "Support controlled counselling schedules, referrals and follow-up while protecting confidentiality."
+        },
+        {
+          "id": 29,
+          "title": "Mentor-Mentee Management",
+          "description": "Connect faculty mentoring, student allocation, discussion history and agreed improvement actions."
+        },
+        {
+          "id": 30,
+          "title": "Grievance Management",
+          "description": "Provide appropriate intake, controlled escalation, status and redressal records."
+        }
+      ]
+    },
+    {
+      "id": "9.4",
+      "title": "Governance, infrastructure and intelligence",
+      "items": [
+        {
+          "id": 31,
+          "title": "Task Allocation, Approval & Status Management",
+          "description": "Define ownership, approval hierarchies, reminders and completion trails."
+        },
+        {
+          "id": 32,
+          "title": "Research & Development Management",
+          "description": "Track research projects, grants, activities, publications and relevant documents."
+        },
+        {
+          "id": 33,
+          "title": "Infrastructure & Venue Management",
+          "description": "Organise facility resources, room booking, equipment and maintenance."
+        },
+        {
+          "id": 34,
+          "title": "Medical Care Management",
+          "description": "Support appropriately governed campus health-related administrative records and service coordination; clinical functionality requires validation."
+        },
+        {
+          "id": 35,
+          "title": "Admin Kit, Security & Data Privacy",
+          "description": "Manage institutional roles, access permissions, security-related controls and administrative settings."
+        },
+        {
+          "id": 36,
+          "title": "AI-Based Dashboards",
+          "description": "Present role-specific operational indicators, trends and decision-support views."
+        },
+        {
+          "id": 37,
+          "title": "Black Box Controllers",
+          "description": "Monitor configured thresholds, flag exceptions and support accountable operational follow-through."
+        },
+        {
+          "id": 38,
+          "title": "Third-Party API Integration",
+          "description": "Connect authorised institutional services, devices, communication providers and external systems based on agreed interfaces."
+        }
+      ]
+    }
+  ]
+}

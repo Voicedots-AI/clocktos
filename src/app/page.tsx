@@ -2,6 +2,8 @@ import Link from "next/link";
 import routes from "@/content/routes.json";
 import { CustomerShowcase } from "@/components/customer-showcase";
 import { Hero } from "@/components/hero";
+import { InstitutionalTransformation } from "@/components/institutional-transformation";
+import { WhyClocktos } from "@/components/why-clocktos";
 import { FaqSection } from "@/components/faq-section";
 import { BlackBoxDemo } from "@/components/black-box-demo";
 import { CampusConnections } from "@/components/campus-connections";
@@ -11,6 +13,8 @@ export default function Home() {
   return <>
     <Hero />
     <ProofRibbon />
+    <InstitutionalTransformation />
+    <WhyClocktos />
     <div className="container home-content"><CustomerShowcase /><CampusConnections /><BlackBoxDemo /></div>
     <ComplianceExplorer />
     <div className="container"><FaqSection />

@@ -1,0 +1,14 @@
+{
+  "source": "Clocktos profile journey artwork, page 3, and November 2026 corporate website blueprint, sections 3, 4 and 8.1",
+  "milestones": [
+    { "year": "1997", "title": "Our educational journey begins", "text": "Rooted in Chennai, India.", "x": 60, "y": 395, "cardX": 0, "cardY": 250, "anchor": 355 },
+    { "year": "2001", "title": "A presence in Tokyo", "text": "An international development presence.", "x": 160, "y": 535, "cardX": 90, "cardY": 565, "anchor": 565 },
+    { "year": "2005", "title": "Clocktos ERP launches", "text": "Built for education.", "x": 285, "y": 220, "cardX": 200, "cardY": 65, "anchor": 170 },
+    { "year": "2010", "title": "AI-based Black Box", "text": "An early step towards intelligent oversight.", "x": 365, "y": 330, "cardX": 410, "cardY": 250, "anchor": 335 },
+    { "year": "2015", "title": "OBE and NBA", "text": "Outcome-led academic capabilities.", "x": 440, "y": 480, "cardX": 350, "cardY": 510, "anchor": 510 },
+    { "year": "2021", "title": "NAAC and geofencing", "text": "Quality records and campus attendance.", "x": 575, "y": 175, "cardX": 500, "cardY": 20, "anchor": 130 },
+    { "year": "2023", "title": "NEP and statutory reports", "text": "Academic records and ABC data.", "x": 705, "y": 390, "cardX": 620, "cardY": 420, "anchor": 420 },
+    { "year": "2024", "title": "Self-Driven ERP", "text": "Campus signals. Accountable action.", "x": 850, "y": 260, "cardX": 780, "cardY": 105, "anchor": 215 },
+    { "year": "2026", "title": "One Institution. One Intelligent Ecosystem.", "text": "AI-assisted dashboards. Policy-ready workflows. Connected campus intelligence.", "x": 1020, "y": 465, "cardX": 920, "cardY": 495, "anchor": 495 }
+  ]
+}

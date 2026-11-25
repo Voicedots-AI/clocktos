@@ -1,4 +1,4 @@
 import type { Metadata } from "next";
-import { PagePlaceholder } from "@/components/page-placeholder";
-export const metadata: Metadata = { title: "Security, Privacy & Governance" };
-export default function Page() { return <PagePlaceholder title={"Security, Privacy & Governance"} />; }
+import { CompanyTrustPage } from "@/components/company-trust-pages";
+export const metadata: Metadata = { title: "Education ERP Data Security, Privacy & Governance" };
+export default function Page() { return <CompanyTrustPage index={1} />; }

@@ -1,0 +1,56 @@
+.section { padding-block: 4rem; border-block: 1px solid var(--border); background: var(--background); }
+.heading { display: flex; justify-content: space-between; align-items: flex-end; gap: 3rem; margin-bottom: 2rem; }
+.eyebrow { font-size: .625rem; letter-spacing: .16em; color: var(--brand-blue); font-weight: 700; margin: 0 0 1rem; }
+.heading h2, .heading h1 { color: var(--foreground); font-size: clamp(2rem, 4.5vw, 3.5rem); line-height: 1.1; letter-spacing: -.045em; margin: 0; }
+.heading h2 span { color: var(--brand-blue); }
+.introduction { max-width: 21rem; }
+.introduction p { font-size: .9375rem; line-height: 1.8; margin: 0 0 1rem; }
+.introduction > span { font-size: .5625rem; letter-spacing: .12em; color: var(--muted); }
+.toolbar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .75rem 1rem; margin-bottom: 1.5rem; border-bottom: 1px solid var(--border); padding-bottom: 1rem; }
+.filters { display: flex; flex-wrap: wrap; gap: .375rem; }
+.filters button { font: inherit; font-size: .75rem; padding: .625rem .875rem; min-height: 44px; border: 1px solid transparent; border-radius: 2rem; background: transparent; color: var(--muted); cursor: pointer; }
+.filters button:hover { color: var(--brand-blue); background: var(--surface); }
+.filters button[aria-pressed="true"] { color: white; background: var(--brand-blue); }
+.toolbar > p { font-size: .625rem; margin: 0; color: var(--muted); }
+.grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .875rem; }
+.photo { position: relative; display: block; border: 0; border-radius: .625rem; background: var(--surface); padding: 0; overflow: hidden; aspect-ratio: 1; cursor: pointer; text-align: left; }
+.photo img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .3s ease; }
+.photo:hover img { transform: scale(1.035); }
+.featured { grid-column: span 2; grid-row: span 2; }
+.overlay { display: flex; justify-content: space-between; align-items: flex-end; gap: .5rem; position: absolute; inset: 0; padding: .875rem; background: linear-gradient(transparent 20%, rgb(26 46 167 / 85%)); color: white; opacity: 0; transition: opacity .2s; }
+.photo:hover .overlay, .photo:focus-visible .overlay, .featured .overlay { opacity: 1; }
+.overlay small { display: block; font-size: .5rem; letter-spacing: .05em; margin-bottom: .25rem; }
+.overlay strong { display: block; font-size: .75rem; line-height: 1.4; font-weight: 600; }
+.overlay svg { flex-shrink: 0; }
+.featured .overlay { padding: 1.25rem; }
+.featured .overlay strong { font-size: 1.25rem; }
+.featured .overlay small { font-size: .625rem; }
+.photoNumber { position: absolute; top: .625rem; left: .625rem; display: grid; place-items: center; width: 1.5rem; height: 1.5rem; color: white; background: var(--brand-blue); border-radius: 50%; font-size: .5625rem; }
+.grid:not(.all) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.footer { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-top: 1.5rem; }
+.footer p { margin: 0; font-size: .75rem; }
+.footer a { display: inline-flex; align-items: center; gap: .875rem; font-size: .8125rem; font-weight: 600; min-height: 44px; }
+.breadcrumb { display: flex; gap: .75rem; font-size: .75rem; margin-bottom: 3rem; color: var(--muted); }
+.standalone { padding-top: 2rem; border-top: 0; }
+.standalone .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+.standalone .featured { grid-column: auto; grid-row: auto; }
+.standalone .overlay { opacity: 1; }
+.standalone .overlay strong, .standalone .featured .overlay strong { font-size: 1rem; }
+.standalone .overlay small { font-size: .625rem; }
+.dialog { max-width: min(54rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); width: 54rem; margin: auto; padding: 0; border: 1px solid var(--border); border-radius: 1rem; background: white; color: var(--foreground); overflow: auto; }
+.dialog::backdrop { background: rgb(32 40 70 / 85%); }
+.viewer { padding: 1.25rem; }
+.viewerBar { display: flex; justify-content: space-between; align-items: center; margin-bottom: .75rem; }
+.viewerBar > p { color: var(--brand-blue); font-size: .625rem; font-weight: 700; letter-spacing: .1em; margin: 0; }
+.viewer button { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--border); border-radius: 50%; color: var(--brand-blue); background: white; cursor: pointer; flex-shrink: 0; }
+.viewer button:hover { background: var(--surface); }
+.viewerImage { display: grid; place-items: center; background: var(--surface); min-height: 12rem; }
+.viewerImage img { max-width: 100%; width: auto; max-height: 60dvh; height: auto; object-fit: contain; }
+.viewerBottom { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-top: 1rem; }
+.viewerBottom p { font-size: .625rem; color: var(--muted); margin: 0 0 .25rem; }
+.viewerBottom h2 { font-size: 1.125rem; line-height: 1.4; margin: 0; }
+.viewerBottom span { display: block; font-size: .625rem; color: var(--muted); margin-top: .5rem; }
+.viewerControls { display: flex; gap: .5rem; }
+@media (max-width: 60rem) { .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } .featured { grid-row: auto; aspect-ratio: 2.1; } }
+@media (max-width: 45rem) { .section { padding-block: 2.5rem; } .heading { display: block; } .introduction { margin-top: 1.25rem; max-width: 30rem; } .grid, .grid:not(.all), .standalone .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; } .featured { grid-column: 1 / -1; aspect-ratio: 1.5; } .standalone .featured { grid-column: 1 / -1; } .overlay { opacity: 1; padding: .75rem; } .overlay svg { display: none; } .footer { flex-direction: column; align-items: flex-start; } .filters button { font-size: .6875rem; padding-inline: .75rem; } .standalone .overlay strong { font-size: .75rem; } .viewer { padding: .875rem; } .viewerBottom { align-items: flex-end; } .viewerBottom h2 { font-size: .9375rem; } .viewerControls { gap: .25rem; } }
+@media (prefers-reduced-motion: reduce) { .photo img, .overlay { transition: none; } }

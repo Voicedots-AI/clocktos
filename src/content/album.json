@@ -1,0 +1,107 @@
+{
+  "title": "The Clocktos album",
+  "sourcePage": "/gallery/",
+  "sourcePageId": "10035",
+  "sourceArchive": "www-clocktos-com-20261122-135628-y9wgb4m6h377.wpress",
+  "images": [
+    {
+      "id": "moment-01",
+      "title": "A moment of recognition",
+      "category": "Recognition",
+      "alt": "Two men at a ceremony, one holding a framed presentation.",
+      "src": "/gallery/clocktos-moment-01.webp",
+      "width": 898,
+      "height": 815,
+      "sourcePath": "uploads/2022/11/award-1.jpg",
+      "sourceSha256": "2842db9ebfddd68c580816211253f72e1892df662508b4994c1fd57423902a68"
+    },
+    {
+      "id": "moment-02",
+      "title": "Sharing campus technology",
+      "category": "Institutional moments",
+      "alt": "Three men in an office presenting a tablet to the camera.",
+      "src": "/gallery/clocktos-moment-02.webp",
+      "width": 200,
+      "height": 200,
+      "sourcePath": "uploads/2022/11/award-2.png",
+      "sourceSha256": "7deee9d2bf0b04b97e9268101ed45e21d95dcf7fe09943dd0407163a88ddd437"
+    },
+    {
+      "id": "moment-03",
+      "title": "Institutional conversations",
+      "category": "Institutional moments",
+      "alt": "Three men standing together with a document in an office.",
+      "src": "/gallery/clocktos-moment-03.webp",
+      "width": 200,
+      "height": 200,
+      "sourcePath": "uploads/2022/11/award-3.png",
+      "sourceSha256": "f5f87bbc2b98302ffd06ffdfd92bfb829c1bc552a0c78158fc3d468be061502c"
+    },
+    {
+      "id": "moment-04",
+      "title": "Recognition in good company",
+      "category": "Recognition",
+      "alt": "A group gathered around a presentation at an institutional event.",
+      "src": "/gallery/clocktos-moment-04.webp",
+      "width": 200,
+      "height": 200,
+      "sourcePath": "uploads/2022/11/award-4.jpg",
+      "sourceSha256": "fc7924d7a2bd87e22cc28c26a6f0abc33e54cf97c20689759573c0f998e80352"
+    },
+    {
+      "id": "moment-05",
+      "title": "An award presentation",
+      "category": "Recognition",
+      "alt": "An event photograph of a trophy presentation alongside a recognition message.",
+      "src": "/gallery/clocktos-moment-05.webp",
+      "width": 200,
+      "height": 200,
+      "sourcePath": "uploads/2022/11/award-5.png",
+      "sourceSha256": "f43558779fa975759d80be82f94c540193832eb8fcb2511a0d99a4e641a79faa"
+    },
+    {
+      "id": "moment-06",
+      "title": "Together at an event",
+      "category": "Events",
+      "alt": "A group posing on a red-carpeted stage at an event.",
+      "src": "/gallery/clocktos-moment-06.webp",
+      "width": 200,
+      "height": 200,
+      "sourcePath": "uploads/2022/11/gallery-6.png",
+      "sourceSha256": "5f5647da71b3469f27be2d83ea15284b538802513a80bfd35f373dfee9fdcd0e"
+    },
+    {
+      "id": "moment-07",
+      "title": "A memorable meeting",
+      "category": "Institutional moments",
+      "alt": "Two men posing together indoors in an archival photograph.",
+      "src": "/gallery/clocktos-moment-07.webp",
+      "width": 462,
+      "height": 455,
+      "sourcePath": "uploads/2022/11/award-7.png",
+      "sourceSha256": "4379dd26021dcc77ca24e819722ac982cd1f0a06ac177cb0ec54bc32fc011228"
+    },
+    {
+      "id": "moment-08",
+      "title": "A ceremonial inauguration",
+      "category": "Events",
+      "alt": "Participants gathered around a brass ceremonial lamp.",
+      "src": "/gallery/clocktos-moment-08.webp",
+      "width": 478,
+      "height": 478,
+      "sourcePath": "uploads/2022/11/award-8.png",
+      "sourceSha256": "a479a44e5778684adc7462e4e1ff1ce977bf8724def30f3874060205201f852a"
+    },
+    {
+      "id": "moment-09",
+      "title": "An institutional visit",
+      "category": "Institutional moments",
+      "alt": "Three men posing together during a presentation in an office.",
+      "src": "/gallery/clocktos-moment-09.webp",
+      "width": 200,
+      "height": 200,
+      "sourcePath": "uploads/2022/11/award-9.png",
+      "sourceSha256": "58d2eb6b1c26404ee04a4702183101d61a7f1fca8a052382fa9881ef245b82e9"
+    }
+  ]
+}

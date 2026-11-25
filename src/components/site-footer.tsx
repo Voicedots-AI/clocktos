@@ -1,4 +1,4 @@
-import { ArrowRightIcon, ArrowUpIcon, ArrowUpRightIcon } from "@heroicons/react/24/outline";
+import { ArrowRightIcon, ArrowUpIcon } from "@heroicons/react/24/outline";
 import Image from "next/image";
 import Link from "next/link";
 import styles from "./site-footer.module.css";
@@ -28,20 +28,17 @@ const navigation = [
 ];
 
 export function SiteFooter() {
-  return <footer id="site-footer" className={styles.footer}>
-    <div className={styles.invitation}>
-      <div className={`${styles.invitationInner} container`}>
-        <div>
-          <p className={styles.eyebrow}><span aria-hidden="true" /> Your next chapter starts here</p>
-          <h2>A smarter campus starts<br />with a conversation.</h2>
+  return <>
+    <section id="final-cta" className={styles.invitation} aria-labelledby="final-cta-title">
+      <div className="container">
+        <div className={styles.invitationInner}>
+          <h2 id="final-cta-title">A smarter campus starts with a conversation.</h2>
           <p className={styles.intro}>Your institution. Your priorities. Let’s connect them.</p>
-        </div>
-        <div className={styles.actions}>
-          <Link href="/request-demo" className={styles.demo}>Book a live demo <span aria-hidden="true"><ArrowUpRightIcon className="ui-icon" aria-hidden="true" /></span></Link>
-          <span>A focused, 45-minute walkthrough.</span>
+          <Link href="/request-demo" className={styles.demo}>Book a live demo</Link>
         </div>
       </div>
-    </div>
+    </section>
+    <footer id="site-footer" className={styles.footer}>
     <div className="container">
       <div className={styles.main}>
         <div className={styles.brand}>
@@ -64,5 +61,6 @@ export function SiteFooter() {
         <div><Link href="/trust/security-governance">Security &amp; governance</Link><Link href="/contact">Contact</Link><a href="#" className={styles.top}>Back to top <span aria-hidden="true"><ArrowUpIcon className="ui-icon" aria-hidden="true" /></span></a></div>
       </div>
     </div>
-  </footer>;
+  </footer>
+  </>;
 }

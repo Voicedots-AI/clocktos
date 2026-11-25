@@ -1,15 +1,10 @@
 .footer { background: #080f35; color: #fff; }
-.invitation { position: relative; background: #f0f5fc; border-top: 1px solid var(--border); }
-.invitationInner { display: flex; align-items: center; justify-content: space-between; gap: 3rem; padding-block: 4rem; }
-.eyebrow { display: flex; align-items: center; gap: .625rem; margin: 0 0 1rem; color: var(--brand-blue); font-size: .6875rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
-.eyebrow span { width: 1.5rem; height: 2px; background: var(--brand-cyan); }
-.invitation h2 { margin: 0; color: #101b44; font-size: clamp(2rem, 3.5vw, 3rem); font-weight: 600; line-height: 1.12; letter-spacing: -.035em; }
-.intro { margin: 1rem 0 0; color: var(--muted); font-size: .9375rem; }
-.actions { display: flex; align-items: center; flex-direction: column; gap: .75rem; flex-shrink: 0; }
-.demo { display: inline-flex; align-items: center; justify-content: space-between; gap: 2.5rem; min-height: 3.5rem; padding: 1rem 1.5rem; border-radius: .25rem; background: var(--brand-blue); color: white; font-size: .875rem; font-weight: 600; text-decoration: none; }
-.demo:hover { background: #10217e; text-decoration: none; }
-.demo span { font-size: 1.25rem; line-height: 1; }
-.actions > span { color: var(--muted); font-size: .6875rem; }
+.invitation { background: var(--background); padding-block: 3.5rem; }
+.invitationInner { display: flex; flex-direction: column; align-items: center; padding: 4rem 2rem; border: 1px solid var(--border); border-radius: 1rem; background: var(--surface); text-align: center; box-shadow: inset 0 2px 5px color-mix(in srgb, var(--foreground) 4%, transparent); }
+.invitation h2 { max-width: 42rem; margin: 0; color: var(--foreground); font-size: clamp(1.875rem, 3.5vw, 3rem); font-weight: 600; line-height: 1.15; letter-spacing: -.035em; text-wrap: balance; }
+.intro { max-width: 32rem; margin: 1.25rem 0 1.75rem; color: var(--muted); font-size: 1rem; line-height: 1.7; text-wrap: balance; }
+.demo { display: inline-flex; align-items: center; justify-content: center; min-width: 13rem; min-height: 3.25rem; padding: .875rem 1.75rem; border: 1px solid color-mix(in srgb, var(--background) 35%, var(--brand-blue)); border-radius: 999px; background: var(--brand-blue); color: white; font-size: .875rem; font-weight: 600; text-decoration: none; box-shadow: 3px 4px 0 color-mix(in srgb, var(--brand-blue) 22%, transparent); transition: background .2s, box-shadow .2s, transform .2s; }
+.demo:hover { background: var(--foreground); text-decoration: none; box-shadow: 2px 2px 0 color-mix(in srgb, var(--brand-blue) 22%, transparent); transform: translate(1px, 1px); }
 .main { display: grid; grid-template-columns: 1fr 2fr; gap: 5rem; padding-block: 4rem; }
 .logo { display: inline-flex; padding: .75rem 1rem; border-radius: .25rem; background: white; }
 .logo img { display: block; width: 9rem; height: auto; }
@@ -33,11 +28,14 @@
 .invitation :focus-visible { outline-color: var(--brand-blue); }
 @media (max-width: 64rem) { .main { gap: 2.5rem; } .navigation { gap: 1.25rem; } }
 @media (max-width: 48rem) {
-  .invitationInner { align-items: flex-start; flex-direction: column; gap: 2rem; padding-block: 3rem; }
-  .actions { align-items: flex-start; }
+  .invitation { padding-block: 2.5rem; }
+  .invitationInner { padding: 3rem 1.25rem; }
+  .intro { font-size: .9375rem; }
   .main { grid-template-columns: 1fr; gap: 3rem; padding-block: 3rem 2rem; }
   .description { max-width: 24rem; }
   .navigation { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1.5rem; }
   .bottom { align-items: flex-start; flex-direction: column; gap: .5rem; }
 }
 @media (max-width: 22rem) { .navigation { grid-template-columns: 1fr; } }
+
+@media (prefers-reduced-motion: reduce) { .demo { transition: none; } .demo:hover { transform: none; } }

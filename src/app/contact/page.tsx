@@ -1,4 +1,4 @@
 import type { Metadata } from "next";
-import { PagePlaceholder } from "@/components/page-placeholder";
-export const metadata: Metadata = { title: "Contact" };
-export default function Page() { return <PagePlaceholder title={"Contact"} />; }
+import { ContactDemoPage } from "@/components/company-trust-pages";
+export const metadata: Metadata = { title: "Contact & Book a Demo" };
+export default function Page() { return <ContactDemoPage />; }
