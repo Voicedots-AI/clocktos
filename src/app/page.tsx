@@ -1,5 +1,3 @@
-import Link from "next/link";
-import routes from "@/content/routes.json";
 import { CustomerShowcase } from "@/components/customer-showcase";
 import { Hero } from "@/components/hero";
 import { InstitutionalTransformation } from "@/components/institutional-transformation";
@@ -17,12 +15,10 @@ export default function Home() {
     <ProofRibbon />
     <InstitutionalTransformation />
     <WhyClocktos />
-    <div className="container home-content"><CustomerShowcase /><CampusConnections /><BlackBoxDemo /></div>
+    <div className="container"><CampusConnections /><BlackBoxDemo /></div>
     <ComplianceExplorer />
     <TechnologyIntegrations />
     <ImplementationPlan />
-    <div className="container"><FaqSection />
-    <section className="route-directory" aria-label="Website routes">{Array.from(new Set(routes.map(route => route.group))).map(group => <div key={group}><h2>{group}</h2><ul>{routes.filter(route => route.group === group).map(route => <li key={route.path}><Link href={route.path}>{route.title}</Link></li>)}</ul></div>)}</section>
-    </div>
+    <div className="container"><CustomerShowcase /><FaqSection /></div>
   </>;
 }

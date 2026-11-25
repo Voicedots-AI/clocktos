@@ -4,7 +4,7 @@
   grid-template-columns: 1fr 1fr;
   gap: 3rem;
   min-height: 36rem;
-  margin-bottom: 4rem;
+  margin-block: 4rem;
   padding-inline: clamp(1.5rem, 4vw, 4rem);
   overflow: hidden;
   border-radius: .5rem;
@@ -16,10 +16,8 @@
 .eyebrow span { width: .375rem; height: .375rem; border-radius: 50%; background: var(--brand-cyan); }
 .copy h2 { margin: 0; color: white; font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.08; letter-spacing: -.04em; }
 .copy h2 span { color: #5bd5e7; }
-.description { max-width: 24rem; margin-block: 1.5rem 2rem; color: #bcc8df; font-size: .9375rem; line-height: 1.7; }
-.institutions p { display: flex; flex-direction: column; gap: .25rem; margin: 0; padding-block: .875rem; border-top: 1px solid #ffffff24; }
-.institutions strong { color: #fff; font-size: 1rem; font-weight: 600; }
-.institutions span { color: #b0bfd8; font-size: .75rem; }
+.description { max-width: 29rem; margin-block: 1.5rem 1rem; color: #bcc8df; font-size: .9375rem; line-height: 1.7; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; }
 .link { display: inline-flex; align-items: center; gap: 1rem; margin-top: 1.5rem; color: #fff; font-size: .8125rem; font-weight: 600; text-decoration: none; }
 .link span { color: #5bd5e7; font-size: 1.25rem; }
 .pause { display: flex; align-items: center; gap: .5rem; width: fit-content; min-height: 2.75rem; margin-top: .75rem; color: #bcc8df; font-size: .6875rem; cursor: pointer; }

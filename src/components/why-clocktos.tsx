@@ -13,7 +13,7 @@ const reasons = [
 export function WhyClocktos() {
   return <section id="why-clocktos" className={styles.section} aria-labelledby="why-clocktos-title">
     <div className={`${styles.layout} container`}>
-      <div className={styles.intro}><p className={styles.eyebrow}>MORE THAN A RECORD-KEEPING ERP</p><h2 id="why-clocktos-title">Built to make institutional management <span>more intelligent and accountable.</span></h2><div className={styles.signature} aria-hidden="true"><span /><span /><span /><span /><span /><span /></div></div>
+      <div className={styles.intro}><p className={styles.eyebrow}>WHY CLOCKTOS / MORE THAN A RECORD-KEEPING ERP</p><h2 id="why-clocktos-title">Built to make institutional management <span>more intelligent and accountable.</span></h2><div className={styles.signature} aria-hidden="true"><span /><span /><span /><span /><span /><span /></div></div>
       <div className={styles.reasons}>{reasons.map(({ title, text, icon: Icon }, index) => <article key={title} className={styles.reason}><div className={styles.icon}><Icon width={24} height={24} aria-hidden="true" /></div><div className={styles.copy}><h3>{title}</h3><p>{text}</p></div><span className={styles.index} aria-hidden="true">0{index + 1}</span></article>)}</div>
     </div>
   </section>;

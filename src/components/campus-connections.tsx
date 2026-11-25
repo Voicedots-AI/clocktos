@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { ArrowRightEndOnRectangleIcon, ArrowUpRightIcon, BanknotesIcon, BookOpenIcon, BuildingOffice2Icon, BriefcaseIcon, BeakerIcon, ClipboardDocumentCheckIcon, PauseIcon, PlayIcon, ShieldCheckIcon, StarIcon, UserGroupIcon } from "@heroicons/react/24/outline";
 import { useId, useState, type CSSProperties } from "react";
 import { campusAreas, campusPillars, nodePosition, spokePath, relatedAreas } from "@/lib/campus-map.mjs";
@@ -54,5 +55,6 @@ export function CampusConnections() {
         <p className={styles.caption}>Illustrative relationships · Institution-configured workflows <ArrowUpRightIcon width={16} height={16} aria-hidden="true" /></p>
       </div>
     </div>
+    <div className={styles.sectionAction}><Link href="/solutions">View All Solutions <ArrowUpRightIcon className="ui-icon" width={16} height={16} aria-hidden="true" /></Link></div>
   </section>;
 }

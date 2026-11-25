@@ -8,14 +8,13 @@ export function CustomerShowcase() {
   return (
     <section id="customers" className={styles.section} aria-labelledby="customers-title">
       <div className={styles.copy}>
-        <p className={styles.eyebrow}><span aria-hidden="true" /> Our customer community</p>
-        <h2 id="customers-title">Great institutions.<br />One connected<br /><span>community.</span></h2>
-        <p className={styles.description}>Supporting the people who make education happen. Across classrooms, campuses, and everything in between.</p>
-        <div className={styles.institutions}>
-          <p><strong>Colleges &amp; universities</strong><span>Connected academics and administration</span></p>
-          <p><strong>Schools &amp; education groups</strong><span>A shared foundation for every campus</span></p>
+        <p className={styles.eyebrow}><span aria-hidden="true" /> A long-term commitment to educational technology</p>
+        <h2 id="customers-title">A technology journey<br /><span>that began in 1997.</span></h2>
+        <p className={styles.description}>Clocktos traces its development journey to Chennai in 1997 and its international software activity to Japan from 2001. Its product history includes ERP implementation, mobile services, geo-enabled attendance, academic reporting, AI-assisted analytics and self-driven ERP workflows.</p>
+        <div className={styles.actions}>
+          <Link href="/company/about" className={styles.link}>Meet Clocktos <ArrowUpRightIcon className="ui-icon" width={16} height={16} aria-hidden="true" /></Link>
+          <Link href="/trust/customer-stories" className={styles.link}>See Customer Stories <ArrowUpRightIcon className="ui-icon" width={16} height={16} aria-hidden="true" /></Link>
         </div>
-        <Link href="/trust/customer-stories" className={styles.link}>Discover our customer community <span aria-hidden="true"><ArrowUpRightIcon className="ui-icon" aria-hidden="true" /></span></Link>
         <label className={styles.pause}>
           <input type="checkbox" aria-controls="customer-logo-wall" />
           <span>Pause logo animation</span>

@@ -30,3 +30,8 @@
 .footer a { display: inline-flex; flex-shrink: 0; align-items: center; gap: .625rem; min-height: 44px; font-size: .75rem; font-weight: 600; color: var(--brand-blue); text-decoration: none; }
 @media (max-width: 48rem) { .stages { gap: .25rem; } .stage { --arrow: polygon(0 0, calc(100% - .75rem) 0, 100% 50%, calc(100% - .75rem) 100%, 0 100%, .75rem 50%); flex-direction: column; align-items: flex-start; justify-content: center; gap: .375rem; padding: .875rem 1rem .875rem 1.25rem; } .stages li:first-child .stage { --arrow: polygon(0 0, calc(100% - .75rem) 0, 100% 50%, calc(100% - .75rem) 100%, 0 100%); padding-left: .75rem; } .stageTitle { font-size: .75rem; } .number { font-size: .625rem; } .details { grid-template-columns: 1fr; padding: 1.25rem; gap: 1.25rem; } .details > div + div { border-left: 0; border-top: 1px solid var(--border); padding: 1.25rem 0 0; } .footer { flex-direction: column; align-items: flex-start; } }
 @media (prefers-reduced-motion: reduce) { .arrowFill { transition: none; } .stage[aria-pressed="true"] .arrowFill::after { animation: none; display: none; } }
+
+.intro { max-width: 52rem; margin: 1.25rem 0 0; color: var(--muted); font-size: .875rem; line-height: 1.8; }
+.delivery { display: flex; flex-wrap: wrap; gap: .5rem 0; list-style: none; padding: 0; margin: 1.5rem 0 0; font-size: .6875rem; color: var(--brand-blue); }
+.delivery li { padding-inline: .75rem; border-left: 1px solid var(--border); }
+.delivery li:first-child { padding-left: 0; border: 0; }

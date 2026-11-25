@@ -32,9 +32,11 @@ export function SiteFooter() {
     <section id="final-cta" className={styles.invitation} aria-labelledby="final-cta-title">
       <div className="container">
         <div className={styles.invitationInner}>
-          <h2 id="final-cta-title">A smarter campus starts with a conversation.</h2>
-          <p className={styles.intro}>Your institution. Your priorities. Let’s connect them.</p>
-          <Link href="/request-demo" className={styles.demo}>Book a live demo</Link>
+          <h2 id="final-cta-title">Your next institutional breakthrough starts with one connected conversation.</h2>
+          <p className={styles.intro}>See how Clocktos can connect your academic, operational and governance priorities in an interactive demonstration tailored to your institution.</p>
+          <Link href="/request-demo" className={styles.demo}>Schedule a 45-Minute Live Demo</Link>
+          <Link href="/contact" className={styles.specialist}>Talk to an ERP Specialist</Link>
+          <p className={styles.reassurance}>No obligation. Institution-focused demonstration. Detailed implementation discussion available.</p>
         </div>
       </div>
     </section>

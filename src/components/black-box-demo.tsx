@@ -63,7 +63,7 @@ export function BlackBoxDemo() {
   return <section className={styles.section} aria-labelledby="black-box-heading" id="black-box">
     <div className={styles.heading}>
       <div><p className="eyebrow">The Clocktos difference</p><h2 id="black-box-heading">From campus complexity.<br /><span>To clarity in action.</span></h2></div>
-      <p>Black Box Controllers identify configured exceptions, alert the right people and help teams follow through.</p>
+      <p>A conventional ERP tells you what has happened. Clocktos Black Box Controllers are designed to monitor institution-defined conditions and bring exceptions to the right people.</p>
     </div>
     <div className={styles.panel}>
       <div ref={diagramRef} className={styles.diagram} data-phase={phase} data-kind={scenario.kind}>
@@ -97,6 +97,6 @@ export function BlackBoxDemo() {
       </div>
       <p className={styles.note}>Illustrative workflow. Rules, recipients and actions are configured by your institution.</p>
     </div>
-    <div className={styles.bottom}><p>Monitor. Identify. Alert. Assign. Verify.</p><Link href="/platform/self-driven-erp">Explore Black Box Controllers <ArrowUpRightIcon className="ui-icon" width={16} height={16} aria-hidden="true" /></Link></div>
+    <div className={styles.bottom}><p>Monitor. Identify. Alert. Assign. Verify.</p><Link href="/platform/self-driven-erp">Discover Self-Driven ERP <ArrowUpRightIcon className="ui-icon" width={16} height={16} aria-hidden="true" /></Link></div>
   </section>;
 }

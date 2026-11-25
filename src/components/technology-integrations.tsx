@@ -16,9 +16,9 @@ export function TechnologyIntegrations() {
     <section id="technology-integrations" className={styles.section} aria-labelledby="technology-title">
       <div className={`container ${styles.layout}`}>
         <div className={styles.intro}>
-          <p className={styles.eyebrow}>TECHNOLOGY & INTEGRATIONS</p>
+          <p className={styles.eyebrow}>CONNECT THE SYSTEMS YOUR CAMPUS ALREADY USES</p>
           <h2 id="technology-title">Open to integration.<br /><span>Disciplined in governance.</span></h2>
-          <p className={styles.summary}>Connect the systems your campus already uses.</p>
+          <p className={styles.summary}>Clocktos materials describe integrations or compatible workflows for payment gateways, biometric and RFID attendance, geofencing and GPS, mobile notifications, WhatsApp and messaging, online conferencing, third-party APIs and institutional data imports.</p>
           <Link href="/platform/integrations-deployment" className={styles.link}>View Integrations & Deployment <ArrowUpRightIcon className="ui-icon" width={16} height={16} aria-hidden="true" /></Link>
         </div>
         <div className={styles.overview}>

@@ -68,3 +68,6 @@
 .pillarNode:not(.selected) { color: var(--brand-blue); border-color: var(--brand-indigo); }
 @media (max-width: 40rem) { .pillars { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; } .pillars button { padding: .75rem; gap: .5rem; font-size: .75rem; } .pillarSummary { min-height: 10rem; } }
 @media (prefers-reduced-motion: reduce) { .pillars button { transition: none; } }
+
+.sectionAction { display: flex; justify-content: flex-end; margin-top: 1.25rem; }
+.sectionAction a { display: inline-flex; gap: .5rem; align-items: center; min-height: 2.75rem; font-size: .75rem; font-weight: 600; color: var(--brand-blue); }
