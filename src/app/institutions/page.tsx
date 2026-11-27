@@ -1,4 +1,6 @@
+import { PageSeo } from "@/components/page-seo";
+import { pageMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
-import { PagePlaceholder } from "@/components/page-placeholder";
-export const metadata: Metadata = { title: "Institutions Overview" };
-export default function Page() { return <PagePlaceholder title={"Institutions Overview"} />; }
+import { InstitutionsOverview } from "@/components/institutions-overview";
+export const metadata: Metadata = pageMetadata("/institutions", { title: "Institutions Overview" });
+export default function Page() { return <PageSeo path="/institutions"><InstitutionsOverview /></PageSeo>; }

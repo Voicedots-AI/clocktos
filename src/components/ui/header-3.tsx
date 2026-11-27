@@ -63,7 +63,7 @@ export function Header() {
               <ul className={`${styles.cards} ${group.title === "Company" ? styles.single : ""}`}>
                 {linksFor(group.title).map(item => <li key={item.path}>
                   <NavigationMenu.Link asChild>
-                    <Link className={styles.card} href={item.path} onClick={() => setActive("")}>
+                    <Link className={styles.card} href={item.href || item.path} onClick={() => setActive("")}>
                       <span className={styles.icon}><group.icon width={20} height={20} aria-hidden="true" /></span>
                       <span><span className={styles.title}>{item.title}</span>{descriptions[item.path] && <span className={styles.description}>{descriptions[item.path]}</span>}</span>
                     </Link>
@@ -86,7 +86,7 @@ export function Header() {
             <nav aria-label="Mobile navigation" className={styles.mobileLinks}>
               {groups.map(group => <details key={group.title} className={styles.accordion}>
                 <summary>{group.title}<ChevronDownIcon width={16} height={16} aria-hidden="true" /></summary>
-                <ul>{linksFor(group.title).map(item => <li key={item.path}><Link href={item.path} className={styles.card} onClick={() => setOpen(false)}><span className={styles.icon}><group.icon width={19} height={19} aria-hidden="true" /></span><span className={styles.title}>{item.title}</span></Link></li>)}</ul>
+                <ul>{linksFor(group.title).map(item => <li key={item.path}><Link href={item.href || item.path} className={styles.card} onClick={() => setOpen(false)}><span className={styles.icon}><group.icon width={19} height={19} aria-hidden="true" /></span><span className={styles.title}>{item.title}</span></Link></li>)}</ul>
               </details>)}
             </nav>
             <div className={styles.mobileBottom}><Link href="/request-demo" className={styles.cta} onClick={() => setOpen(false)}>Book a live demo <ArrowUpRightIcon width={16} height={16} aria-hidden="true" /></Link></div>

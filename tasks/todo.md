@@ -1,6 +1,12 @@
 # Homepage implementation tasks
 
-All implementation tasks are pending the WordPress asset delivery and user's next instructions.
+Current priorities and deferrals are recorded in `tasks/plan.md`. The WordPress assets have been delivered and most initial implementation is complete. The initial checklist below is historical, not a current status report.
+
+- [ ] Receive verified, masked current-product images from the user and integrate them into relevant existing product pages; dashboards remain excluded.
+- [x] Remove internal blueprint/developer instructions and case-study templates from customer-facing rendering.
+- [ ] Repeat the publishing review after remaining content/assets are supplied.
+
+## Historical initial checklist
 
 - [ ] 1. Inventory assets and verify reuse rights. Record usable customer logos, masked screenshots, footage licences and missing inputs. Verify no personal student data is exposed. Dependency: asset delivery. Scope: asset inventory and selected public media.
 - [ ] 2. Build announcement banner and video hero. Verify Clocktos palette, readable copy, CTA, muted playback, pause, poster, keyboard access and reduced-motion/static mobile behaviour. Dependency: 1. Scope: header, hero component, homepage and styles.

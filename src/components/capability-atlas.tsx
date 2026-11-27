@@ -43,7 +43,7 @@ export function CapabilityAtlas() {
         </div>
       </div>
     </section>
-    <section className={`${styles.notes} container`} aria-label="Catalogue notes"><details><summary>Implementation note</summary><p>{data.note}</p></details><details><summary>Optional catalogue interaction [developer]</summary><p>{data.developerNote}</p></details></section>
+    <p className={`${styles.notes} container`}>Capabilities depend on the institution’s licensed modules and configuration.</p>
     <section className={styles.close}><div className="container"><p>ONE CONNECTED CLOCKTOS PLATFORM</p><h2>Connect what matters.<br />Govern what happens next.</h2><Link href="/request-demo">Book a live demo<ArrowUpRightIcon className="ui-icon" aria-hidden="true" /></Link></div></section>
   </div>;
 }

@@ -1,0 +1,274 @@
+[
+  {
+    "path": "/company/about",
+    "title": "About Clocktos",
+    "description": "Discover the Clocktos journey since 1997, its education technology focus, purpose, values and approach to connected institutional operations.",
+    "placeholder": false
+  },
+  {
+    "path": "/company/our-journey",
+    "title": "Our Journey",
+    "description": "Explore Our Journey and relevant institution-configured workflows with Clocktos Education ERP.",
+    "placeholder": false,
+    "redirectTo": "/company/about#clocktos-journey"
+  },
+  {
+    "path": "/contact",
+    "title": "Contact",
+    "description": "Contact Clocktos to discuss your institution’s academic, operational, reporting and technology priorities with our education ERP team.",
+    "placeholder": false
+  },
+  {
+    "path": "/gallery",
+    "title": "The Clocktos Album",
+    "description": "Recognition, conversations and shared moments from the Clocktos journey.",
+    "placeholder": false
+  },
+  {
+    "path": "/insights",
+    "title": "Education ERP Insights",
+    "description": "Explore education technology perspectives and product articles from the Clocktos website archive, alongside the higher-education policy hub.",
+    "placeholder": false
+  },
+  {
+    "path": "/insights/policy",
+    "title": "Higher-Education Policy Hub",
+    "description": "Explore academic policy topics and Clocktos workflow relevance, including credit pathways, outcome evidence and institutional reporting.",
+    "placeholder": false
+  },
+  {
+    "path": "/insights/product-updates",
+    "title": "Clocktos Product Article Archive",
+    "description": "Explore archived Clocktos articles about attendance, leave management, transport and institutional workflows. Confirm current availability with our team.",
+    "placeholder": false
+  },
+  {
+    "path": "/insights/thought-leadership",
+    "title": "Education Technology Thought Leadership",
+    "description": "Read archived Clocktos perspectives on education technology, institutional operations, student experiences and connected campus management.",
+    "placeholder": false
+  },
+  {
+    "path": "/institutions/colleges",
+    "title": "Autonomous & Affiliated Colleges",
+    "description": "Explore configurable Clocktos ERP workflows for autonomous and affiliated colleges, including curricula, examinations, student records and quality assurance.",
+    "placeholder": false
+  },
+  {
+    "path": "/institutions",
+    "title": "Institutions Overview",
+    "description": "Explore Clocktos ERP for universities, autonomous and affiliated colleges, professional institutions, schools and education groups.",
+    "placeholder": false
+  },
+  {
+    "path": "/institutions/professional-colleges",
+    "title": "Professional Colleges",
+    "description": "Explore Clocktos ERP for professional institutions with programme-specific academic structures, laboratories, examinations and reporting needs.",
+    "placeholder": false
+  },
+  {
+    "path": "/institutions/schools",
+    "title": "Schools & Education Groups",
+    "description": "Connect school admissions, schedules, attendance, marks, fees, transport and parent communication with configurable Clocktos ERP workflows.",
+    "placeholder": false
+  },
+  {
+    "path": "/institutions/universities",
+    "title": "Universities & Multi-Campus Groups",
+    "description": "Manage academic, financial and administrative functions across university campuses with connected Clocktos ERP workflows and role-based oversight.",
+    "placeholder": false
+  },
+  {
+    "path": "/",
+    "title": "Clocktos Education ERP | Connected Campus Management",
+    "description": "Clocktos brings academics, examinations, finance, campus operations and AI-assisted institutional intelligence together in one configurable Education ERP. Book a live demo.",
+    "placeholder": false
+  },
+  {
+    "path": "/platform/ai-intelligence",
+    "title": "AI & Institutional Intelligence",
+    "description": "Explore Clocktos role-based operational intelligence, analytical views and human-reviewed decision support for educational institutions.",
+    "placeholder": false
+  },
+  {
+    "path": "/platform/capabilities",
+    "title": "Education ERP Capability Directory",
+    "description": "Explore 38 Clocktos capability areas across student records, academics, institutional services, welfare, governance and intelligence.",
+    "placeholder": false
+  },
+  {
+    "path": "/platform/integrations-deployment",
+    "title": "Integrations & Deployment",
+    "description": "Explore Clocktos cloud, on-premises and hybrid deployment options, integration pathways and institution-specific data migration considerations.",
+    "placeholder": false
+  },
+  {
+    "path": "/platform/mobile-experience",
+    "title": "Mobile Experience",
+    "description": "Explore role-appropriate Clocktos mobile workflows for faculty, students, parents and authorised campus teams, subject to enabled modules.",
+    "placeholder": false
+  },
+  {
+    "path": "/platform",
+    "title": "Platform Overview",
+    "description": "Explore the connected Clocktos education ERP platform for student records, academics, examinations, institutional operations and configurable governance.",
+    "placeholder": false
+  },
+  {
+    "path": "/platform/self-driven-erp",
+    "title": "Self-Driven ERP & Black Box Controllers",
+    "description": "See how Clocktos Black Box Controllers monitor configured campus exceptions, route alerts and support accountable actions across institutional operations.",
+    "placeholder": false
+  },
+  {
+    "path": "/request-demo",
+    "title": "Request a Demo",
+    "description": "Request a 45-minute Clocktos ERP demonstration focused on your institution’s academic workflows, campus operations and governance priorities.",
+    "placeholder": false
+  },
+  {
+    "path": "/solutions/academic-nep-credit-management",
+    "title": "Academic & Credit Management",
+    "description": "Explore Clocktos academic ERP for configurable curricula, credits, regulations, student progression and outcome-based education aligned to institutional policy.",
+    "placeholder": false
+  },
+  {
+    "path": "/solutions/accreditation-reporting",
+    "title": "Accreditation & Institutional Reporting",
+    "description": "Organise institutional data and evidence for IQAC, NAAC, NBA, NIRF and AISHE reporting with connected, reviewable Clocktos workflows.",
+    "placeholder": false
+  },
+  {
+    "path": "/solutions/admissions-student-lifecycle",
+    "title": "Admissions & Student Lifecycle",
+    "description": "Connect enquiries, admissions, student records and progression through institution-configured Clocktos student lifecycle workflows.",
+    "placeholder": false
+  },
+  {
+    "path": "/solutions/campus-operations",
+    "title": "Campus Operations & Services",
+    "description": "Connect library, hostel, transport, facilities, events and service requests through Clocktos campus operations workflows.",
+    "placeholder": false
+  },
+  {
+    "path": "/solutions/examinations-outcome-intelligence",
+    "title": "Examinations & Outcome Intelligence",
+    "description": "Unify examination scheduling, question bank workflows, digital evaluation, results analysis and OBE evidence with Clocktos Education ERP.",
+    "placeholder": false
+  },
+  {
+    "path": "/solutions/finance-hr-governance",
+    "title": "Finance, HR & Governance",
+    "description": "Explore connected Clocktos workflows for institutional fees, finance, payroll, workforce records, procurement and administrative approvals.",
+    "placeholder": false
+  },
+  {
+    "path": "/solutions/higher-education-policy-readiness/aicte-approvals",
+    "title": "AICTE Approval Process Handbook 2024–2027",
+    "description": "Explore AICTE Approval Process Handbook 2024–2027 and relevant institution-configured workflows with Clocktos Education ERP.",
+    "placeholder": false
+  },
+  {
+    "path": "/solutions/higher-education-policy-readiness/apprenticeship-prior-learning",
+    "title": "Apprenticeship Embedded Degree and Recognition of Prior Learning",
+    "description": "Explore Apprenticeship Embedded Degree and Recognition of Prior Learning and relevant institution-configured workflows with Clocktos Education ERP.",
+    "placeholder": false
+  },
+  {
+    "path": "/solutions/higher-education-policy-readiness/grievance-data-protection",
+    "title": "Student grievance and data protection governance",
+    "description": "Explore Student grievance and data protection governance and relevant institution-configured workflows with Clocktos Education ERP.",
+    "placeholder": false
+  },
+  {
+    "path": "/solutions/higher-education-policy-readiness/implementation-guidance",
+    "title": "Guidance for the developer",
+    "description": "Explore Guidance for the developer and relevant institution-configured workflows with Clocktos Education ERP.",
+    "placeholder": false,
+    "redirectTo": "/solutions/higher-education-policy-readiness"
+  },
+  {
+    "path": "/solutions/higher-education-policy-readiness/naac-iqac",
+    "title": "NAAC, IQAC and continuous quality assurance",
+    "description": "Explore NAAC, IQAC and continuous quality assurance and relevant institution-configured workflows with Clocktos Education ERP.",
+    "placeholder": false
+  },
+  {
+    "path": "/solutions/higher-education-policy-readiness/ncrf-abc-apaar",
+    "title": "NCrF, ABC and APAAR",
+    "description": "Explore NCrF, ABC and APAAR and relevant institution-configured workflows with Clocktos Education ERP.",
+    "placeholder": false
+  },
+  {
+    "path": "/solutions/higher-education-policy-readiness/nep-ugc-academic-pathways",
+    "title": "NEP 2020 and the UGC 2025 UG/PG Regulations",
+    "description": "Explore NEP 2020 and the UGC 2025 UG/PG Regulations and relevant institution-configured workflows with Clocktos Education ERP.",
+    "placeholder": false
+  },
+  {
+    "path": "/solutions/higher-education-policy-readiness/nirf-aishe",
+    "title": "NIRF and AISHE reporting intelligence",
+    "description": "Explore NIRF and AISHE reporting intelligence and relevant institution-configured workflows with Clocktos Education ERP.",
+    "placeholder": false
+  },
+  {
+    "path": "/solutions/higher-education-policy-readiness/obe-nba",
+    "title": "Outcome-Based Education and NBA's May 2026 Manuals",
+    "description": "Explore Outcome-Based Education and NBA's May 2026 Manuals and relevant institution-configured workflows with Clocktos Education ERP.",
+    "placeholder": false
+  },
+  {
+    "path": "/solutions/higher-education-policy-readiness",
+    "title": "Policy & Quality Readiness",
+    "description": "Explore Policy & Quality Readiness and relevant institution-configured workflows with Clocktos Education ERP.",
+    "placeholder": false
+  },
+  {
+    "path": "/solutions/higher-education-policy-readiness/policy-product-mapping",
+    "title": "Policy-to-product mapping",
+    "description": "Explore the relationship between academic policy requirements, institutional records and relevant Clocktos workflow groups.",
+    "placeholder": false
+  },
+  {
+    "path": "/solutions/higher-education-policy-readiness/policy-updates",
+    "title": "Featured Policy Updates",
+    "description": "Explore Featured Policy Updates and relevant institution-configured workflows with Clocktos Education ERP.",
+    "placeholder": false
+  },
+  {
+    "path": "/solutions",
+    "title": "Education ERP Solutions",
+    "description": "Explore Clocktos solutions for admissions, academics, examinations, accreditation, finance, campus operations and student success.",
+    "placeholder": false
+  },
+  {
+    "path": "/solutions/student-success-employability",
+    "title": "Student Success & Employability",
+    "description": "Explore Clocktos workflows for mentoring, counselling, student feedback, placement, internships and alumni engagement.",
+    "placeholder": false
+  },
+  {
+    "path": "/trust/customer-stories",
+    "title": "Customer Stories",
+    "description": "Discuss relevant Clocktos institutional references and explore the evidence needed for verified customer transformation stories.",
+    "placeholder": false
+  },
+  {
+    "path": "/trust/faqs",
+    "title": "Clocktos ERP Frequently Asked Questions",
+    "description": "Answers about Clocktos ERP, implementation, integrations, mobile access, academic workflows, institutional data and human oversight.",
+    "placeholder": false
+  },
+  {
+    "path": "/trust/implementation-support",
+    "title": "Implementation & Support",
+    "description": "Explore the Clocktos implementation approach, including discovery, configuration, migration, validation, training, adoption and agreed support.",
+    "placeholder": false
+  },
+  {
+    "path": "/trust/security-governance",
+    "title": "Security, Privacy & Governance",
+    "description": "Explore institutional access, data stewardship and security considerations to discuss when planning a Clocktos ERP implementation.",
+    "placeholder": false
+  }
+]

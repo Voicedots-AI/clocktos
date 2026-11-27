@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { CustomerShowcase } from "@/components/customer-showcase";
 import { Hero } from "@/components/hero";
 import { InstitutionalTransformation } from "@/components/institutional-transformation";
@@ -22,3 +24,5 @@ export default function Home() {
     <div className="container"><CustomerShowcase /><FaqSection /></div>
   </>;
 }
+
+export const metadata: Metadata = pageMetadata("/");

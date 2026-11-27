@@ -1,0 +1,452 @@
+[
+  {
+    "source": "/home",
+    "destination": "/",
+    "statusCode": 301
+  },
+  {
+    "source": "/about",
+    "destination": "/company/about",
+    "statusCode": 301
+  },
+  {
+    "source": "/product",
+    "destination": "/platform",
+    "statusCode": 301
+  },
+  {
+    "source": "/technology",
+    "destination": "/platform/integrations-deployment",
+    "statusCode": 301
+  },
+  {
+    "source": "/contact-us",
+    "destination": "/contact",
+    "statusCode": 301
+  },
+  {
+    "source": "/our-milestones",
+    "destination": "/company/about#clocktos-journey",
+    "statusCode": 301
+  },
+  {
+    "source": "/blogs",
+    "destination": "/insights",
+    "statusCode": 301
+  },
+  {
+    "source": "/faqs",
+    "destination": "/trust/faqs",
+    "statusCode": 301
+  },
+  {
+    "source": "/admissions-management",
+    "destination": "/solutions/admissions-student-lifecycle",
+    "statusCode": 301
+  },
+  {
+    "source": "/enquiry-management",
+    "destination": "/solutions/admissions-student-lifecycle",
+    "statusCode": 301
+  },
+  {
+    "source": "/examination-management",
+    "destination": "/solutions/examinations-outcome-intelligence",
+    "statusCode": 301
+  },
+  {
+    "source": "/accounting-financial-management",
+    "destination": "/solutions/finance-hr-governance",
+    "statusCode": 301
+  },
+  {
+    "source": "/human-resource-management",
+    "destination": "/solutions/finance-hr-governance",
+    "statusCode": 301
+  },
+  {
+    "source": "/nep-compliant-academic-management",
+    "destination": "/solutions/academic-nep-credit-management",
+    "statusCode": 301
+  },
+  {
+    "source": "/black-box-controllers",
+    "destination": "/platform/self-driven-erp",
+    "statusCode": 301
+  },
+  {
+    "source": "/artificial-intellgence",
+    "destination": "/platform/ai-intelligence",
+    "statusCode": 301
+  },
+  {
+    "source": "/machine-learning",
+    "destination": "/platform/ai-intelligence",
+    "statusCode": 301
+  },
+  {
+    "source": "/business-intelligence",
+    "destination": "/platform/ai-intelligence",
+    "statusCode": 301
+  },
+  {
+    "source": "/app",
+    "destination": "/platform/mobile-experience",
+    "statusCode": 301
+  },
+  {
+    "source": "/ai-based-dashboard",
+    "destination": "/platform/ai-intelligence",
+    "statusCode": 301
+  },
+  {
+    "source": "/third-party-apis-integration",
+    "destination": "/platform/integrations-deployment",
+    "statusCode": 301
+  },
+  {
+    "source": "/student-information-management",
+    "destination": "/platform/capabilities#capability-1",
+    "statusCode": 301
+  },
+  {
+    "source": "/curriculum-management-and-regulations",
+    "destination": "/platform/capabilities#capability-2",
+    "statusCode": 301
+  },
+  {
+    "source": "/staff-schedule-and-workload",
+    "destination": "/platform/capabilities#capability-4",
+    "statusCode": 301
+  },
+  {
+    "source": "/semester-marks-and-result-analysis",
+    "destination": "/platform/capabilities#capability-6",
+    "statusCode": 301
+  },
+  {
+    "source": "/question-bank-management",
+    "destination": "/platform/capabilities#capability-7",
+    "statusCode": 301
+  },
+  {
+    "source": "/digital-valuation-system",
+    "destination": "/platform/capabilities#capability-9",
+    "statusCode": 301
+  },
+  {
+    "source": "/controller-of-examinations",
+    "destination": "/platform/capabilities#capability-10",
+    "statusCode": 301
+  },
+  {
+    "source": "/communication-and-collaboration-management",
+    "destination": "/platform/capabilities#capability-11",
+    "statusCode": 301
+  },
+  {
+    "source": "/feedback-management",
+    "destination": "/platform/capabilities#capability-12",
+    "statusCode": 301
+  },
+  {
+    "source": "/library-management",
+    "destination": "/platform/capabilities#capability-13",
+    "statusCode": 301
+  },
+  {
+    "source": "/fees-collection-management",
+    "destination": "/platform/capabilities#capability-14",
+    "statusCode": 301
+  },
+  {
+    "source": "/event-management-event-request-approval-and-follow-up",
+    "destination": "/platform/capabilities#capability-16",
+    "statusCode": 301
+  },
+  {
+    "source": "/inventory-management",
+    "destination": "/platform/capabilities#capability-17",
+    "statusCode": 301
+  },
+  {
+    "source": "/purchase-and-asset-management",
+    "destination": "/platform/capabilities#capability-17",
+    "statusCode": 301
+  },
+  {
+    "source": "/transport-management",
+    "destination": "/platform/capabilities#capability-18",
+    "statusCode": 301
+  },
+  {
+    "source": "/hostel-management",
+    "destination": "/platform/capabilities#capability-19",
+    "statusCode": 301
+  },
+  {
+    "source": "/parent-alerts-in-clocktos-erp",
+    "destination": "/platform/capabilities#capability-20",
+    "statusCode": 301
+  },
+  {
+    "source": "/visitor-management-system",
+    "destination": "/platform/capabilities#capability-21",
+    "statusCode": 301
+  },
+  {
+    "source": "/inwards-letters-follow-up-and-reminders",
+    "destination": "/platform/capabilities#capability-22",
+    "statusCode": 301
+  },
+  {
+    "source": "/office-management",
+    "destination": "/platform/capabilities#capability-24",
+    "statusCode": 301
+  },
+  {
+    "source": "/placement-and-internship",
+    "destination": "/platform/capabilities#capability-25",
+    "statusCode": 301
+  },
+  {
+    "source": "/alumni-management",
+    "destination": "/platform/capabilities#capability-26",
+    "statusCode": 301
+  },
+  {
+    "source": "/extra-curricular-management",
+    "destination": "/platform/capabilities#capability-27",
+    "statusCode": 301
+  },
+  {
+    "source": "/student-counseling",
+    "destination": "/platform/capabilities#capability-28",
+    "statusCode": 301
+  },
+  {
+    "source": "/mentor-mentee-management",
+    "destination": "/platform/capabilities#capability-29",
+    "statusCode": 301
+  },
+  {
+    "source": "/grievances-management",
+    "destination": "/platform/capabilities#capability-30",
+    "statusCode": 301
+  },
+  {
+    "source": "/task-allocation-approval-and-status-management",
+    "destination": "/platform/capabilities#capability-31",
+    "statusCode": 301
+  },
+  {
+    "source": "/research-and-development",
+    "destination": "/platform/capabilities#capability-32",
+    "statusCode": 301
+  },
+  {
+    "source": "/infrastructure-and-venue-management",
+    "destination": "/platform/capabilities#capability-33",
+    "statusCode": 301
+  },
+  {
+    "source": "/medical-care-management",
+    "destination": "/platform/capabilities#capability-34",
+    "statusCode": 301
+  },
+  {
+    "source": "/admin-kit-security-and-data-privacy",
+    "destination": "/platform/capabilities#capability-35",
+    "statusCode": 301
+  },
+  {
+    "source": "/gps",
+    "destination": "/platform/integrations-deployment",
+    "statusCode": 301
+  },
+  {
+    "source": "/cloud",
+    "destination": "/platform/integrations-deployment",
+    "statusCode": 301
+  },
+  {
+    "source": "/rfid",
+    "destination": "/platform/integrations-deployment",
+    "statusCode": 301
+  },
+  {
+    "source": "/bio",
+    "destination": "/platform/integrations-deployment",
+    "statusCode": 301
+  },
+  {
+    "source": "/info-kiosk",
+    "destination": "/platform/integrations-deployment",
+    "statusCode": 301
+  },
+  {
+    "source": "/face-reader",
+    "destination": "/platform/integrations-deployment",
+    "statusCode": 301
+  },
+  {
+    "source": "/sms",
+    "destination": "/platform/integrations-deployment",
+    "statusCode": 301
+  },
+  {
+    "source": "/voice",
+    "destination": "/platform/integrations-deployment",
+    "statusCode": 301
+  },
+  {
+    "source": "/smart-card",
+    "destination": "/platform/integrations-deployment",
+    "statusCode": 301
+  },
+  {
+    "source": "/qr-code",
+    "destination": "/platform/integrations-deployment",
+    "statusCode": 301
+  },
+  {
+    "source": "/clocktos-offers-a-remedy-for-this-cumbersome-physical-attendance-system",
+    "destination": "/insights/clocktos-offers-a-remedy-for-this-cumbersome-physical-attendance-system",
+    "statusCode": 301
+  },
+  {
+    "source": "/clocktos-erp-software-for-student-attendance-management",
+    "destination": "/insights/clocktos-erp-software-for-student-attendance-management",
+    "statusCode": 301
+  },
+  {
+    "source": "/are-you-feeling-overwhelmed-with-managing-your-teams-attendance",
+    "destination": "/insights/are-you-feeling-overwhelmed-with-managing-your-teams-attendance",
+    "statusCode": 301
+  },
+  {
+    "source": "/cutting-edge-technology-at-your-fingertips-transform-teaching-learning-and-evaluation-with-clocktos-education-erp",
+    "destination": "/insights/cutting-edge-technology-at-your-fingertips-transform-teaching-learning-and-evaluation-with-clocktos-education-erp",
+    "statusCode": 301
+  },
+  {
+    "source": "/reach-new-height-of-excellence-with-our-erp-software",
+    "destination": "/insights/reach-new-height-of-excellence-with-our-erp-software",
+    "statusCode": 301
+  },
+  {
+    "source": "/clocktos-education-erp-the-modernistic-approach-for-school-leaders",
+    "destination": "/insights/clocktos-education-erp-the-modernistic-approach-for-school-leaders",
+    "statusCode": 301
+  },
+  {
+    "source": "/harness-your-schools-efficiency-with-clocktos-comprehensive-solutions",
+    "destination": "/insights/harness-your-schools-efficiency-with-clocktos-comprehensive-solutions",
+    "statusCode": 301
+  },
+  {
+    "source": "/easily-submit-a-leave-application-and-get-it-approved-or-denied-quickly-based-on-their-staffs-hierarchy",
+    "destination": "/insights/easily-submit-a-leave-application-and-get-it-approved-or-denied-quickly-based-on-their-staffs-hierarchy",
+    "statusCode": 301
+  },
+  {
+    "source": "/the-benefits-of-clocktos-an-ai-based-transport-app-for-educational-institutions",
+    "destination": "/insights/the-benefits-of-clocktos-an-ai-based-transport-app-for-educational-institutions",
+    "statusCode": 301
+  },
+  {
+    "source": "/introducing-clocktos-the-future-of-school-transportation",
+    "destination": "/insights/introducing-clocktos-the-future-of-school-transportation",
+    "statusCode": 301
+  },
+  {
+    "source": "/track-your-academic-progress-like-a-pro-with-clocktos-the-ultimate-leave-management-app",
+    "destination": "/insights/track-your-academic-progress-like-a-pro-with-clocktos-the-ultimate-leave-management-app",
+    "statusCode": 301
+  },
+  {
+    "source": "/how-clocktos-is-transforming-the-way-students-manage-their-leaves-and-od",
+    "destination": "/insights/how-clocktos-is-transforming-the-way-students-manage-their-leaves-and-od",
+    "statusCode": 301
+  },
+  {
+    "source": "/how-clocktos-can-help-you-streamline-your-time-off-requests",
+    "destination": "/insights/how-clocktos-can-help-you-streamline-your-time-off-requests",
+    "statusCode": 301
+  },
+  {
+    "source": "/say-goodbye-to-leave-management-hassles-with-clocktos",
+    "destination": "/insights/say-goodbye-to-leave-management-hassles-with-clocktos",
+    "statusCode": 301
+  },
+  {
+    "source": "/the-benefits-of-using-clocktos-for-leave-management-in-your-organization",
+    "destination": "/insights/the-benefits-of-using-clocktos-for-leave-management-in-your-organization",
+    "statusCode": 301
+  },
+  {
+    "source": "/how-clocktos-brings-efficiency-and-transparency-to-leave-management",
+    "destination": "/insights/how-clocktos-brings-efficiency-and-transparency-to-leave-management",
+    "statusCode": 301
+  },
+  {
+    "source": "/why-clocktos-erp-software-makes-managing-attendance-easy-and-simple",
+    "destination": "/insights/why-clocktos-erp-software-makes-managing-attendance-easy-and-simple",
+    "statusCode": 301
+  },
+  {
+    "source": "/why-clocktos-erp-is-the-ultimate-management-solution-for-success-of-your-institute",
+    "destination": "/insights/why-clocktos-erp-is-the-ultimate-management-solution-for-success-of-your-institute",
+    "statusCode": 301
+  },
+  {
+    "source": "/why-clocktos-erp-software-is-the-best-for-streamlining-your-operations",
+    "destination": "/insights/why-clocktos-erp-software-is-the-best-for-streamlining-your-operations",
+    "statusCode": 301
+  },
+  {
+    "source": "/maximizing-productivity-all-about-the-strength-of-clocktos-erp-software",
+    "destination": "/insights/maximizing-productivity-all-about-the-strength-of-clocktos-erp-software",
+    "statusCode": 301
+  },
+  {
+    "source": "/increase-education-management-with-clocktos-education-erp-a-futuristic-solution",
+    "destination": "/insights/increase-education-management-with-clocktos-education-erp-a-futuristic-solution",
+    "statusCode": 301
+  },
+  {
+    "source": "/elevating-education-the-power-of-transformative-learning-experiences",
+    "destination": "/insights/elevating-education-the-power-of-transformative-learning-experiences",
+    "statusCode": 301
+  },
+  {
+    "source": "/empowering-students-with-erp-revolutionizing-educational-experiences",
+    "destination": "/insights/empowering-students-with-erp-revolutionizing-educational-experiences",
+    "statusCode": 301
+  },
+  {
+    "source": "/adapting-amidst-adversity-the-evolution-of-student-learning-in-the-post-covid-era",
+    "destination": "/insights/adapting-amidst-adversity-the-evolution-of-student-learning-in-the-post-covid-era",
+    "statusCode": 301
+  },
+  {
+    "source": "/empowering-institutions-a-deep-dive-into-clocktos-erps-role-based-access-control",
+    "destination": "/insights/empowering-institutions-a-deep-dive-into-clocktos-erps-role-based-access-control",
+    "statusCode": 301
+  },
+  {
+    "source": "/from-admissions-to-alumni-managing-the-educational-lifecycle-with-clocktos-erp",
+    "destination": "/insights/from-admissions-to-alumni-managing-the-educational-lifecycle-with-clocktos-erp",
+    "statusCode": 301
+  },
+  {
+    "source": "/harnessing-data-how-clocktos-erps-reporting-tools-drive-informed-decision-making",
+    "destination": "/insights/harnessing-data-how-clocktos-erps-reporting-tools-drive-informed-decision-making",
+    "statusCode": 301
+  },
+  {
+    "source": "/say-goodbye-to-leave-management-hassles-with-clocktos-2",
+    "destination": "/insights/say-goodbye-to-leave-management-hassles-with-clocktos",
+    "statusCode": 301
+  }
+]

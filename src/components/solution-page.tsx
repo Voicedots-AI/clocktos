@@ -24,13 +24,13 @@ export function SolutionPage({ index }: { index: number }) {
       </div>
     </section>
     <div className={`${styles.content} container`}>
-      <aside className={styles.contents} aria-label="On this page"><span className={styles.sectionNumber}>{page.number}</span><h2>{page.title}</h2><nav>{page.blocks.map((block, i) => block.label === "Callout" ? null : <a key={i} href={`#solution-block-${i}`}><span>{String(i + 1).padStart(2, '0')}</span>{block.title || (block.kind === "cards" ? page.title : block.label)}</a>)}</nav></aside>
+      <aside className={styles.contents} aria-label="On this page"><span className={styles.sectionNumber}>{page.number}</span><h2>{page.title}</h2><nav>{page.blocks.map((block, i) => block.label === "Callout" ? null : <a key={i} href={`#solution-block-${i}`}><span>{String(i + 1).padStart(2, '0')}</span>{block.title || (block.kind === "cards" ? page.title : block.label === "Demo storyboard" ? "Example examination workflow" : block.label)}</a>)}</nav></aside>
       <div className={styles.blocks}>
         {page.blocks.map((block, i) => <section id={`solution-block-${i}`} key={i} className={`${styles.block} ${block.kind === "section" ? styles.editorial : block.kind === "cards" ? styles.cardSection : block.kind === "list" ? styles.listSection : styles.note}`}>
           {block.kind === "section" ? <><span className={styles.blockNumber} aria-hidden="true">{String(i + 1).padStart(2, '0')}</span><h2>{block.title}</h2><p>{block.text}</p></> : block.kind === "cards" ? <><div className={styles.cards}>{block.items?.map((item, j) => {
             const split = item.indexOf(':');
             return <article key={item}><div className={styles.cardTop}><Icon width={24} height={24} aria-hidden="true" /><span aria-hidden="true">{String(j + 1).padStart(2, '0')}</span></div>{split >= 0 ? <><h3>{item.slice(0, split + 1)}</h3><p>{item.slice(split + 1).trim()}</p></> : <p>{item}</p>}</article>;
-          })}</div></> : block.kind === "list" ? <><h2>{block.label}</h2><ul className={styles.capabilities}>{block.items?.map(item => <li key={item}><ArrowRightIcon className="ui-icon" aria-hidden="true" />{item}</li>)}</ul></> : <>{block.label !== "Callout" && <h2>{block.label}</h2>}<p>{block.text}</p></>}
+          })}</div></> : block.kind === "list" ? <><h2>{block.label === "Demo storyboard" ? "Example examination workflow" : block.label}</h2><ul className={styles.capabilities}>{block.items?.map(item => <li key={item}><ArrowRightIcon className="ui-icon" aria-hidden="true" />{item}</li>)}</ul></> : <>{block.label !== "Callout" && <h2>{block.label === "Demo storyboard" ? "Example examination workflow" : block.label}</h2>}<p>{block.text}</p></>}
         </section>)}
       </div>
     </div>

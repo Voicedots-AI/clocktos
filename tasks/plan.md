@@ -1,15 +1,25 @@
 # Clocktos homepage direction
 
-Status: planning only. Implementation waits for the user's WordPress assets and next instructions. No website source changes are part of this step.
+Status: implementation in progress. The initial reference plan below is historical; current decisions and remaining work take priority.
+
+## Current decisions and remaining work — 26 November 2026
+
+- [ ] **Real product imagery — waiting for the user.** The user will provide verified, masked current-product images later. Once supplied, review for personal data, confirm screen context and replace the relevant conceptual/profile imagery. Do not generate substitute product screenshots or present illustrative UI as actual software.
+- **Dashboards are excluded by the founder.** Receiving product images does not authorise adding a dashboard section.
+- [x] **Remove internal instructions from public pages.** Remove blueprint source-note panels, case-study templates, proof-collection instructions, editorial labels, empty review records and developer guidance from the rendered website. Keep original source content in repository JSON and task documentation for reference. Keep customer-facing availability and governance qualifications.
+- [ ] **Final publishing review.** After the remaining content and real imagery arrive, recheck all customer-facing pages for internal notes, unsupported claims, image masking and layout quality.
+- **Deferred:** form submission/link routing, CMS and policy review records will be addressed later. No implementation of these is included in the current cleanup.
+- [x] **Institutions Overview:** a responsive directory introduces the four existing institution-specific pages with concise summaries and direct links.
+- [x] **Our Journey:** desktop/mobile navigation opens the existing About timeline directly. The old `/company/our-journey` URL redirects there and is excluded from the sitemap.
 
 ## Reference mapping
 
 - Serosoft (https://serosoft.com/): full-width educational background video behind Clocktos headline and demo CTA. Use a blue overlay, readable HTML text, muted playback, pause control, poster fallback, reduced-motion handling and no autoplay download on constrained/mobile connections by default. Target an edited 10–15 second loop, around 3–5 MB, subject to measured quality.
-- Ellucian (https://www.ellucian.com/): large product showcase with desktop dashboard and mobile panels; use real masked Clocktos screenshots, feature labels and keyboard-accessible previous/next controls. This is an interactive product component, not stock dashboard footage.
+- Ellucian (https://www.ellucian.com/): original reference for product presentation. Dashboard implementation is now excluded by the founder; verified product imagery is pending user delivery.
 - Digii (https://digiicampus.com/): reproduce the supplied slim announcement-banner treatment using Clocktos blue/cyan and its own announcement. Working assumption: “copy as it is” refers to layout and interaction, not the competitor's event announcement. Proposed text: “Explore self-driven campus operations with Clocktos” / “Book a live demo →”. Confirm exact design expectations when implementing.
 - Superset (https://joinsuperset.com/university): customer proof section with slow, opposing vertical logo columns, edge fades, pause control and static mobile/reduced-motion layout. Use actual approved Clocktos customer assets. Keep names legible; decorative duplicate logos hidden from assistive technology.
 
-Proposed flow: announcement → navigation → video hero → customer proof → platform outcomes → product/dashboard showcase → Black Box workflow → solutions → customer story → demo CTA → footer.
+Current homepage flow: announcement/navigation → video hero → proof ribbon → institutional transformation → Why Clocktos → combined pillars/campus map → Black Box workflow → policy diagram → integrations → implementation → history/customer proof → FAQ → demo CTA → footer. No dashboard section.
 
 ## Video shortlist
 

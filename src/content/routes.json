@@ -147,7 +147,8 @@
   {
     "group": "Company",
     "path": "/company/our-journey",
-    "title": "Our Journey"
+    "title": "Our Journey",
+    "href": "/company/about#clocktos-journey"
   },
   {
     "group": "Company",

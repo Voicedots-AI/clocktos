@@ -22,8 +22,8 @@ export function HeroVideo() {
   return <video
       ref={videoRef}
       className={styles.video}
-      src="/media/campus-life.mp4"
-      poster="/media/campus-life-poster.webp"
+      src="/media/campus-life-enhanced.mp4"
+      poster="/media/campus-life-enhanced-poster.webp"
       preload="none"
       muted
       loop

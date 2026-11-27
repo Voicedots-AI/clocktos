@@ -15,8 +15,11 @@ for (const page of content.pages) {
       source = await response.text();
     }
     const html = normalize(source);
-    const expected = [page.hero, page.intro, ...page.blocks.flatMap(block => block.items || (block.label === "Values:" ? block.text.split(" | ") : block.label === "Suggested story timeline:" ? block.text.split("; ") : block.title ? [block.title, block.text] : [block.text]))];
+    const internal = ["Suggested story timeline:", "Security proof blocks [publish only if documented]:", "Recommended conversion offer:", "Case study structure (template; do not populate with invented results):", "Proof data to request:", "Suggested form fields:", "Thank-you copy:", "Existing publicly listed India contact, verify before go-live:"];
+    const expected = [page.hero, ...(page.number === "8.4" ? [] : [page.intro]), ...page.blocks.filter(block => !internal.includes(block.label)).flatMap(block => block.items || (block.label === "Values:" ? block.text.split(" | ") : block.title ? [block.title, block.text] : [block.text]))];
     for (const text of expected) assert.ok(html.includes(normalize(text)), `${path}: missing ${text.slice(0, 100)}`);
+    for (const label of internal) assert.ok(!html.includes(label), `${path}: exposed ${label}`);
+    assert.ok(!html.includes("Blueprint source notes"), path);
     if (page.number === "8.5") {
       assert.ok(html.includes(content.demoInbox));
       assert.ok(html.includes("This form does not send or store your information."));
