@@ -2,6 +2,10 @@
 
 Status: implementation in progress. The initial reference plan below is historical; current decisions and remaining work take priority.
 
+## Enquiry delivery update — 30 November 2026
+
+Contact and Book a Demo now submit directly through Web3Forms using the user-provided public key. Expected receiving inbox: mohasina@voicedots.io. Existing direct-email and WhatsApp links are preserved. Both labelled local tests received provider acceptance; inbox receipt is unconfirmed. See `tasks/web3forms-enquiries.md`. This supersedes the older form-delivery deferral below. No deployment is authorised in this task.
+
 ## Current decisions and remaining work — 26 November 2026
 
 - [ ] **Real product imagery — waiting for the user.** The user will provide verified, masked current-product images later. Once supplied, review for personal data, confirm screen context and replace the relevant conceptual/profile imagery. Do not generate substitute product screenshots or present illustrative UI as actual software.

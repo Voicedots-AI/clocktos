@@ -2,7 +2,7 @@
 
 ## Scope and deferred work
 
-Dashboards are excluded by the founder. Form submission/link routing, CMS and policy review records remain deferred by the user. This change does not add any of them. Institutions Overview is now a complete directory for the four institution types. Our Journey navigation opens the About timeline directly, and its old URL redirects there. Redirect-only routes are excluded from the launch sitemap.
+Dashboards are excluded by the founder. CMS and policy review records remain deferred by the user. Contact and Demo delivery was subsequently implemented through Web3Forms on 30 November 2026; see `tasks/web3forms-enquiries.md`. Institutions Overview is now a complete directory for the four institution types. Our Journey navigation opens the About timeline directly, and its old URL redirects there. Redirect-only routes are excluded from the launch sitemap.
 
 ## WordPress findings
 
