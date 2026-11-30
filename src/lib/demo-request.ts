@@ -1,5 +1,7 @@
 export const demoSubject = "Clocktos institutional demo request";
 export const enquiryInbox = "mohasina@voicedots.ai";
+export const whatsappNumber = "+91 99625 90209";
+export const whatsappEnquiryHref = `https://wa.me/${whatsappNumber.replace(/\D/g, "")}?text=${encodeURIComponent("Hi Clocktos, I'd like to enquire about your education ERP.")}`;
 
 const fields = [
   ["institution", "Institution name"], ["website", "Website URL"], ["type", "Institution type"],
