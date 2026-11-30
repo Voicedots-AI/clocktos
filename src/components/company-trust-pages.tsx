@@ -2,6 +2,7 @@ import Link from "next/link";
 import { AcademicCapIcon, ArrowRightIcon, ArrowUpRightIcon, ShieldCheckIcon, DocumentCheckIcon, UserGroupIcon, EnvelopeIcon } from "@heroicons/react/24/outline";
 import content from "@/content/company-trust.json";
 import { DemoRequestForm } from "./demo-request-form";
+import { enquiryInbox } from "@/lib/demo-request";
 import { JourneyRoadmap } from "./journey-roadmap";
 import { AlbumGallery } from "./album-gallery";
 import styles from "./company-trust-pages.module.css";
@@ -43,6 +44,6 @@ export function ContactDemoPage({ demo = false }: { demo?: boolean }) {
   const invitation = page.blocks.find(block => block.label === "Demo invitation:")!;
   return <div className={styles.page} data-contact={demo ? "demo" : "contact"}>
     <section className={styles.contactHero}><div className="container"><p className={styles.eyebrow}>CLOCKTOS / 8.5 / {demo ? "BOOK A DEMO" : "CONTACT"}</p><h1>{page.hero}</h1><p>{page.intro}</p></div></section><PageNav index={4} />
-    <div className={`container ${styles.contactBody}`}><aside className={styles.contactInfo}><span className={styles.duration}>45<span>MINUTES</span></span><h2>Your 45-minute demonstration</h2><p>{invitation.text}</p><a className={styles.email} href={`mailto:${content.demoInbox}`}><EnvelopeIcon width={20} height={20} aria-hidden="true" />{content.demoInbox}</a></aside><section id="institutional-demo" className={styles.formPanel}><DemoRequestForm inbox={content.demoInbox} /></section></div>
+    <div className={`container ${styles.contactBody}`}><aside className={styles.contactInfo}><span className={styles.duration}>45<span>MINUTES</span></span><h2>Your 45-minute demonstration</h2><p>{invitation.text}</p><a className={styles.email} href={`mailto:${enquiryInbox}`}><EnvelopeIcon width={20} height={20} aria-hidden="true" />{enquiryInbox}</a></aside><section id="institutional-demo" className={styles.formPanel}><DemoRequestForm inbox={enquiryInbox} /></section></div>
   </div>;
 }

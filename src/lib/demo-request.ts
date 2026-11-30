@@ -1,4 +1,5 @@
 export const demoSubject = "Clocktos institutional demo request";
+export const enquiryInbox = "mohasina@voicedots.ai";
 
 const fields = [
   ["institution", "Institution name"], ["website", "Website URL"], ["type", "Institution type"],

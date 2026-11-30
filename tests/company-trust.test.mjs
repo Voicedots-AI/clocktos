@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
-import { createDemoDraft, demoSubject } from "../src/lib/demo-request.ts";
+import { createDemoDraft, demoSubject, enquiryInbox } from "../src/lib/demo-request.ts";
 
 const content = JSON.parse(readFileSync(new URL("../src/content/company-trust.json", import.meta.url), "utf8"));
 test("section 8 includes every blueprint page, implementation stage and case-study field", () => {
@@ -23,9 +23,9 @@ test("demo draft preserves fields and interests without letting input alter reci
   data.set("acknowledgement", "on");
   data.append("interests", "Academics & credits");
   data.append("interests", "Examinations");
-  const draft = createDemoDraft(data, content.demoInbox);
+  const draft = createDemoDraft(data, enquiryInbox);
   const url = new URL(draft.href);
-  assert.equal(url.pathname, "erp@clocktos.com");
+  assert.equal(url.pathname, "mohasina@voicedots.ai");
   assert.deepEqual([...url.searchParams.keys()], ["subject", "body"]);
   assert.equal(url.searchParams.get("subject"), demoSubject);
   assert.equal(url.searchParams.get("body"), draft.body);
