@@ -34,7 +34,6 @@ export function SolutionPage({ index }: { index: number }) {
         </section>)}
       </div>
     </div>
-    <section className={styles.close}><div className="container"><Icon width={32} height={32} aria-hidden="true" /><h2>{page.cta}</h2><Link href="/request-demo" className={styles.primary}>{page.cta}<ArrowUpRightIcon className="ui-icon" aria-hidden="true" /></Link></div></section>
     <nav className={`${styles.related} container`} aria-label="More solutions"><Link href="/solutions">Solutions<ArrowRightIcon className="ui-icon" aria-hidden="true" /></Link><Link href={next.path}>{next.title}<ArrowUpRightIcon className="ui-icon" aria-hidden="true" /></Link></nav>
   </div>;
 }

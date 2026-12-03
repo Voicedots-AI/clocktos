@@ -32,6 +32,5 @@ export function InstitutionsOverview() {
         <span className={styles.arrow}><ArrowUpRightIcon width={20} height={20} aria-hidden="true" /></span>
       </Link>; })}
     </section>
-    <section className={`container ${styles.conversation}`}><div><p className={styles.eyebrow}>YOUR CAMPUS. YOUR CONTEXT.</p><h2>Let’s start with your priorities.</h2><p>Discuss your institutional structure, current systems and the workflows you want to connect.</p></div><Link href="/request-demo">Book a 45-minute live demo<ArrowUpRightIcon className="ui-icon" width={16} height={16} aria-hidden="true" /></Link></section>
   </div>;
 }

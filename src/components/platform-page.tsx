@@ -77,6 +77,6 @@ export function PlatformPage({ index }: { index: number }) {
   return <article className={`${s.page} ${s[variants[index]]}`}>
     <header className={s.hero}><div className="container"><nav aria-label="Breadcrumb" className={s.breadcrumb}><Link href="/">Home</Link><span>/</span><Link href="/platform">Platform</Link>{index !== 0 && <><span>/</span><span>{page.title}</span></>}</nav><PageHero page={page} index={index} /></div></header>
     <nav className={s.pageNav} aria-label="Platform pages"><div className="container">{content.pages.map(item => <Link href={item.path} key={item.path} aria-current={item.path === page.path ? "page" : undefined}>{item.title}</Link>)}</div></nav>
-    <div className="container"><PageBody page={page} index={index} /><div className={s.cta}><p>{page.hero}</p><DemoLink page={page} /></div></div>
+    <div className="container"><PageBody page={page} index={index} /></div>
   </article>;
 }

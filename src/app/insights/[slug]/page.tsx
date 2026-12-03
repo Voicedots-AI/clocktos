@@ -33,6 +33,6 @@ export default async function ArticlePage({ params }: Props) {
     <h1>{article.title}</h1>
     <p className={styles.archive}>From the previous Clocktos website. This archived article describes earlier product perspectives; confirm current feature availability with our team.</p>
     {blocks}
-    <aside className={styles.related}><h2>Continue reading</h2><ul>{related.map(item => <li key={item.id}><Link href={`/insights/${item.slug}`}>{item.title}</Link></li>)}</ul><Link href="/request-demo">Discuss your institution’s requirements</Link></aside>
+    <aside className={styles.related}><h2>Continue reading</h2><ul>{related.map(item => <li key={item.id}><Link href={`/insights/${item.slug}`}>{item.title}</Link></li>)}</ul></aside>
   </article>;
 }
