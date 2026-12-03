@@ -9,6 +9,7 @@ import { ImplementationPlan } from "@/components/implementation-plan";
 import { FaqSection } from "@/components/faq-section";
 import { BlackBoxDemo } from "@/components/black-box-demo";
 import { CampusConnections } from "@/components/campus-connections";
+import { ErpFeatures } from "@/components/erp-features";
 import { ComplianceExplorer } from "@/components/compliance-explorer";
 import { ProofRibbon } from "@/components/proof-ribbon";
 export default function Home() {
@@ -17,6 +18,7 @@ export default function Home() {
     <ProofRibbon />
     <InstitutionalTransformation />
     <WhyClocktos />
+    <ErpFeatures />
     <div className="container"><CampusConnections /><BlackBoxDemo /></div>
     <ComplianceExplorer />
     <TechnologyIntegrations />

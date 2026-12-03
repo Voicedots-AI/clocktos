@@ -1,0 +1,80 @@
+.section {
+  padding-block: clamp(3rem, 6vw, 5rem);
+  background: white;
+  scroll-margin-top: 7rem;
+}
+
+.heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2.25rem;
+}
+
+.heading h2 {
+  margin: 0;
+  color: var(--foreground);
+  font-size: clamp(1.75rem, 3.5vw, 2.75rem);
+  line-height: 1.15;
+  letter-spacing: -.035em;
+}
+
+.heading h2 span {
+  display: block;
+  width: fit-content;
+  background: linear-gradient(100deg, var(--brand-cyan), var(--brand-blue));
+  background-clip: text;
+  color: transparent;
+}
+
+.count {
+  color: var(--brand-blue);
+  font-size: .8125rem;
+  white-space: nowrap;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .75rem 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.feature {
+  --tile-colour: var(--brand-cyan);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  min-height: 4.25rem;
+  padding: .8rem 1.75rem;
+  border: 1px solid var(--tile-colour);
+  border-radius: 2.5rem 0 2.5rem 0;
+  background: color-mix(in srgb, var(--tile-colour) 12%, white);
+  color: var(--foreground);
+  font-size: .9375rem;
+  line-height: 1.4;
+  font-weight: 500;
+}
+
+.feature:nth-child(6n + 3),
+.feature:nth-child(6n + 4) { --tile-colour: var(--brand-indigo); }
+.feature:nth-child(6n + 5),
+.feature:nth-child(6n + 6) { --tile-colour: var(--brand-blue); }
+
+.number {
+  flex: 0 0 2.1rem;
+  color: color-mix(in srgb, var(--tile-colour) 75%, var(--brand-blue));
+  font-size: 1.6rem;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -.06em;
+}
+
+@media (max-width: 40rem) {
+  .features { grid-template-columns: minmax(0, 1fr); gap: .625rem; }
+  .feature { min-height: 4rem; padding-inline: 1.4rem; font-size: .875rem; }
+  .heading { margin-bottom: 1.5rem; }
+}
