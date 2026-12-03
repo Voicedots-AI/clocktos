@@ -26,11 +26,7 @@ export function CampusConnections() {
   }
 
   return <section id="campus-connections" className={styles.section} aria-labelledby={`${id}-title`}>
-    <div className={styles.heading}><div><p className={styles.eyebrow}>ONE PLATFORM. THE COMPLETE INSTITUTION.</p><h2 id={`${id}-title`}>Connect what matters.<br /><span>Govern what happens next.</span></h2></div><p>Six pillars. One connected campus. Choose a pillar or explore an area to follow one workflow through Clocktos.</p></div>
-    <div className={styles.pillars} role="group" aria-label="Six connected pillars">
-      {campusPillars.map((item, index) => <button key={item.id} type="button" aria-pressed={item.id === pillar.id} aria-controls={`${id}-experience`} onClick={() => activate(campusAreas.findIndex(area => area.id === item.defaultArea))}><span className={styles.pillarNumber}>0{index + 1}</span><span>{item.name}</span></button>)}
-    </div>
-    <div className={styles.pillarSummary}><p className={styles.eyebrow}>{pillar.name}</p><p>{pillar.description}</p></div>
+    <div className={styles.heading}><div><p className={styles.eyebrow}>ONE PLATFORM. THE COMPLETE INSTITUTION.</p><h2 id={`${id}-title`}>Connect what matters.<br /><span>Govern what happens next.</span></h2></div><p>One connected campus. Explore an area to follow one workflow through Clocktos.</p></div>
     <div id={`${id}-experience`} className={styles.experience} data-paused={paused}>
       <div className={styles.map}>
         <div className={styles.mapLabel}><span className={styles.dot} aria-hidden="true" />CLOCKTOS ECOSYSTEM <span>10 CONNECTED AREAS</span></div>
