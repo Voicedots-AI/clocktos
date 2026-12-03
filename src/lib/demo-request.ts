@@ -1,7 +1,6 @@
 export const enquiryInbox = "mohasina@voicedots.ai";
-// Awaiting the number for the site-wide WhatsApp control.
-export const floatingWhatsappNumber: string = "";
 export const whatsappNumber = "+91 99625 90209";
+export const floatingWhatsappNumber: string = whatsappNumber;
 export const whatsappEnquiryHref = `https://wa.me/${whatsappNumber.replace(/\D/g, "")}?text=${encodeURIComponent("Hi Clocktos, I'd like to enquire about your education ERP.")}`;
 
 const fields = [
