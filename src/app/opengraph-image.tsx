@@ -12,6 +12,6 @@ export default async function Image() {
     <img src={`data:image/png;base64,${logo.toString("base64")}`} width={210} height={85} alt="" />
     <div style={{ display: "flex", marginTop: 50, fontSize: 64, fontWeight: 700 }}>One Institution.</div>
     <div style={{ display: "flex", fontSize: 64, fontWeight: 700 }}>One Intelligent Ecosystem.</div>
-    <div style={{ display: "flex", marginTop: 32, fontSize: 25, color: "#525e70" }}>Connected Education ERP · From Admission to Alumni.</div>
+    <div style={{ display: "flex", marginTop: 32, fontSize: 25, color: "#525e70" }}>Connected Education ERP · From Admission to Graduation.</div>
   </div>, size);
 }

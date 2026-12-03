@@ -1,7 +1,7 @@
 {
   "source": "Clocktos_Corporate_Website_Content_and_Developer_Blueprint_2026.pdf",
   "sha256": "43cc21c0058fe228187209f3602b172ecd20b9652ccc6cd7ebd1ba9215a5e873",
-  "title": "Complete Product Capability Directory — 38 Areas",
+  "title": "Complete Product Capability Directory — 37 Areas",
   "note": "Clocktos materials identify 21 core integrated modules / 900+ reports in one context, while the later brochure enumerates 38 named functional feature areas. Market these as “capabilities across the connected Clocktos platform” until product management verifies the licensed module taxonomy. Do not show “38 modules” as an unqualified fact or imply every feature is bundled into every package.",
   "developerNote": "Six filtering categories (Admissions & Students; Academics & Exams; Quality & Reporting; Finance & People; Campus Services; Intelligence & Integration). Each capability opens an SEO-friendly detail view or sectional anchor, with three evidence points: What it solves; What users can do; Why it matters.",
   "groups": [
@@ -145,11 +145,6 @@
           "id": 25,
           "title": "Placement & Internship",
           "description": "Coordinate employers, opportunities, student applications, internships and placement drives."
-        },
-        {
-          "id": 26,
-          "title": "Alumni & Advancement",
-          "description": "Maintain alumni engagement, networking, mentorship, events and advancement activities."
         },
         {
           "id": 27,

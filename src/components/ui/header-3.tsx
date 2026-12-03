@@ -20,13 +20,13 @@ const descriptions: Record<string, string> = {
   "/platform/ai-intelligence": "Information shaped around institutional decisions",
   "/platform/mobile-experience": "Campus information across roles and devices",
   "/platform/integrations-deployment": "Connect systems and explore deployment choices",
-  "/solutions/admissions-student-lifecycle": "From first enquiry to alumni relationships",
+  "/solutions/admissions-student-lifecycle": "From first enquiry to graduation",
   "/solutions/academic-nep-credit-management": "Curricula, teaching plans and credit structures",
   "/solutions/examinations-outcome-intelligence": "Assessments, evaluation and learning outcomes",
   "/solutions/accreditation-reporting": "Bring institutional evidence together",
   "/solutions/finance-hr-governance": "Connect finance, people and approvals",
   "/solutions/campus-operations": "Libraries, hostels, transport and campus services",
-  "/solutions/student-success-employability": "Student progression, placements and alumni",
+  "/solutions/student-success-employability": "Student progression, internships and placements",
   "/solutions/higher-education-policy-readiness": "Explore academic policy and quality workflows",
 };
 const linksFor = (group: string) => routes.filter(route => route.group === group && route.path !== "/request-demo");

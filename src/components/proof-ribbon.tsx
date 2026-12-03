@@ -3,12 +3,12 @@
 import { useEffect, useRef, useState } from "react";
 import styles from "./proof-ribbon.module.css";
 
-// Profile p.1: installations, modules and reports; pp.5–6: 38 capability areas.
+// Profile p.1: installations, modules and reports; capability count follows the published directory.
 const figures = [
   { value: "600+", target: 600, suffix: "+", label: "Institutional installations" },
   { value: "21", target: 21, suffix: "", label: "Core ERP modules" },
   { value: "900", target: 900, suffix: "", label: "Reports" },
-  { value: "38", target: 38, suffix: "", label: "Capability areas" },
+  { value: "37", target: 37, suffix: "", label: "Capability areas" },
 ];
 
 export function ProofRibbon() {

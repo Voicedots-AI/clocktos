@@ -10,7 +10,7 @@ export function Hero() {
       <div className={styles.copy}>
         <p className={styles.eyebrow}><span aria-hidden="true" /> CLOCKTOS EDUCATION ERP | SELF-DRIVEN INSTITUTIONAL INTELLIGENCE</p>
         <h1 id="hero-title"><span className={styles.headlineLine}>One Institution.</span><span className={styles.headlineLine}>One Intelligent</span><span className={styles.headlineLine}>Ecosystem.</span></h1>
-        <p className={styles.tagline}>From Admission to Alumni.<br />From Data to Decisions.</p>
+        <p className={styles.tagline}>From Admission to Graduation.<br />From Data to Decisions.</p>
         <p className={styles.description}>Transform the way your institution operates with Clocktos — an AI-powered, self-driven Education ERP connecting academics, examinations, student lifecycle, accreditation evidence, finance, people, campus services and leadership intelligence in one unified environment.</p>
         <div className={styles.actions}>
           <Link href="/request-demo" className={styles.primary}>Book a 45-minute live demo <span aria-hidden="true"><ArrowUpRightIcon className="ui-icon" aria-hidden="true" /></span></Link>

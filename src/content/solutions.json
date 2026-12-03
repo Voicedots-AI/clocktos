@@ -7,8 +7,8 @@
       "title": "Admissions & the Connected Student Lifecycle",
       "path": "/solutions/admissions-student-lifecycle",
       "seo": "Education Admissions & Student Lifecycle ERP | Clocktos",
-      "hero": "From First Enquiry to Lifelong Institutional Connection.",
-      "intro": "Every student journey begins before admission and continues long after graduation. Clocktos helps institutions connect enquiry management, admissions, student information, academic participation, support, records, certification and alumni engagement — reducing handoffs and making authorised information easier to act upon.",
+      "hero": "From First Enquiry to Graduation.",
+      "intro": "Every student journey begins before admission and continues through graduation. Clocktos helps institutions connect enquiry management, admissions, student information, academic participation, support, records and certification — reducing handoffs and making authorised information easier to act upon.",
       "blocks": [
         {
           "kind": "section",
@@ -26,11 +26,6 @@
           "text": "Combine class attendance, assessments, performance reports, mentoring, counselling, grievances and communications into a more complete student-service picture. Faculty and authorised teams can use this context for timely interventions and student support."
         },
         {
-          "kind": "section",
-          "title": "Continue the relationship beyond graduation.",
-          "text": "Manage alumni profiles, activities, networking, mentorship and institutional advancement so the campus relationship becomes a long-term community asset."
-        },
-        {
           "kind": "list",
           "label": "Key capabilities",
           "items": [
@@ -41,8 +36,7 @@
             "Parent portal",
             "Mentoring and counselling",
             "Service requests",
-            "Certificates",
-            "Alumni."
+            "Certificates"
           ]
         },
         {
@@ -258,9 +252,9 @@
       "number": "5.7",
       "title": "Student Success, Mentoring, Research & Employability",
       "path": "/solutions/student-success-employability",
-      "seo": "Student Mentoring, Placement, Alumni & Research ERP | Clocktos",
+      "seo": "Student Mentoring, Placement & Research ERP | Clocktos",
       "hero": "Institutional Success Is Measured by Student Progress.",
-      "intro": "The value of an education ERP extends beyond the efficiency of administration. Clocktos connects student support, mentoring, counselling, feedback, research exposure, internships, placements and alumni relationships to create a more supportive and informed campus ecosystem.",
+      "intro": "The value of an education ERP extends beyond the efficiency of administration. Clocktos connects student support, mentoring, counselling, feedback, research exposure, internships and placements to create a more supportive and informed campus ecosystem.",
       "blocks": [
         {
           "kind": "section",
@@ -276,11 +270,6 @@
           "kind": "section",
           "title": "Research and development.",
           "text": "Maintain project information, grants, milestones, documentation, publication records and approved collaborations. Connect research administration with reporting needs."
-        },
-        {
-          "kind": "section",
-          "title": "Alumni and advancement.",
-          "text": "Continue relationships through communication, mentorship, networking, volunteering and alumni engagement activities."
         },
         {
           "kind": "section",

@@ -59,7 +59,7 @@ test("every static page has route-specific metadata; legacy redirects have exist
 test("legacy article migration accounts for all 70 posts without other-brand content or duplicate bodies", () => {
   const held = json("tasks/legacy-article-review.json");
   assert.equal(articles.length + held.length, 70);
-  assert.equal(articles.length, 43);
+  assert.equal(articles.length, 42);
   const edited = articles.filter(article => article.editorialNote);
   assert.equal(edited.length, 16);
   for (const article of edited) assert.doesNotMatch(JSON.stringify(article.blocks), /facial recognition|24\/7 customer support|guaranteed implementation|fully compliant|higher NIRF rankings|secure funding/i);

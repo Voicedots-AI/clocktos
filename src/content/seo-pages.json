@@ -93,7 +93,7 @@
   {
     "path": "/platform/capabilities",
     "title": "Education ERP Capability Directory",
-    "description": "Explore 38 Clocktos capability areas across student records, academics, institutional services, welfare, governance and intelligence.",
+    "description": "Explore 37 Clocktos capability areas across student records, academics, institutional services, welfare, governance and intelligence.",
     "placeholder": false
   },
   {
@@ -244,7 +244,7 @@
   {
     "path": "/solutions/student-success-employability",
     "title": "Student Success & Employability",
-    "description": "Explore Clocktos workflows for mentoring, counselling, student feedback, placement, internships and alumni engagement.",
+    "description": "Explore Clocktos workflows for mentoring, counselling, student feedback, placement and internships.",
     "placeholder": false
   },
   {

@@ -2,7 +2,7 @@ export const campusPillars = [
   {
     "id": "admissions",
     "name": "Admissions & Student Lifecycle",
-    "description": "Enquiry, application, document review, admission workflows, student records, attendance, mentoring, communication and alumni relationships.",
+    "description": "Enquiry, application, document review, admission workflows, student records, attendance, mentoring and communication.",
     "defaultArea": "admissions"
   },
   {
@@ -32,7 +32,7 @@ export const campusPillars = [
   {
     "id": "community",
     "name": "Career, Research & Community",
-    "description": "Placement, internships, alumni, research, mentorship, clubs, feedback and student welfare.",
+    "description": "Placement, internships, research, mentorship, clubs, feedback and student welfare.",
     "defaultArea": "career-placements"
   }
 ];

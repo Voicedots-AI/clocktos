@@ -210,11 +210,6 @@
     "statusCode": 301
   },
   {
-    "source": "/alumni-management",
-    "destination": "/platform/capabilities#capability-26",
-    "statusCode": 301
-  },
-  {
     "source": "/extra-curricular-management",
     "destination": "/platform/capabilities#capability-27",
     "statusCode": 301
@@ -432,11 +427,6 @@
   {
     "source": "/empowering-institutions-a-deep-dive-into-clocktos-erps-role-based-access-control",
     "destination": "/insights/empowering-institutions-a-deep-dive-into-clocktos-erps-role-based-access-control",
-    "statusCode": 301
-  },
-  {
-    "source": "/from-admissions-to-alumni-managing-the-educational-lifecycle-with-clocktos-erp",
-    "destination": "/insights/from-admissions-to-alumni-managing-the-educational-lifecycle-with-clocktos-erp",
     "statusCode": 301
   },
   {
