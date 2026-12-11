@@ -4,7 +4,6 @@ import content from "@/content/company-trust.json";
 import { DemoRequestForm } from "./demo-request-form";
 import { enquiryInbox, whatsappNumber, whatsappEnquiryHref } from "@/lib/demo-request";
 import { JourneyRoadmap } from "./journey-roadmap";
-import { AlbumGallery } from "./album-gallery";
 import styles from "./company-trust-pages.module.css";
 
 const icons = [AcademicCapIcon, ShieldCheckIcon, DocumentCheckIcon, UserGroupIcon, EnvelopeIcon];
@@ -29,7 +28,6 @@ export function CompanyTrustPage({ index }: { index: number }) {
       {index === 2 && <>{stages && <section><p className={styles.eyebrow}>{stages.label}</p><ol className={styles.stages}>{stages.items?.map((stage, i) => { const separator = stage.indexOf(":"); return <li key={stage}><span className={styles.stepNumber}>0{i + 1}</span><div><h2>{stage.slice(0, separator + 1)}</h2><p>{stage.slice(separator + 1).trim()}</p></div></li>; })}</ol></section>}<div className={styles.supportSections}>{sections.map(section => <section key={section.title}><h2>{section.title}</h2><p>{section.text}</p></section>)}</div></>}
       {index === 3 && <section className={styles.storyAside}><UserGroupIcon width={32} height={32} aria-hidden="true" /><p className={styles.eyebrow}>CUSTOMER STORIES & TRUST</p><h2>Institutional references.</h2><p>Discuss your campus priorities with our team and ask about relevant institutional references.</p></section>}
     </div>
-    {index === 0 && <AlbumGallery />}
   </div>;
 }
 

@@ -22,7 +22,8 @@
     "path": "/gallery",
     "title": "The Clocktos Album",
     "description": "Recognition, conversations and shared moments from the Clocktos journey.",
-    "placeholder": false
+    "placeholder": false,
+    "redirectTo": "/company/about"
   },
   {
     "path": "/insights",
