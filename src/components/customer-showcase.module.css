@@ -29,8 +29,8 @@
 .column:nth-child(even) .track { animation-direction: reverse; animation-duration: 40s; }
 .column:nth-child(3) .track { animation-duration: 38s; }
 .logos, .duplicate { display: grid; gap: .75rem; margin: 0; padding: 0 0 .75rem; list-style: none; }
-.card { display: flex; align-items: center; justify-content: center; height: 8.5rem; padding: .875rem; border: 1px solid #e6e9f0; border-radius: .75rem; background: #fff; }
-.card img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.card { display: flex; flex-direction: column; gap: .5rem; align-items: center; justify-content: center; height: 8.5rem; padding: .75rem; border: 1px solid #e6e9f0; border-radius: .75rem; background: #fff; }
+.card img { display: block; width: 100%; height: 6rem; min-height: 0; object-fit: contain; }
 .wall:hover .track, .section:has(.pause input:checked) .track { animation-play-state: paused; }
 @keyframes customer-scroll { to { transform: translateY(-50%); } }
 @media (max-width: 64rem) and (min-width: 48.001rem) {
@@ -56,3 +56,5 @@
   .card { height: 6rem; }
   .duplicate, .pause { display: none; }
 }
+
+@media (max-width: 48rem) { .wall { grid-template-columns: repeat(2, minmax(0, 1fr)); } .card { height: 8rem; padding: .75rem; } .card img { height: 5.5rem; } }

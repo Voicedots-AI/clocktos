@@ -123,3 +123,5 @@
 
 .submit:disabled { opacity: .65; cursor: wait; }
 .formError { border-left: 3px solid var(--brand-blue); padding: .75rem 1rem; background: white; font-size: .8125rem; line-height: 1.7; overflow-wrap: anywhere; }
+
+@media (max-width: 48rem) { .form input:not([type="checkbox"]), .form select, .form textarea { font-size: 1rem; } }

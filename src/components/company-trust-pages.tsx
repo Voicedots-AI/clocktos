@@ -1,8 +1,9 @@
+import { ContactDetails } from "./contact-details";
 import Link from "next/link";
 import { AcademicCapIcon, ArrowUpRightIcon, ShieldCheckIcon, DocumentCheckIcon, UserGroupIcon, EnvelopeIcon, ChatBubbleLeftRightIcon } from "@heroicons/react/24/outline";
 import content from "@/content/company-trust.json";
 import { DemoRequestForm } from "./demo-request-form";
-import { enquiryInbox, whatsappNumber, whatsappEnquiryHref } from "@/lib/demo-request";
+import { whatsappNumber, whatsappEnquiryHref } from "@/lib/demo-request";
 import { JourneyRoadmap } from "./journey-roadmap";
 import styles from "./company-trust-pages.module.css";
 
@@ -36,6 +37,6 @@ export function ContactDemoPage({ demo = false }: { demo?: boolean }) {
   const invitation = page.blocks.find(block => block.label === "Demo invitation:")!;
   return <div className={styles.page} data-contact={demo ? "demo" : "contact"}>
     <section className={styles.contactHero}><div className="container"><p className={styles.eyebrow}>CLOCKTOS / 8.5 / {demo ? "BOOK A DEMO" : "CONTACT"}</p><h1>{page.hero}</h1><p>{page.intro}</p></div></section><PageNav index={4} />
-    <div className={`container ${styles.contactBody}`}><aside className={styles.contactInfo}><span className={styles.duration}>45<span>MINUTES</span></span><h2>Your 45-minute demonstration</h2><p>{invitation.text}</p><a className={styles.email} href={`mailto:${enquiryInbox}`}><EnvelopeIcon width={20} height={20} aria-hidden="true" />{enquiryInbox}</a><a className={styles.whatsapp} href={whatsappEnquiryHref} target="_blank" rel="noopener noreferrer" aria-label={`Enquire on WhatsApp at ${whatsappNumber} (opens in a new tab)`}><ChatBubbleLeftRightIcon width={20} height={20} aria-hidden="true" /><span>WhatsApp<small>{whatsappNumber}</small></span><ArrowUpRightIcon width={16} height={16} aria-hidden="true" /></a></aside><section id="institutional-demo" className={styles.formPanel}><DemoRequestForm formName={demo ? "Demo request" : "Contact enquiry"} /></section></div>
+    <div className={`container ${styles.contactBody}`}><aside className={styles.contactInfo}><span className={styles.duration}>45<span>MINUTES</span></span><h2>Your 45-minute demonstration</h2><p>{invitation.text}</p><ContactDetails /><a className={styles.whatsapp} href={whatsappEnquiryHref} target="_blank" rel="noopener noreferrer" aria-label={`Enquire on WhatsApp at ${whatsappNumber} (opens in a new tab)`}><ChatBubbleLeftRightIcon width={20} height={20} aria-hidden="true" /><span>WhatsApp<small>{whatsappNumber}</small></span><ArrowUpRightIcon width={16} height={16} aria-hidden="true" /></a></aside><section id="institutional-demo" className={styles.formPanel}><DemoRequestForm formName={demo ? "Demo request" : "Contact enquiry"} /></section></div>
   </div>;
 }

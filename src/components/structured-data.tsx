@@ -8,7 +8,7 @@ export function BreadcrumbData({ items }: { items: { name: string; path: string 
 }
 export function SiteStructuredData() {
   return <StructuredData data={{ "@context": "https://schema.org", "@graph": [
-    { "@type": "Organization", "@id": `${absoluteUrl()}#organization`, name: "Clocktos Infotech", url: absoluteUrl(), logo: absoluteUrl("/brand/clocktos-logo.png") },
+    { "@type": "Organization", "@id": `${absoluteUrl()}#organization`, name: "Clocktos Infotech", email: "md@clocktos.com", address: { "@type": "PostalAddress", streetAddress: "3/17, GST Road", addressLocality: "Chennai", postalCode: "600 016", addressRegion: "Tamilnadu", addressCountry: "IN" }, url: absoluteUrl(), logo: absoluteUrl("/brand/clocktos-logo.png") },
     { "@type": "WebSite", "@id": `${absoluteUrl()}#website`, name: "Clocktos", url: absoluteUrl(), publisher: { "@id": `${absoluteUrl()}#organization` } },
   ] }} />;
 }

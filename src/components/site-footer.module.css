@@ -42,3 +42,5 @@
 
 .specialist { display: inline-flex; align-items: center; min-height: 2.75rem; margin-top: .75rem; color: var(--brand-blue); font-size: .8125rem; font-weight: 500; }
 .reassurance { max-width: 36rem; margin: .75rem 0 0; color: var(--muted); font-size: .625rem; line-height: 1.8; }
+
+@media (max-width: 40rem) { .footer { padding-bottom: calc(5rem + env(safe-area-inset-bottom)); } }

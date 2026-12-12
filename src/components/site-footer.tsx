@@ -1,3 +1,4 @@
+import { ContactDetails } from "./contact-details";
 import { ArrowRightIcon, ArrowUpIcon } from "@heroicons/react/24/outline";
 import Image from "next/image";
 import Link from "next/link";
@@ -49,6 +50,7 @@ export function SiteFooter() {
           </Link>
           <p className={styles.promise}>One Institution.<br /><strong>One Intelligent Ecosystem.</strong></p>
           <p className={styles.description}>Connected education ERP for the people, processes, and possibilities of your institution.</p>
+          <ContactDetails />
           <Link href="/contact" className={styles.contact}>Let’s talk about your campus <span aria-hidden="true"><ArrowRightIcon className="ui-icon" aria-hidden="true" /></span></Link>
         </div>
         <nav aria-label="Footer navigation" className={styles.navigation}>

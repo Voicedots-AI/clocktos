@@ -71,3 +71,5 @@
 
 .sectionAction { display: flex; justify-content: flex-end; margin-top: 1.25rem; }
 .sectionAction a { display: inline-flex; gap: .5rem; align-items: center; min-height: 2.75rem; font-size: .75rem; font-weight: 600; color: var(--brand-blue); }
+
+@media (max-width: 40rem) { .mapScroll { overscroll-behavior-x: contain; } .mapControls { align-items: flex-start; flex-wrap: wrap; } .pillars button { min-width: 0; overflow-wrap: anywhere; } }

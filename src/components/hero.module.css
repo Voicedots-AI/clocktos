@@ -36,3 +36,5 @@
 @media (max-width: 25rem) { .actions { align-items: stretch; flex-direction: column; } .copy h1 { font-size: clamp(2rem, 8.5vw, 2.65rem); } }
 
 @media (prefers-reduced-motion: reduce) { .tiles, .roundels { animation: none; } }
+
+@media (max-width: 48rem) { .copy { min-width: 0; } .features li span { min-width: 0; overflow-wrap: anywhere; } .actions a { max-width: 100%; } }

@@ -1,4 +1,4 @@
-export const enquiryInbox = "mohasina@voicedots.ai";
+export const enquiryInbox = "md@clocktos.com";
 export const whatsappNumber = "+91 99625 90209";
 export const floatingWhatsappNumber: string = whatsappNumber;
 export const whatsappEnquiryHref = `https://wa.me/${whatsappNumber.replace(/\D/g, "")}?text=${encodeURIComponent("Hi Clocktos, I'd like to enquire about your education ERP.")}`;
@@ -14,7 +14,6 @@ const fields = [
 export const web3forms = {
   endpoint: "https://api.web3forms.com/submit",
   accessKey: "d98f2997-c371-4e22-913c-92e3261101ce",
-  recipient: "mohasina@voicedots.io",
   timeoutMs: 20000,
 } as const;
 export type EnquiryForm = "Contact enquiry" | "Demo request";
