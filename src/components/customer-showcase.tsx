@@ -15,12 +15,8 @@ export function CustomerShowcase() {
           <Link href="/company/about" className={styles.link}>Meet Clocktos <ArrowUpRightIcon className="ui-icon" width={16} height={16} aria-hidden="true" /></Link>
           <Link href="/trust/customer-stories" className={styles.link}>See Customer Stories <ArrowUpRightIcon className="ui-icon" width={16} height={16} aria-hidden="true" /></Link>
         </div>
-        <label className={styles.pause}>
-          <input type="checkbox" aria-controls="customer-logo-wall" />
-          <span>Pause logo animation</span>
-        </label>
       </div>
-      <div id="customer-logo-wall" className={styles.wall} aria-label="Clocktos customer institutions">
+      <div id="customer-logo-wall" className={styles.wall} tabIndex={0} aria-label="Clocktos customer institutions. Hover or focus to pause scrolling.">
         {[0, 1, 2, 3].map(column => (
           <div key={column} className={styles.column}>
             <div className={styles.track}>
