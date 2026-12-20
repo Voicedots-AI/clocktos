@@ -6,14 +6,14 @@
 .navigation a { display: inline-flex; align-items: center; min-height: 44px; font-size: .8125rem; }
 .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 2.5rem; }
 .grid article { display: flex; flex-direction: column; align-items: start; padding-block: 2.5rem; border-bottom: 1px solid var(--border); }
-.grid h2 { font-size: 1.25rem; line-height: 1.4; letter-spacing: -.025em; margin: 1rem 0; }
+.grid h2 { font-size: var(--type-section-title); line-height: 1.17; letter-spacing: -.04em; margin: 1rem 0; font-weight: 600; }
 .grid h2 a { text-decoration: none; }
 .grid h2 a:hover { text-decoration: underline; }
 .grid p { margin: 0 0 1.5rem; font-size: .875rem; line-height: 1.8; }
 .read { display: inline-flex; align-items: center; gap: .75rem; margin-top: auto; min-height: 44px; font-size: .8125rem; font-weight: 600; }
 .article { max-width: 48rem; padding-block: 3rem 6rem; overflow-wrap: anywhere; }
-.article h1 { font-size: clamp(2rem, 4vw, 3.5rem); }
-.article h2 { margin-top: 2.5rem; font-size: 1.5rem; line-height: 1.4; }
+.article h1 { font-size: var(--type-page-title); font-weight: 600; line-height: 1.08; letter-spacing: -.055em; }
+.article h2 { margin-top: 2.5rem; font-size: var(--type-section-title); line-height: 1.17; font-weight: 600; letter-spacing: -.04em; }
 .article p, .article li { line-height: 1.9; color: var(--muted); }
 .archive { padding: 1rem 1.25rem; margin-block: 2rem; border-left: 3px solid var(--brand-cyan); background: var(--surface); font-size: .8125rem; }
 .article nav { display: flex; flex-wrap: wrap; gap: .5rem; font-size: .8125rem; }

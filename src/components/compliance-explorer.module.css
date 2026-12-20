@@ -1,7 +1,7 @@
 .section { margin-block: 3rem; padding-block: 2.5rem 1.5rem; background: var(--surface); overflow: hidden; scroll-margin-top: 6rem; }
 .heading { padding-inline: max(2rem, calc((100% - 72rem) / 2)) 2rem; margin-bottom: 1.75rem; }
 .heading > p { margin: 0 0 .75rem; color: var(--muted); font-size: .6875rem; font-weight: 500; letter-spacing: .08em; }
-.heading h2 { max-width: 44rem; margin: 0; font-size: clamp(1.75rem, 3vw, 2.5rem); font-weight: 600; line-height: 1.2; color: var(--brand-blue); letter-spacing: -.035em; text-wrap: balance; }
+.heading h2 { max-width: 44rem; margin: 0; font-size: var(--type-section-title); font-weight: 600; line-height: 1.17; color: var(--brand-blue); letter-spacing: -.04em; text-wrap: balance; }
 .diagram { position: relative; height: 480px; max-width: 72rem; }
 .lines { position: absolute; inset: 0 auto 0 0; width: 360px; height: 480px; overflow: visible; }
 .disc { fill: var(--background); }
@@ -14,10 +14,10 @@
 .option { position: absolute; left: var(--x); top: calc(80px * (var(--row) + .5)); transform: translateY(-50%); display: flex; align-items: center; gap: 1.25rem; width: min(42rem, calc(100% - var(--x) - 2rem)); }
 .number { flex: 0 0 2.25rem; height: 2.25rem; display: grid; place-items: center; border: 1px solid var(--accent); border-radius: 50%; background: var(--surface); color: var(--brand-blue); font-size: .6875rem; font-weight: 600; }
 .option:hover .number { animation: hover-blink 1.2s ease-in-out infinite; }
-.copy h3 { margin: 0; font-size: 1rem; line-height: 1.4; font-weight: 600; color: var(--foreground); }
-.copy p { max-width: 36rem; margin: .25rem 0 0; font-size: .875rem; line-height: 1.55; color: var(--muted); }
+.copy h3 { margin: 0; font-size: var(--type-home-card-title); line-height: 1.4; font-weight: 600; color: var(--foreground); }
+.copy p { max-width: 36rem; margin: .25rem 0 0; font-size: var(--type-body); line-height: 1.8; color: var(--muted); }
 .more { padding-inline: max(2rem, calc((100% - 72rem) / 2)) 2rem; margin-top: .75rem; }
 .more a { display: inline-flex; align-items: center; min-height: 44px; color: var(--brand-blue); font-size: .8125rem; font-weight: 600; text-underline-offset: .25rem; }
-@media (max-width: 48rem) { .option { gap: .875rem; } .copy h3 { font-size: .875rem; } .copy p { font-size: .8125rem; } }
+@media (max-width: 48rem) { .option { gap: .875rem; } .copy h3 { font-size: var(--type-home-card-title); font-weight: 600; } .copy p { font-size: var(--type-body); line-height: 1.8; } }
 @media (max-width: 40rem) { .section { margin-block: 2rem; padding-top: 2rem; } .heading { padding-inline: 1.5rem; } .diagram { height: auto; padding-inline: 1.5rem; } .lines { display: none; } .options { display: grid; gap: 1rem; } .option { position: static; transform: none; width: 100%; gap: .75rem; } .number { flex-basis: 1.75rem; height: 1.75rem; font-size: .625rem; } .more { padding-inline: 1.5rem; } }
 @media (prefers-reduced-motion: reduce) { .activeLine, .option:hover .number { animation: none; } }

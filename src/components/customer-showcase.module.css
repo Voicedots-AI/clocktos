@@ -14,9 +14,9 @@
 .copy { align-self: center; padding-block: 3rem; }
 .eyebrow { display: flex; align-items: center; gap: .625rem; margin: 0 0 1.5rem; color: #c2d4ed; font-size: .6875rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 700; }
 .eyebrow span { width: .375rem; height: .375rem; border-radius: 50%; background: var(--brand-cyan); }
-.copy h2 { margin: 0; color: white; font-size: clamp(2rem, 3.5vw, 3rem); line-height: 1.08; letter-spacing: -.04em; }
+.copy h2 { margin: 0; color: white; font-size: var(--type-section-title); line-height: 1.17; letter-spacing: -.04em; font-weight: 600; }
 .copy h2 span { color: #5bd5e7; }
-.description { max-width: 29rem; margin-block: 1.5rem 1rem; color: #bcc8df; font-size: .9375rem; line-height: 1.7; }
+.description { max-width: 29rem; margin-block: 1.5rem 1rem; color: #bcc8df; font-size: var(--type-body); line-height: 1.8; }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; }
 .link { display: inline-flex; align-items: center; gap: 1rem; margin-top: 1.5rem; color: #fff; font-size: .8125rem; font-weight: 600; text-decoration: none; }
 .link span { color: #5bd5e7; font-size: 1.25rem; }
@@ -39,7 +39,7 @@
 @media (max-width: 48rem) {
   .section { grid-template-columns: 1fr; gap: 0; padding: 2rem 1.25rem; }
   .copy { padding: 0 0 2rem; }
-  .copy h2 { font-size: clamp(2rem, 7vw, 3rem); }
+  .copy h2 { font-size: var(--type-section-title); font-weight: 600; line-height: 1.17; letter-spacing: -.04em; }
   .wall { height: auto; mask-image: none; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .625rem; }
   .column, .track, .logos { display: contents; }
   .track { animation: none; will-change: auto; }

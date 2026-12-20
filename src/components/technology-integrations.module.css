@@ -1,7 +1,7 @@
 .section { padding-block: clamp(3.5rem, 6vw, 6rem); scroll-margin-top: 72px; border-bottom: 1px solid var(--border); }
 .layout { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 6rem); align-items: center; }
 .eyebrow { margin: 0 0 1.5rem; color: var(--brand-blue); font-size: .625rem; font-weight: 700; letter-spacing: .14em; }
-.intro h2 { margin: 0; font-size: clamp(1.8rem, 2.8vw, 2.75rem); line-height: 1.2; font-weight: 600; letter-spacing: -.04em; }
+.intro h2 { margin: 0; font-size: var(--type-section-title); line-height: 1.17; font-weight: 600; letter-spacing: -.04em; }
 .intro h2 span { color: var(--brand-blue); }
 .summary { margin: 1.25rem 0 1.75rem; color: var(--muted); font-size: .9375rem; line-height: 1.6; }
 .link { display: inline-flex; gap: .75rem; align-items: center; min-height: 44px; color: var(--brand-blue); border-bottom: 1px solid currentColor; font-size: .8125rem; font-weight: 600; text-decoration: none; }
